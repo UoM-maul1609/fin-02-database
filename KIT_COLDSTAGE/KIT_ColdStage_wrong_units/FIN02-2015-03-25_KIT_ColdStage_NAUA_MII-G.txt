@@ -1,0 +1,36 @@
+28  1001															
+Peckhaus, Andreas; Kiselev, Alexei															
+Karlsruher Institut f�r Technologie (KIT), Institut f�r Meteorologie und Klimaforschung, Atmosph�rische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen															
+KIT Cold Stage 															
+Fifth Ice Nucleation Workshop (FIN-2)															
+1															
+2015 03 25  2015 03 25															
+0															
+Temperature (K)															
+5															
+1.0 1.0 1.0 1.0 1.0 															
+-9999 -9999 -9999 -9999 -9999															
+Time interval between previous and this measurement (s)															
+Number of INP per litre of water (l-1)															
+Confidence interval for number of INP per litre of water (l-1)															
+Meas. stdev INP per litre water (l-1)															
+3															
+FIN02-MII-G (Mystery Sample)															
+For this file a temperature ramp was applied at -1 K min-1															
+The uncertainty in temperature is 0.2K															
+9															
+Confidence intervals for INP should be expressed in the same units as the number of INP.															
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.															
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only															
+one experiment is done, set this field to -9999).															
+															
+T-Binned/Processed data 															
+Averaged Temperature (K)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1)	Meas. Stdev INP per litre water (l-1)											
+257.62	92.5	32888245.34	5509754.143	3975494.405											
+256.3575	168.375	71014931.85	20343593.76	14678666.43											
+255.3245	230.5476	154701658.1	61279985.68	44215809.62											
+254.3385	290.2909	313195198.1	112816976.9	81401683.08											
+253.5419	340.3399	698987544.2	29117477.76	21009353.04											
+252.491	403.3512	1485913379	93172392.84	67227378.37											
+251.5811	458.9084	3521853079	576045676.5	415638575.6											
+250.7667	562.8333	6847971244	NaN NaN											

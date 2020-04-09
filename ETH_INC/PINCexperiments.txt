@@ -1,0 +1,22 @@
+PINC experiments
+% 1: PINC no. of files (as listed in row 6 of submitted data files)
+% 2 & 3: PINC specific RHscan number (total of 36 experiments were conducted during FIN02. This number corresponds to column 3 of submitted data file. Flag is set to negative value for data above droplet survival line (breakthrough).
+% 4: AIDA/NAUA experiment number
+% 5: Investigated aerosol type
+
+PINC file no.	Scan no. (1st scan)	Scan no. (last scan)	AIDA/NAUA experiment	Aerosol type
+1	1	3	AIDA-14	FS02
+2	4	8	NAUA-21	SDAr01
+3	10	11	AIDA-17	Blind1
+4	12	12	AIDA-17imp	Blind1
+5	13	15	NAUA-23	Blind2
+6	16	16	NAUA-23imp	Blind2
+7	17	18	AIDA-18	Blind3
+8	19	21	AIDA-19	Blind4
+9	22	24	NAUA-25	Blind5
+10	25	27	AIDA-20	Blind6
+11	28	29	AIDA-22	IS03
+12	30	30	AIDA-22imp	IS03
+13	31	33	NAUA-27	SDT01
+14	34	34	AIDA-24	SDAR01
+15	35	36	AIDA-25	IS03

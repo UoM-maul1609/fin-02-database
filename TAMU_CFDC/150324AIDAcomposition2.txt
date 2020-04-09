@@ -1,0 +1,32 @@
+Brooks, Sarah, Matthew Wilson, Kristen Collier										
+Texas A&M Universit College Station, TX										
+TAMU Continuous Flow Diffusion Chamber - Cloud and Aerosol Spectrometer Probe with Polarization										
+Fifth Ice Nucleation Workshop (FIN-2)										
+ 										
+Supersaturation over water (%)										
+Scan number (#)										
+Temperature (K)										
+Temperature is plus or minus 1.5 degrees (K)										
+Time interval between previous and this measurement (s)										
+Residence time for aerosol particles in instrument (s)										
+Uncertainty in supersaturation over water (%)										
+Number of INP per cubic metre of air (std m-3), based on 2 micron diameter bin cut-off										
+Number of INP per cubic metre of air (std m-3), based on 5 micron diameter bin cut-off										
+Confidence interval for number of INP per cubic metre of air (std m-3)										
+Time (Seconds since midnight, local time)										
+										
+Dust type / March 24, 2015, AIDA Composition 2										
+										
+These files are version 1 as described in the original specification										
+  SSw (%)   	 Scan number (#)  	Temp. (K)	Temp CI	Time Interval (s)	Residence Time (s)	  ci SSw (%)   	INP per cubic meter air (std m-3), nominal 2 micron cut	INP per cubic meter air (std m-3), nominal 5 micron cut	CI, INP per cubic meter air (std m-3), nominal 2 micron cut	Time (Seconds since midnight, local time)
+-4.30	-9999	248.15	-9999	-9999	5	-9999	4.53E+06	1.13E+05	-9999	66119.4
+-4.95	-9999	248.15	-9999	-9999	5	-9999	3.90E+06	1.04E+06	-9999	66179.4
+-4.05	-9999	248.15	-9999	-9999	5	-9999	3.26E+06	-2.00E+05	-9999	66239.4
+-2.39	-9999	248.15	-9999	-9999	5	-9999	5.06E+06	1.01E+06	-9999	66299.4
+-0.46	-9999	248.15	-9999	-9999	5	-9999	2.91E+06	7.05E+05	-9999	66359.4
+1.57	-9999	248.15	-9999	-9999	5	-9999	1.11E+07	7.05E+05	-9999	66419.4
+4.01	-9999	248.15	-9999	-9999	5	-9999	4.15E+07	9.20E+06	-9999	66479.4
+5.86	-9999	248.15	-9999	-9999	5	-9999	6.30E+07	1.62E+07	-9999	66539.4
+7.29	-9999	248.15	-9999	-9999	5	-9999	7.89E+07	2.50E+07	-9999	66599.4
+8.69	-9999	248.15	-9999	-9999	5	-9999	1.46E+08	7.18E+07	-9999	66659.4
+

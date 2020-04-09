@@ -1,0 +1,58 @@
+31 1001
+Hill, Tom; DeMott, Paul; Levin, Ezra; Suski, Kaitlyn
+Colorado State University, Department of Atmospheric Science, 3915 West Laporte Ave., Fort Collins, CO, 80521, USA
+Ice Spectrometer (IS)
+Fifth Ice Nucleation Workshop (FIN-2)
+1 2
+2015 03 24  2015 07 14
+0
+Temperature (K)
+7
+1.0 1.0 1.0 1.0 1.0 1.0 1.0
+
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Upper 95% confidence interval for number of INP per litre of water (l-1)
+Lower 95% confidence interval for number of INP per litre of water (l-1)
+Number of INP per cubic metre of air (m-3)
+Upper 95% confidence interval for number of INP per cubic metre of air (m-3)
+Lower 95% confidence interval for number of INP per cubic metre of air (m-3)
+3
+NAUA Exp. #22 (Blind Test Sample) FIN02-22-A
+For this file a temperature ramp was applied at -0.3 K min-1
+The uncertainty in temperature is +/- 0.2 K
+6
+Confidence intervals for INP are expressed in the same units as the number of INP.
+They are binomial sampling confidence intervals (95%) derived using the formula (No. 2) recommended by Agresti and Coull (1998).
+INP per mL were derived using 24 or 32 wells, each containing 60 microlitres of impinger solution.
+Dilutions (20-, 400-, 8,000-, 160,000- and 3,200,000-fold) were made in 2 mM KCl filtered through a 0.02 micrometer Anotop syringe filter. 
+
+Temperature (K)	Time interval (s)	INP per litre water (l-1)	Upper CI of INP per litre water (l-1)	Lower CI of INP per litre water (l-1)	INP per cubic metre air (m-3)	Upper CI of INP per cubic metre air (m-3)	Lower CI of INP per cubic metre air (m-3)
+
+265.9	180	7.09E+2	3.06E+3	5.86E+2	8.39E+0	3.62E+1	6.92E+0
+265.5	180	1.30E+4	8.28E+3	5.80E+3	1.54E+2	9.79E+1	6.86E+1
+265.0	180	5.30E+4	2.88E+4	2.63E+4	6.26E+2	3.41E+2	3.11E+2
+264.5	180	4.45E+4	7.92E+4	2.97E+4	5.26E+2	9.36E+2	3.51E+2
+264.0	180	7.79E+4	9.50E+4	4.55E+4	9.21E+2	1.12E+3	5.38E+2
+263.0	180	2.04E+5	1.45E+5	9.54E+4	2.42E+3	1.71E+3	1.13E+3
+262.0	180	3.27E+5	1.91E+5	1.41E+5	3.86E+3	2.25E+3	1.67E+3
+261.0	180	4.11E+5	2.24E+5	1.74E+5	4.86E+3	2.64E+3	2.06E+3
+260.0	180	5.23E+5	2.71E+5	2.21E+5	6.18E+3	3.20E+3	2.62E+3
+259.0	180	6.93E+5	3.52E+5	3.03E+5	8.19E+3	4.16E+3	3.58E+3
+259.0	180	1.22E+6	1.74E+6	7.55E+5	1.44E+4	2.06E+4	8.92E+3
+258.0	180	1.56E+6	1.90E+6	9.11E+5	1.84E+4	2.25E+4	1.08E+4
+257.0	180	5.20E+6	3.31E+6	2.32E+6	6.15E+4	3.91E+4	2.74E+4
+256.0	180	8.21E+6	4.47E+6	3.48E+6	9.71E+4	5.29E+4	4.12E+4
+255.0	180	1.19E+7	6.10E+6	5.11E+6	1.41E+5	7.21E+4	6.04E+4
+253.0	180	3.11E+7	3.80E+7	1.82E+7	3.68E+5	4.49E+5	2.15E+5
+252.2	180	2.77E+8	1.41E+8	1.21E+8	3.28E+6	1.67E+6	1.43E+6
+252.0	180	4.86E+8	6.98E+8	3.02E+8	5.75E+6	8.25E+6	3.57E+6
+251.0	180	2.50E+9	1.52E+9	1.10E+9	2.96E+7	1.79E+7	1.31E+7
+250.5	180	5.43E+9	2.82E+9	2.40E+9	6.42E+7	3.33E+7	2.84E+7
+249.4	180	7.45E+9	1.32E+10	4.98E+9	8.81E+7	1.56E+8	5.88E+7
+249.0	180	2.28E+10	1.99E+10	1.17E+10	2.69E+8	2.35E+8	1.38E+8
+248.5	180	2.81E+10	2.25E+10	1.39E+10	3.32E+8	2.66E+8	1.65E+8
+248.0	180	3.70E+10	2.60E+10	1.74E+10	4.37E+8	3.07E+8	2.06E+8
+247.5	180	4.52E+10	2.99E+10	2.09E+10	5.34E+8	3.53E+8	2.47E+8
+247.0	180	5.60E+10	3.51E+10	2.57E+10	6.62E+8	4.15E+8	3.04E+8
+246.5	180	6.53E+10	4.24E+10	3.15E+10	7.72E+8	5.01E+8	3.73E+8

@@ -1,0 +1,51 @@
+27 1001
+Hill, Tom; DeMott, Paul; Levin, Ezra; Suski, Kaitlyn
+Colorado State University, Department of Atmospheric Science, 3915 West Laporte Ave., Fort Collins, CO, 80521, USA
+Ice Spectrometer (IS)
+Fifth Ice Nucleation Workshop (FIN-2)
+2 2
+2015 03 22  2015 10 08
+0
+Temperature (K)
+4
+1.0 1.0 1.0 1.0
+
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Upper 95% confidence interval for number of INP per litre of water (l-1)
+Lower 95% confidence interval for number of INP per litre of water (l-1)
+1
+NAUA Exp. (Mystery Sample 2) FIN02-M2-A
+6
+A temperature ramp was applied at -0.3 K min-1; the uncertainty in temperature is +/- 0.2 K
+INP per mL were derived using 24 or 32 wells, each containing 50 microlitres of solution.
+Dilutions (3-, 20-, 400-, 8,000-, and 160,000-fold) were made in 2 mM KCl filtered through a 0.02 micrometer Anotop syringe filter. 
+Confidence intervals for INP are expressed in the same units as the number of INP.
+They are binomial sampling confidence intervals (95%) derived using the formula (No. 2) recommended by Agresti and Coull (1998).
+
+Temperature (K)	Time interval (s)	INP per litre water (l-1)	Upper CI of INP per litre water (l-1)	Lower CI of INP per litre water (l-1)
+
+268.7	180	3.87E+3	9.63E+3	2.82E+3
+268.5	36	8.01E+3	1.18E+4	4.95E+3
+268.1	72	2.53E+4	1.84E+4	1.16E+4
+267.6	90	9.12E+4	4.11E+4	3.43E+4
+267.1	90	1.25E+5	5.53E+4	4.85E+4
+266.6	90	1.60E+5	2.35E+5	9.91E+4
+266.1	90	2.04E+5	2.55E+5	1.19E+5
+265.6	90	3.45E+5	3.11E+5	1.75E+5
+265.1	90	5.05E+5	3.68E+5	2.32E+5
+264.6	90	7.59E+5	4.52E+5	3.16E+5
+264.1	90	1.08E+6	5.58E+5	4.22E+5
+263.6	90	1.40E+6	6.65E+5	5.29E+5
+263.1	90	1.66E+6	7.62E+5	6.26E+5
+262.1	180	2.50E+6	1.11E+6	9.71E+5
+261.1	180	2.36E+6	4.29E+6	1.57E+6
+260.1	180	8.99E+6	6.96E+6	4.24E+6
+259.1	180	4.02E+7	1.79E+7	1.52E+7
+258.1	180	2.04E+7	8.81E+7	1.69E+7
+257.1	180	8.75E+7	1.26E+8	5.43E+7
+256.1	180	1.66E+8	1.59E+8	8.80E+7
+255.1	180	4.71E+8	2.75E+8	2.03E+8
+254.1	180	1.17E+9	6.14E+8	5.40E+8
+253.1	180	1.34E+9	2.38E+9	8.96E+8
+252.1	180	3.01E+10	1.66E+10	1.51E+10

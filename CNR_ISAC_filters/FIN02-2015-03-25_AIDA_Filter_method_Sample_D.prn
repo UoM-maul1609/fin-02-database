@@ -1,0 +1,37 @@
+35  1001
+Belosi, Franco; Santachiara, Gianni
+Institute of Atmospheric Sciences and Climate - CNR, Via Gobetti 101, 40129 Bologna, Italy
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen
+Continuous Diffusion Chamber (Langer-Roger chamber)
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 03 25
+         0
+Time from the start of the day (seconds)
+         7
+1.0 1.0 1.0 1.0 1.0 1.0 1.0
+     -9999
+Supersaturation over water (%)
+Scan number (#)
+Temperature (K)
+Time interval for measurements (s)                           61500
+Uncertainty in supersaturation over water (%)
+Number of INP per cubic metre of air (std m-3)
+Confidence interval for number of INP per cubic metre of air (std m-3)
+         4
+Dust type D  /  blind test #4  2015 03 25
+Buck, J.A.M., 1993, 32, 1294-1300 used to describe saturation vapour pressure over liquid
+Buck, J.A.M., 1993, 32, 1294-1300 used to describe saturation vapour pressure over ice
+The uncertainty in temperature is 0.1� K  (1 standard deviation)
+         9
+Confidence intervals for INP should be expressed in the same units as the number of INP.
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only
+one experiment is done, set this field to -9999).
+
+These files are version 1 as described in the original specification @ xxxx
+
+Time (s)    SSw (%)             Scan number (#)        Temperature (K)    Time interval (s)              ci SSw (%)                     INP per cubic metre air (std m-3)    ci INP per cubic metre air (std m-3)
+
+     61500         -5               1                     253.0                600                         2                        450                               204
+     61500          1               1                     253.0                600                         2                        965                               480

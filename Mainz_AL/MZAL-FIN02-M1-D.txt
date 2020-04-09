@@ -1,0 +1,42 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 24   2015 09 19 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Mystery sample #M1 FIN02-M1-D
+For this file the Mainz Cold Chamber temperature was set at -27 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+
+Temperature (K)	 Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1) 	INP per cubic metre air (std m-3)	ci INP per cubic metre air (std m-3)
+
+255	-9999	-9999	-9999	-9999	-9999
+256	-9999	807728.08044	-9999	-9999	-9999
+257	-9999	405729.93008	-9999	-9999	-9999
+258	-9999	234538.35115	-9999	-9999	-9999
+259	-9999	190690.1349	-9999	-9999	-9999
+260	-9999	124905.15056	-9999	-9999	-9999
+261	-9999	78467.41194	-9999	-9999	-9999
+262	-9999	64473.41755	-9999	-9999	-9999
+263	-9999	48597.52424	-9999	-9999	-9999
+264	-9999	19150.30315	-9999	-9999	-9999
+265	-9999	4376.55319	-9999	-9999	-9999

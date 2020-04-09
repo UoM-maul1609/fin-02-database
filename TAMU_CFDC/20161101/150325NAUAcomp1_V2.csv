@@ -1,0 +1,71 @@
+Brooks, Sarah, Jake Zenker, Matthew Wilson, Kristen Collier
+Texas A&M University College Station, TX
+TAMU Continuous Flow Diffusion Chamber - Cloud and Aerosol Spectrometer Probe with Polarization
+Fifth Ice Nucleation Workshop (FIN-2)
+ 
+Time (Seconds since midnight, local time)
+Supersaturation over water (%)
+Uncertainty in supersaturation arises mainly from the possible separation of the evaporating layer from the wall by as much as 2 mm (worst case scenario) Assuming laminar flow considerations and that the hydrodynamic flow is fully developed, this causes an uncertainty in SSw of +/- 1.75%(x-axis)
+Temperature (K)
+Temperature is plus or minus 1.5 degrees (K)
+Residence time for aerosol particles in instrument (s)
+Number of INP per cubic meter of air (std m-3), based on 2 micron diameter bin cut-off
+Number of INP per cubic meter of air (std m-3), based on 5 micron diameter bin cut-off
+Experimental uncertainty in concentration (y-axis) is +/- 39% based on instrument uncertainties in sheath and total flow rates, particle losses within the CFDC and in the transition zone between the CFDC and CASPOL, background corrections, icing thickness, and CASPOL uncertainties (choice of bin size, coincidence of multiple particles.),
+Water Droplet Breakthrough Flag (1 = WDBT)
+ 
+Dust type / March 25,2015, AIDA Composition 1
+ 
+These files are version 2 as described in the original specification)
+Time Seconds(from midnight local time), SS_w, Temperature(K), Residence Time(s), INP per cubic meter air(std m-3) nominal 2-micron cut, INP per cubic meter air(std m-3) nominal 5-micron cut, WDBT Flag
+43440,-1.60,245.15,5,0.00E+00,0.00E+00,0
+44040,-17.65,245.15,5,3.29E+06,0.00E+00,0
+44100,-18.17,245.15,5,2.58E+06,0.00E+00,0
+44160,-18.31,245.15,5,1.87E+06,0.00E+00,0
+44220,-18.30,245.15,5,2.10E+06,0.00E+00,0
+44280,-18.22,245.15,5,3.51E+06,0.00E+00,0
+44340,-18.20,245.15,5,3.04E+06,0.00E+00,0
+44400,-18.16,245.15,5,1.15E+06,0.00E+00,0
+44460,-18.11,245.15,5,3.77E+06,0.00E+00,0
+44520,-18.16,245.15,5,1.89E+06,0.00E+00,0
+44580,-18.88,245.15,5,7.10E+05,0.00E+00,0
+44640,-19.67,245.15,5,7.19E+05,0.00E+00,0
+44700,-20.09,245.15,5,2.19E+06,0.00E+00,0
+44760,-20.38,245.15,5,1.21E+06,0.00E+00,0
+44820,-21.18,245.15,5,1.45E+06,0.00E+00,0
+44880,-22.12,245.15,5,4.84E+05,0.00E+00,0
+44940,-22.72,245.15,5,2.40E+06,0.00E+00,0
+45000,-22.94,245.15,5,2.16E+06,0.00E+00,0
+45060,-22.86,245.15,5,9.62E+05,0.00E+00,0
+45120,-22.75,245.15,5,2.65E+06,0.00E+00,0
+45180,-22.71,245.15,5,2.91E+06,0.00E+00,0
+45240,-22.32,245.15,5,2.17E+06,0.00E+00,0
+45300,-21.06,245.15,5,1.72E+06,0.00E+00,0
+45780,-14.98,245.15,5,2.65E+05,0.00E+00,0
+45840,-14.99,245.15,5,5.10E+05,0.00E+00,0
+45900,-15.56,245.15,5,2.21E+06,0.00E+00,0
+45960,-16.51,245.15,5,0.00E+00,0.00E+00,0
+46020,-17.68,245.15,5,0.00E+00,0.00E+00,0
+46080,-18.64,245.15,5,2.43E+06,0.00E+00,0
+46140,-18.95,245.15,5,2.20E+06,0.00E+00,0
+46200,-16.52,245.15,5,0.00E+00,0.00E+00,0
+46260,-10.95,245.15,5,1.41E+08,1.52E+07,0
+46320,-3.87,245.15,5,8.62E+08,3.27E+08,0
+46380,2.78,245.15,5,9.05E+08,6.45E+08,1
+46440,7.02,245.15,5,8.66E+08,4.49E+08,1
+46500,8.65,245.15,5,6.55E+08,5.00E+07,1
+46560,8.59,245.15,5,5.85E+08,1.51E+08,1
+46620,8.26,245.15,5,5.14E+08,2.42E+08,1
+46680,7.94,245.15,5,4.64E+08,1.37E+08,1
+46740,7.67,245.15,5,4.25E+08,7.96E+07,1
+46800,7.66,245.15,5,4.17E+08,1.25E+08,1
+46860,7.61,245.15,5,4.14E+08,6.61E+07,1
+46920,7.55,245.15,5,3.70E+08,4.29E+07,1
+46980,7.45,245.15,5,2.84E+08,0.00E+00,1
+47040,7.15,245.15,5,4.07E+06,0.00E+00,1
+47100,4.08,245.15,5,4.67E+05,0.00E+00,1
+47160,-0.98,245.15,5,1.44E+06,0.00E+00,0
+47220,-4.55,245.15,5,0.00E+00,0.00E+00,0
+47280,-6.50,245.15,5,9.26E+05,0.00E+00,0
+47340,-7.60,245.15,5,0.00E+00,0.00E+00,0
+47400,-8.28,245.15,5,1.16E+06,0.00E+00,0

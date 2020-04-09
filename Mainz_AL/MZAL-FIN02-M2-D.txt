@@ -1,0 +1,60 @@
+30  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 25   2015 09 19 
+0 
+Temperature (K) 
+4 
+1.0 1.0 1.0 1.0
+-9999 -9999 -9999 -9999
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Concentration factor, i.e., stock aliquot volume devided by the final volume after dilution
+3 
+Mystery sample #M2 FIN02-M2-D
+For this file the Mainz Cold Chamber temperature was set at -27 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+
+Temperature (K)	 Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1) 	concentration factor
+
+259	-9999	-9999	-9999	1
+260	-9999	-9999	-9999	1
+261	-9999	-9999	-9999	1
+262	-9999	717931.686589	-9999	1
+263	-9999	612291.787714	-9999	1
+264	-9999	246147.543900	-9999	1
+265	-9999	144039.586666	-9999	1
+266	-9999	112099.335537	-9999	1
+267	-9999	113596.105927	-9999	1
+268	-9999	115561.011023	-9999	1
+269	-9999	37098.698319	-9999	1
+270	-9999	-9999	-9999	1
+271	-9999	9984.026355	-9999	1
+253	-9999	-9999	-9999	0.1
+254	-9999	1.24875E7	-9999	0.1
+255	-9999	8.4967E6	-9999	0.1
+256	-9999	6.66493E6	-9999	0.1
+257	-9999	3.66419E6	-9999	0.1
+258	-9999	3.39643E6	-9999	0.1
+259	-9999	2.55484E6	-9999	0.1
+260	-9999	2.25202E6	-9999	0.1
+261	-9999	1.56411E6	-9999	0.1
+262	-9999	1.27178E6	-9999	0.1
+263	-9999	1.04176E6	-9999	0.1
+264	-9999	610078.00074	-9999	0.1
+265	-9999	358290.40129	-9999	0.1
+266	-9999	261644.65266	-9999	0.1
+267	-9999	227563.29308	-9999	0.1
+268	-9999	124676.64172	-9999	0.1
+269	-9999	36019.19206	-9999	0.1

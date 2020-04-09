@@ -1,0 +1,40 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 23   2015 07 14 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Soil Dust from Argentina (SDAr01) #20  
+For this file the Mainz Cold Chamber temperature was set at -25 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+256.0 	 -9999 	 -9999 	 -9999.0000 	 -9999.0000 	 -9999.0000 	 
+257.0 	 -9999 	 674745.8169 	 -9999.0000 	 8310.2461 	 -9999.0000 	 
+258.0 	 -9999 	 662959.8852 	 -9999.0000 	 8165.0892 	 -9999.0000 	 
+259.0 	 -9999 	 455437.6955 	 -9999.0000 	 5609.2224 	 -9999.0000 	 
+260.0 	 -9999 	 304828.5221 	 -9999.0000 	 3754.3027 	 -9999.0000 	 
+261.0 	 -9999 	 168963.1783 	 -9999.0000 	 2080.9697 	 -9999.0000 	 
+262.0 	 -9999 	 148448.4287 	 -9999.0000 	 1828.3077 	 -9999.0000 	 
+263.0 	 -9999 	 63782.9969 	 -9999.0000 	 785.5586 	 -9999.0000 	 
+264.0 	 -9999 	 8523.2126 	 -9999.0000 	 104.9729 	 -9999.0000 	 

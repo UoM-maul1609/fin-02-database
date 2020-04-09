@@ -1,0 +1,41 @@
+32  1001															
+Peckhaus, Andreas; Kiselev, Alexei															
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen															
+KIT Cold Stage 															
+Fifth Ice Nucleation Workshop (FIN-2)															
+1															
+2015 03 25  2015 03 25															
+0															
+Temperature (K)															
+7															
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 															
+-9999 -9999 -9999 -9999 -9999 -9999 -9999															
+Time interval between previous and this measurement (s)															
+Number of INP per litre of water (l-1)															
+Confidence interval for number of INP per litre of water (l-1)															
+Meas. stdev INP per litre water (l-1)															
+Number of INP per cubic metre of air (std m-3)															
+Confidence interval for number of INP per cubic metre of air (std m-3)															
+Meas. stdev INP per cubic metre of air (std m-3)															
+3															
+FIN02-24-G (Blind Test Sample)															
+For this file a temperature ramp was applied at -1 K min-1															
+The uncertainty in temperature is 0.2K															
+9															
+Confidence intervals for INP should be expressed in the same units as the number of INP.															
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.															
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only															
+one experiment is done, set this field to -9999).															
+															
+scaling factor for the impurities due to water added during operations f=2.349															
+T-Binned/Processed data 															
+Averaged Temperature (K)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1)	Meas. Stdev INP per litre water (l-1)	INP per cubic metre air (std m-3)	ci INP per cubic metre air (std m-3)	Meas. Stdev INP per cubic metre air (std m-3)								
+250.3303	39.147	29560656.69	9530902.392	8422452.645	301.3369	121.7671	107.6055								
+249.4622	91.5189	123675282.5	16999700.7	15022625.16	1366.8953	208.0511	183.8546								
+248.4533	153.4486	314788468.7	42099707.11	37203485.56	3502.6665	538.7494	476.0926								
+247.461	213.1397	657896891.1	113982338.8	100726123.5	7328.2669	1352.7372	1195.413								
+246.5136	271.1144	1247747634	216262326.1	191110886	13958.9707	2635.4759	2328.9684								
+245.5437	329.6262	2229118778	252161105.3	222834615.4	25063.253	3109.2274	2747.6223								
+244.5678	389.8819	3679581421	163508598.8	144492449.3	41556.6523	2039.3496	1802.172								
+243.488	454.1102	5517100272	251454669.4	222210338.4	62265.9057	3183.7351	2813.4648								
+242.627	506.6898	8125883084	1251354538	1105821244	92425.4312	14860.9005	13132.5688								

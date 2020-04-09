@@ -1,0 +1,39 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 24   2015 05 21 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Blind Test Sample #22  2015 03 24
+For this file the Mainz Cold Chamber temperature was set at -24 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+258.0 	 -9999 	 -9999 	 -9999.0000 	 -9999.0000 	 -9999.0000 	 
+259.0 	 -9999 	 524035.4667 	 -9999.0000 	 6018.1121 	 -9999.0000 	 
+260.0 	 -9999 	 315216.8406 	 -9999.0000 	 3620.0036 	 -9999.0000 	 
+261.0 	 -9999 	 287427.3347 	 -9999.0000 	 3300.8642 	 -9999.0000 	 
+262.0 	 -9999 	 279633.5278 	 -9999.0000 	 3211.3588 	 -9999.0000 	 
+263.0 	 -9999 	 198040.0116 	 -9999.0000 	 2274.3250 	 -9999.0000 	 
+264.0 	 -9999 	 63611.7986 	 -9999.0000 	 730.5287 	 -9999.0000 	 
+265.0 	 -9999 	 9814.1850 	 -9999.0000 	 112.7078 	 -9999.0000 	 

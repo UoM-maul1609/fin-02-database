@@ -1,0 +1,33 @@
+Participant Name: Gourihar Kulkarni,
+Affiliation: Pacific Northwest National Laboratory (PNNL), USA
+Instrument Name: PNNL-CIC,
+Campaign Name: Fifth Ice Nucleation Workshop (FIN-2),
+Saturation vapor pressure formulation: Murphy and Koop (2005).
+
+Data collected with SSw = constant.
+Evaporation section of the chamber = 241K.
+
+
+
+Blind Test day 1 (2015/03/24)
+									
+									
+Source	Time 	SSw	scan no	 	Temp		ci temp		Time interval	Residence time		ci SSw		INP		ci INP
+	(sec)	(%)	(#)		(K)		(K)		(sec)		(sec)			(%)		(#/m3)		(#/m3)
+AIDA	38220	6.6	-9999		248		0.8		300		7			  2.5		9544500		1673225
+NAUA	42840	7.1	-9999		248		0.8		300		7			  2.5		1532500		268659
+AIDA	63900	6.8	-9999		248		0.8		300		7			  2.5		10544502	1848533
+
+
+
+
+Blind Test day 2 (2015/03/25)
+
+
+Source	Time 	SSw	scan no	 	Temp		ci temp		Time interval	Residence time		ci SSw		INP		ci INP
+	(sec)	(%)	(#)		(K)		(K)		(sec)		(sec)			(%)		(#/m3)		(#/m3)
+AIDA	38400	5.7	-9999		243		0.9		300		7			  3		2483800		435429
+NAUA	50460	6.7	-9999		243		0.9		300		7			  3		1680000		294517
+AIDA	61800	5.9	-9999		243		0.9		300		7			  3		2551000		447210
+
+

@@ -1,0 +1,35 @@
+32  1001
+Schiebel, Thea; Höhler, Kristina
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen
+INKA
+Fifth Ice Nucleation Workshop (FIN-2)
+14  18
+2015 03 24  2016 06 24
+0
+Time from the start of the day (s)
+9
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+-9999
+Scan number (#)
+Temperature (K)
+Confidence interval for temperature (K)
+Supersaturation over water (%)
+Uncertainty in supersaturation over water (%)
+Number of INP per standard cubic meter of air (std m-3)
+Uncertainty in the number of INPs per standard cubic meter of air (std m-3)
+Time interval between previous and this measurement (s)
+Residence time for aerosol particles in instrument (s)
+5
+Aerosol type: BlindA, sampled from NAUA
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (vapour pressure over liquid)
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (saturation vapour pressure over ice)
+For this file temperature was adjusted to that of interest and supersaturation was stepwise increased.
+The confidence interval for the temperature is 1K, the uncertainty in the supersaturation over water is below 5 % and the uncertainty in the INP concentartion is below 20%.
+3
+These files are version 2 of the data analysis.
+ 
+      Time      Scan#       Temp     ciTemp        SSw      ciSSw    INPConc  ciINPConc    TimeInt    ResTime
+       44400            1     253.13       1     -0.006      5.000  6.45401E+004  1.29080E+004          119        8.3
+       45480            1     253.17       1      4.006      5.000  2.71149E+005  5.42297E+004          119        8.1
+       46530            1     253.21       1      6.723      5.000  1.07734E+007  2.15468E+006          119        7.9
+       47640            1     253.21       1     10.227      5.000  4.52625E+007  9.05250E+006          119        7.8

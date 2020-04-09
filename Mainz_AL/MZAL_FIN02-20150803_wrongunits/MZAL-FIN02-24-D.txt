@@ -1,0 +1,42 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 25   2015 06 05 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Blind Test Sample #24  2015 03 25
+For this file the Mainz Cold Chamber temperature was set at -24 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+252.0 	 -9999 	 -9999 	 -9999 	 -9999 	 -9999 	 
+253.0 	 -9999 	 1074512284.5420 	 -9999 	 13051947.6007 	 -9999 	 
+254.0 	 -9999 	 350126685.9722 	 -9999 	 4252938.9609 	 -9999 	 
+255.0 	 -9999 	 132367209.9862 	 -9999 	 1607845.6372 	 -9999 	 
+256.0 	 -9999 	 60782531.3567 	 -9999 	 738316.7468 	 -9999 	 
+257.0 	 -9999 	 36516420.7696 	 -9999 	 443559.7594 	 -9999 	 
+258.0 	 -9999 	 28070464.4559 	 -9999 	 340967.9317 	 -9999 	 
+259.0 	 -9999 	 17335584.1847 	 -9999 	 210572.8707 	 -9999 	 
+260.0 	 -9999 	 6176426.3692 	 -9999 	 75024.1710 	 -9999 	 
+261.0 	 -9999 	 3819796.2741 	 -9999 	 46398.5210 	 -9999 	 
+262.0 	 -9999 	 3903111.2752 	 -9999 	 47410.5365 	 -9999 	 

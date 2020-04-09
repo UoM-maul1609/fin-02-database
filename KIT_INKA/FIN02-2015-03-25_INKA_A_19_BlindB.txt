@@ -1,0 +1,36 @@
+32  1001
+Schiebel, Thea; Höhler, Kristina
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen
+INKA
+Fifth Ice Nucleation Workshop (FIN-2)
+16  18
+2015 03 25  2016 06 24
+0
+Time from the start of the day (s)
+9
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+-9999
+Scan number (#)
+Temperature (K)
+Confidence interval for temperature (K)
+Supersaturation over water (%)
+Uncertainty in supersaturation over water (%)
+Number of INP per standard cubic meter of air (std m-3)
+Uncertainty in the number of INPs per standard cubic meter of air (std m-3)
+Time interval between previous and this measurement (s)
+Residence time for aerosol particles in instrument (s)
+5
+Aerosol type: BlindB, sampled from AIDA
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (vapour pressure over liquid)
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (saturation vapour pressure over ice)
+For this file temperature was adjusted to that of interest and supersaturation was stepwise increased.
+The confidence interval for the temperature is 1K, the uncertainty in the supersaturation over water is below 5 % and the uncertainty in the INP concentartion is below 20%.
+3
+These files are version 2 of the data analysis.
+ 
+      Time      Scan#       Temp     ciTemp        SSw      ciSSw    INPConc  ciINPConc    TimeInt    ResTime
+       39183            1     245.15       1     -9.471      5.000  4.44375E+004  8.88750E+003          116        8.3
+       40170            1     245.21       1     -5.534      5.000  9.23556E+004  1.84711E+004          119        8.1
+       40950            1     245.24       1      0.011      5.000  3.37315E+005  6.74630E+004          119        7.8
+       41880            1     245.28       1      4.384      5.000  1.11349E+006  2.22699E+005          119        7.6
+       42540            1     245.27       1      6.838      5.000  2.91770E+006  5.83539E+005          119        7.5

@@ -1,0 +1,39 @@
+31  1001
+Bingemer, Heinz; Schrod, Jann; Weber, Daniel
+Goethe-University Frankfurt am Main, Institute for Atmospheric and Environmental Sciences, Altenhoeferallee 1, 60438 Frankfurt am Main
+FRIDGE
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 03 24  2015 04 22
+         0
+Temperature (K)
+         3
+1.0 1.0 1.0
+     -9999
+Supersaturation over water (%)
+Number of INP per cubic metre of air (std m-3)
+Confidence interval for number of INP per cubic metre of air (std m-3)
+         4
+Sample 44
+AIDA experiment #17 / Blind Sample A
+Aerosol was collected from 10:57:00 to 11:07:00 with 2.0 L min-1
+Volume of air: 20.0l
+         10
+The uncertainty in temperature is 0.1K.
+The saturation vapour pressure is described by the Goff-Gratch formula.
+The uncertainty in SSw is 1% SSw.
+The combination of temperature and supersaturation were adjusted anew in each case.
+Confidence intervals for INP are expressed in the same units as the number of INP.
+They are expressed as margin of error that is 2 standard deviations away from the best estimate.
+(1.96*s/sqrt(N), where s is the standard deviation and N is the number of results from wafers with the same material (even from different days) analysed at the same set of condition (temperature and saturation))
+The conversion factor to std m-3 was assumed to be 0.9108611 (We assumed T=293K p=990hPa)
+
+TemperaturSSw (%)   INP per cubic metre air (sci INP per cubic metre air (std m-3)
+    253.15        -5                     -9999                       -9999
+    253.15        -3                     -9999                       -9999
+    253.15        -1                     -9999                       -9999
+    253.15         1                     -9999                       -9999
+    248.15        -5                     -9999                       -9999
+    248.15        -3                     -9999                       -9999
+    248.15        -1                     -9999                       -9999
+    248.15         1                     -9999                       -9999

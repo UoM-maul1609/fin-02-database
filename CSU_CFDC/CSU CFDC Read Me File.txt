@@ -1,0 +1,13 @@
+CSU CFDC Read Me File:
+
+      Ice nucleating particle (INP) concentrations are given for 2 different cut sizes in order to include the presence of small ice (using the smaller cut size), while also removing the aerosol influence (larger cut size).  The INP concentrations given in the data files are calculated using the 3 um cut size (bin 50 on the optical particle counter, OPC) and the INP_165 concentrations are calculated using a cut size corresponding to bin 165 on the OPC. A calibration will be done to identify the exact physical size of bin 165 in the future and the data will be updated to include the size.
+
+      INP concentrations in the file headers are given for each scan at supersaturated conditions by taking the average between 5 and 6 % SSw with the 3 um cut size.
+      
+      To baseline, the INP concentrations at the lowest SSws were averaged and subtracted from the INP concentrations for the entire SSw scan. Most of the blind study measurements were made without a 2.5 um impactor, unless indicated by the impactor flag. Due to the fact that there were aerosols larger than 3 um present and no impactor was used, there was possible aerosol distribution influence on INP concentrations despite baselining. These periods are flagged with an aerosol influence flag. Additionally, some aerosols showed a dip in concentration at water saturation, which may be caused by a restructuring of the aerosols and a corresponding change in their optical size. The dip in concentration resulted in negative INP concentration values due to the baselining procedure; therefore, these cases are also flagged by the aerosol influence flag. The INP_165 calculation with a larger cut size did not require a baselining procedure; hence baselining was only applied to the 3 um cut size INP concentrations. 
+      
+      The background INP concentration was calculated by taking measurements through an aerosol filter for 5 minutes before every SSw scan. The filter period INP counts were then averaged over the 5 minute period and this value was subtracted from the INP counts during the SSw scan to remove the background. This background correction procedure was applied to both INP concentration calculations. 
+
+      INP concentration uncertainties were calculated using Poisson counting statistics for the sample INP counts, as well as the background INP counts. Then, these uncertainties were propagated together. In cases where a baselining procedure was performed, Poisson counting statistics were also used to calculate the uncertainty in the baseline. This uncertainty was then propagated with the sample and background uncertainties to get the total uncertainty in the sample INP concentration.
+      
+      

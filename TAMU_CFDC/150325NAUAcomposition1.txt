@@ -1,0 +1,47 @@
+Brooks, Sarah, Matthew Wilson, Kristen Collier										
+Texas A&M Universit College Station, TX										
+TAMU Continuous Flow Diffusion Chamber - Cloud and Aerosol Spectrometer Probe with Polarization										
+Fifth Ice Nucleation Workshop (FIN-2)										
+ 										
+Supersaturation over water (%)										
+Scan number (#)										
+Temperature (K)										
+Temperature is plus or minus 1.5 degrees (K)										
+Time interval between previous and this measurement (s)										
+Residence time for aerosol particles in instrument (s)										
+Uncertainty in supersaturation over water (%)										
+Number of INP per cubic metre of air (std m-3), based on 2 micron diameter bin cut-off										
+Number of INP per cubic metre of air (std m-3), based on 5 micron diameter bin cut-off										
+Confidence interval for number of INP per cubic metre of air (std m-3)										
+Time (Seconds since midnight, local time)										
+										
+Dust type / March 25, 2015, NAUA Composition 1										
+										
+These files are version 1 as described in the original specification										
+  SSw (%)   	 Scan number (#)  	Temp. (K)	Temp CI	Time Interval (s)	Residence Time (s)	  ci SSw (%)   	INP per cubic meter air (std m-3), nominal 2 micron cut	INP per cubic meter air (std m-3), nominal 5 micron cut	CI, INP per cubic meter air (std m-3), nominal 2 micron cut	Time (Seconds since midnight, local time)
+8.77	1	245.15	-9999	-9999	5	-9999	7.17E+08	2.00E+08	-9999	46500.8
+8.38	1	245.15	-9999	-9999	5	-9999	6.80E+08	4.53E+08	-9999	46560.8
+8.11	1	245.15	-9999	-9999	5	-9999	6.10E+08	4.56E+08	-9999	46620.8
+7.77	1	245.15	-9999	-9999	5	-9999	5.71E+08	3.81E+08	-9999	46680.8
+7.61	1	245.15	-9999	-9999	5	-9999	5.32E+08	3.18E+08	-9999	46740.8
+7.69	1	245.15	-9999	-9999	5	-9999	5.26E+08	3.51E+08	-9999	46800.8
+7.55	1	245.15	-9999	-9999	5	-9999	5.28E+08	3.08E+08	-9999	46860.8
+7.51	1	245.15	-9999	-9999	5	-9999	5.02E+08	2.56E+08	-9999	46920.8
+7.38	1	245.15	-9999	-9999	5	-9999	4.49E+08	9.27E+07	-9999	46980.8
+6.09	1	245.15	-9999	-9999	5	-9999	9.31E+07	3.24E+06	-9999	47040.8
+1.42	1	245.15	-9999	-9999	5	-9999	5.02E+07	3.64E+05	-9999	47100.8
+-3.08	1	245.15	-9999	-9999	5	-9999	4.90E+07	6.03E+05	-9999	47160.8
+-5.71	1	245.15	-9999	-9999	5	-9999	4.47E+07	1.23E+05	-9999	47220.8
+-7.14	1	245.15	-9999	-9999	5	-9999	4.46E+07	5.98E+05	-9999	47280.8
+-7.99	1	245.15	-9999	-9999	5	-9999	4.34E+07	1.22E+05	-9999	47340.8
+-8.54	1	245.15	-9999	-9999	5	-9999	4.41E+07	1.22E+05	-9999	47400.8
+-8.64	1	245.15	-9999	-9999	5	-9999	4.20E+07	8.37E+05	-9999	47460.8
+-7.61	1	245.15	-9999	-9999	5	-9999	4.57E+07	3.62E+05	-9999	47520.8
+-6.30	1	245.15	-9999	-9999	5	-9999	4.34E+07	8.36E+05	-9999	47580.8
+-5.22	1	245.15	-9999	-9999	5	-9999	3.98E+07	1.07E+06	-9999	47640.8
+-4.67	1	245.15	-9999	-9999	5	-9999	3.59E+07	3.59E+05	-9999	47700.8
+-4.48	1	245.15	-9999	-9999	5	-9999	4.26E+07	1.55E+06	-9999	47760.8
+-4.38	1	245.15	-9999	-9999	5	-9999	4.48E+07	1.55E+06	-9999	47820.8
+-4.35	1	245.15	-9999	-9999	5	-9999	4.34E+07	5.98E+05	-9999	47880.8
+-2.22	1	245.15	-9999	-9999	5	-9999	1.60E+08	3.36E+07	-9999	47940.8
+

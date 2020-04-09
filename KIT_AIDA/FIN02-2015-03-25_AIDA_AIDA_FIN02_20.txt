@@ -1,0 +1,50 @@
+43  1001																	
+"Hiranuma, Naruki; Moehler, Ottmar; Ulrich, Romy; Saathoff, Harald"																	
+"Karlsruhe Institute of Technology (KIT), Institute for Meteorology and Climate Research Atmospheric Aerosol Research (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen"																	
+Name of instrument: AIDA																	
+Fifth Ice Nucleation Workshop (FIN-2)																	
+1 1																	
+2015 03 25  2015 03 25																	
+0																	
+Experiment time (s): time after the start (=0) of each expansion experiment																	
+17																	
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0																	
+-9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999																	
+Temperature (K)																	
+Pressure (hPa)																	
+SSw (%): derived from the single path TDL data (Fahey et al., 2014 AMT)																	
+INP per cubic metre air (std m-3): based on the WELAS measurements with the ice thresh of 10 micron																	
+low confidence level for INPs (std m-3): INP - 20%INP																	
+upper confidence level for INPs (std m-3): INP + 20%INP																	
+Length of measurement time interval (s)																	
+Upper bound of T within given time interval (K)																	
+Lower bound of T within given time interval (K)																	
+Data processing uncertainty in T (K)																	
+Upper bound of pressure within given time interval (hPa)																	
+Lower bound of pressure within given time interval (hPa)																	
+Data processing uncertainty in pressure (hPa)																	
+Data processing uncertainty in SSw (%)																	
+Droplet inferred by WELAS per cubic metre air  (std m-3)																	
+Total aerosol measured by CPC per cubic metre air  (std m-3)																	
+Dilution corrected total aerosol per cubic metre air  (std m-3)																	
+4																	
+FIN02_20 3/25/2015  7:01:00 PM																	
+Buck-2 (N/A)																	
+Buck-2 (N/A)																	
+																	
+"The uncertainty in temperature is +/- 0.3 K (M�hler et al., 2003 ACP)"																	
+"The uncertainty in INP number is +/- 20% (M�hler et al., 2006 ACP)"																	
+10																	
+"The TDL data is offset by +5% in order to match the expected liquid-phase saturation (Murphy and Koop, 2005 Q. J. R. Meteorol. Soc.) conditions expected for dense supercoold liquid clouds present in AIDA during the immersion freezing event. The reason for this systematic deviation of the TDL measurement from the expected saturation is unclear."																	
+																	
+																	
+These files are version 1 as described in the original specification (contact: Naruki via seong.moon@kit.edu)																	
+Experiment time (s)	Temperature (K)	Pressure (hPa)	SSw (%)	INP per cubic metre air (std m-3)	low cl INP per cubic metre air (std m-3)	high cl INP per cubic metre air (std m-3)	Length of measurement time interval (s)	Upper bound of T within given time interval (K)	Lower bound of T within given time interval (K)	Data processing uncertainty in T (K)	Upper bound of pressure within given time interval (hPa)	Lower bound of pressure within given time interval (hPa)	Data processing uncertainty in pressure (hPa)	Data processing uncertainty in SSw (%)	Droplet inferred by WELAS per cubic metre air  (std m-3)	Total aerosol measured by CPC per cubic metre air  (std m-3)	Dilution corrected total aerosol per cubic metre air  (std m-3)
+																	
+5.50601E+01	2.46683E+02	9.54194E+02	-6.02140E+00	6.32856E+06	5.06285E+06	7.59427E+06	2.00400E+01	2.47133E+02	2.46283E+02	3.17758E-01	9.61560E+02	9.47138E+02	5.20860E+00	1.54759E+00	3.80107E+07	4.86945E+08	4.96820E+08
+8.25303E+01	2.45778E+02	9.36383E+02	-6.44960E+00	1.51240E+07	1.20992E+07	1.81488E+07	3.49004E+01	2.46283E+02	2.45303E+02	3.56926E-01	9.47138E+02	9.25934E+02	7.60467E+00	1.20977E+00	4.62540E+07	4.75770E+08	4.87620E+08
+																	
+																	
+																	
+																	
+																	

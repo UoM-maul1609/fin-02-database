@@ -1,0 +1,63 @@
+27	1001
+Price, Hannah
+School of Earth and Environment, University of Leeds, Leeds LS2 9JT, (+44)01133439085
+Leeds Microlitre NIPI (Nucleation by Immersed Particle Instrument)
+Fifth Ice Nucleation Workshop(FIN02) - Mystery Suspensions
+2	15
+2015 06 06	2015 06 06
+0
+Temperature (degrees Celsius)
+4
+1.0	1.0	1.0	1.0
+-9999
+Temperature (degrees Celsius)
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Confidence interval for number of INP per litre of water (l-1)
+6
+FIN02 aliquot: fin02-m1-l (Mystery suspension 1)
+This drop freeze assay was performed in Leeds
+For this file a temperature ramp was applied at -1 K min-1
+The uncertainty in temperature is 0.4 K
+Number of droplets = 38
+Sample was not diluted
+3
+Confidence intervals are calculated based on the errors in concentration due to dilution, an error in microlitre droplet volume of 30%. Background subtraction was performed based on previous measurements on Leeds MilliQ water, via a linear fit to K vs temperature. The uncertainties in the gradient and y-intercept of this linear fit were propagated into the confidence intervals reported. Poisson counting errors are not included.
+ 
+Temperature (degrees C)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1)
+ -6.67              -9999.0          26551.48597           8000.51128
+ -7.87                 72.0          53869.48581          16220.22064
+ -8.10                 13.8          82019.35467          24671.47341
+ -8.32                 13.2         110984.71145          33367.73020
+ -8.42                  6.0         140826.86246          42323.61372
+ -9.23                 48.6         171491.02432          51555.13578
+ -9.35                  7.2         203220.29092          61079.74183
+-10.25                 54.0         235826.63852          70916.74150
+-10.53                 16.8         269654.66574          81087.22096
+-11.03                 30.0         304589.95937          91614.66540
+-11.18                  9.0         340903.71596         102524.96290
+-11.52                 20.4         417728.64038         125613.29514
+-11.78                 15.6         458431.93916         137859.92384
+-11.99                 12.6         500885.28542         150627.83275
+-12.02                  1.8         545321.05120         163963.34760
+-12.24                 13.2         591717.09242         177919.38229
+-12.59                 21.0         640283.60472         192556.50417
+-12.63                  2.4         691549.08144         207944.47915
+-12.64                  0.6         745609.27164         224164.62479
+-12.77                  7.8         802673.41631         241312.16310
+-13.22                 27.0         862926.86553         259499.67861
+-13.41                 11.4         927285.27303         278861.28319
+-13.44                  1.8         996248.30694         299559.12327
+-13.45                  0.6        1070346.24559         321791.48623
+-13.48                  1.8        1150358.58711         345804.27916
+-13.71                 13.8        1237123.38123         371907.75551
+-13.81                  6.0        1332318.33687         400500.81822
+-13.85                  2.4        1437631.32774         432108.95376
+-13.87                  1.2        1555390.28622         467443.83645
+-14.02                  9.0        1688734.20112         507503.28000
+-14.22                 12.0        1842614.91183         553748.53228
+-14.27                  3.0        2024865.19066         608444.97458
+-14.34                  4.2        2247906.28749         675388.02033
+-14.86                 31.2        2534720.18934         761692.84886
+-15.19                 19.8        2939522.19399         883332.49685
+-15.38                 11.4        3632241.67627        1091276.62216

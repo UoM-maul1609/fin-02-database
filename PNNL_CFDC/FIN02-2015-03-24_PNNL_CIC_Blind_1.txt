@@ -1,0 +1,36 @@
+33 1001
+Kulkarni, Gourihar
+Pacific Northwest National Laboratory (PNNL), Richland, USA, 99352
+PNNL-CIC
+Fifth Ice Nucleation Workshop (FIN-2)
+1 2
+2015 03 24  2015 03 24
+0
+Supersaturation over water (%)
+9
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+-9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999
+Time (s)
+Scan no (#)
+Temperature (K)
+ci temperature (K)
+Time interval (s)
+Residence time (s)
+ci SSw (%)
+INP per cubic metre of air (std m-3)
+ci INP per cubic metre of air (std m-3)
+4
+Dust unknown/ blind test #1
+Murphy and Koop (2005) formulation used to describe saturation vapour pressure over liquid and ice
+Data collected with SSw = constant.
+Evaporation section of the chamber = 241K.
+6
+Confidence intervals for INP are expressed in the same units as the number of INP.
+
+File version is 1.
+
+SSw (%)	Time (s)	scan no (#)	Temperature (K)	ci Temperature (K)	Time interval (s)	Residence time (s)	ci SSw (%)	INP per cubic meter air (std m-3)	ci INP per cubic meter air (std m-3)
+		
+6.6	38220		-9999		247.5		0.8			-9999			7			2.5		9544500					1673225
+7.1	42840		-9999		248.4		0.8			-9999			7			2.5		1532500					268659
+6.8	63900		-9999		248.6		0.8			-9999			7			2.5		10544502				1848533

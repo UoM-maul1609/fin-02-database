@@ -1,0 +1,43 @@
+32  1001
+Schiebel, Thea; Höhler, Kristina
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen
+INKA
+Fifth Ice Nucleation Workshop (FIN-2)
+18  18
+2015 03 25  2016 06 24
+0
+Time from the start of the day (s)
+9
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+-9999
+Scan number (#)
+Temperature (K)
+Confidence interval for temperature (K)
+Supersaturation over water (%)
+Uncertainty in supersaturation over water (%)
+Number of INP per standard cubic meter of air (std m-3)
+Uncertainty in the number of INPs per standard cubic meter of air (std m-3)
+Time interval between previous and this measurement (s)
+Residence time for aerosol particles in instrument (s)
+5
+Aerosol type: BlindA, sampled from AIDA
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (vapour pressure over liquid)
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (saturation vapour pressure over ice)
+For this file temperature was adjusted to that of interest and supersaturation was stepwise increased.
+The confidence interval for the temperature is 1K, the uncertainty in the supersaturation over water is below 5 % and the uncertainty in the INP concentartion is below 20%.
+3
+These files are version 2 of the data analysis.
+ 
+      Time      Scan#       Temp     ciTemp        SSw      ciSSw    INPConc  ciINPConc    TimeInt    ResTime
+       59370            1     248.26       1     -9.788      5.000  1.82684E+004  3.65369E+003          119        8.4
+       59990            1     248.23       1     -5.032      5.000  6.07175E+004  1.21435E+004          119        8.1
+       60840            1     248.24       1      0.178      5.000  6.17106E+005  1.23421E+005          119        7.8
+       61440            1     248.26       1      1.371      5.000  1.41796E+006  2.83591E+005          119        7.8
+       61922            1     248.31       1      3.066      5.000  2.95908E+006  5.91816E+005          123        7.7
+       62520            1     248.28       1      3.995      5.000  4.34509E+006  8.69017E+005           59        7.6
+       64260            2     245.11       1     -9.284      5.000  1.09652E+005  2.19304E+004          120        8.2
+       65100            2     245.25       1     -5.409      5.000  4.96540E+005  9.93081E+004          119        8.0
+       65912            2     245.26       1      0.149      5.000  6.90517E+006  1.38103E+006          127        7.7
+       66750            2     245.27       1      1.393      5.000  1.19655E+007  2.39309E+006          119        7.7
+       67320            2     245.31       1      3.074      5.000  1.70404E+007  3.40809E+006          119        7.6
+       67860            2     245.30       1      4.466      5.000  1.97193E+007  3.94386E+006          119        7.5

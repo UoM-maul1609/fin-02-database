@@ -1,0 +1,121 @@
+27  1001
+Bingemer, Heinz; Schrod, Jann; Weber, Daniel
+Goethe-University Frankfurt am Main, Institute for Atmospheric and Environmental Sciences, Altenhoeferallee 1, 60438 Frankfurt am Main
+FRIDGE as a cold stage with a cooling rate of -1 K min-1
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 03 24  2015 09 24
+             0
+Temperature (K)
+             2
+1.0 1.0
+         -9999
+Number of INP per cubic metre of water (m-3)
+Confidence interval for number of INP per cubic metre of water (m-3)
+             2
+Sample Background Water
+Background Water
+             9
+For this file a temperature ramp was applied at -1 K min-1
+The accuracy of temperature is 0.1K
+The number of INP per cubic metre of water is described by:
+N_INP=1/V_drop*ln(N_drop/N_drop,not frozen),
+where V_drop is the drops volume, N_drop is the total number of drops, N_drop,not frozen is the number of not frozen drops as a function of T.
+Confidence intervals for INP are expressed in the same units as the number of INP.
+They are calculated by Gaussian error propagation
+
+Temperature (KNumber of INP per cubic metre of waterConfidence interval for number of INP per cubic metre of water (m-3)
+
+        253.91                              5.71E+06                                                 4.04E+07
+       253.787                              1.72E+07                                                 4.05E+07
+       253.489                              2.29E+07                                                 4.06E+07
+       253.335                              2.87E+07                                                 4.07E+07
+        253.31                              3.45E+07                                                 4.08E+07
+       253.143                              4.03E+07                                                 4.09E+07
+       252.932                              4.61E+07                                                 4.10E+07
+       252.791                              5.20E+07                                                 4.12E+07
+       252.567                              5.78E+07                                                 4.13E+07
+       252.462                              6.37E+07                                                 4.14E+07
+        252.37                              6.96E+07                                                 4.16E+07
+       252.308                              7.55E+07                                                 4.18E+07
+       252.154                              8.14E+07                                                 4.19E+07
+       251.909                              8.74E+07                                                 4.21E+07
+       251.816                              9.33E+07                                                 4.23E+07
+       251.661                              9.93E+07                                                 4.25E+07
+       251.433                              1.11E+08                                                 4.29E+07
+       251.197                              1.23E+08                                                 4.34E+07
+       251.131                              1.42E+08                                                 4.41E+07
+       250.732                              1.48E+08                                                 4.44E+07
+        250.54                              1.54E+08                                                 4.47E+07
+       250.353                              1.60E+08                                                 4.50E+07
+       250.102                              1.66E+08                                                 4.52E+07
+       249.753                              1.72E+08                                                 4.55E+07
+       249.477                              1.85E+08                                                 4.62E+07
+       249.235                              2.04E+08                                                 4.71E+07
+       248.897                              2.10E+08                                                 4.75E+07
+        248.84                              2.16E+08                                                 4.78E+07
+       248.711                              2.29E+08                                                 4.86E+07
+       248.507                              2.48E+08                                                 4.97E+07
+       248.499                              2.55E+08                                                 5.01E+07
+       248.463                              2.61E+08                                                 5.05E+07
+        248.29                              2.88E+08                                                 5.22E+07
+       248.219                              3.14E+08                                                 5.39E+07
+       248.116                              3.34E+08                                                 5.53E+07
+       248.051                              3.54E+08                                                 5.68E+07
+       247.947                              3.89E+08                                                 5.93E+07
+       247.925                              4.10E+08                                                 6.09E+07
+       247.873                              4.74E+08                                                 6.60E+07
+       247.819                              4.88E+08                                                 6.72E+07
+       247.681                              5.40E+08                                                 7.15E+07
+       247.655                              5.47E+08                                                 7.22E+07
+       247.653                              5.55E+08                                                 7.28E+07
+       247.562                              5.70E+08                                                 7.41E+07
+       247.412                              5.85E+08                                                 7.54E+07
+       247.272                              6.23E+08                                                 7.88E+07
+       247.142                              6.95E+08                                                 8.52E+07
+       247.091                              7.27E+08                                                 8.82E+07
+       247.057                              7.77E+08                                                 9.28E+07
+       246.844                              7.85E+08                                                 9.36E+07
+       246.833                              8.02E+08                                                 9.52E+07
+       246.823                              8.37E+08                                                 9.84E+07
+       246.823                              8.81E+08                                                 1.03E+08
+        246.58                              9.07E+08                                                 1.05E+08
+        246.57                              9.34E+08                                                 1.08E+08
+       246.457                              9.62E+08                                                 1.10E+08
+       246.381                              1.01E+09                                                 1.15E+08
+       246.313                              1.07E+09                                                 1.21E+08
+       246.282                              1.12E+09                                                 1.26E+08
+       246.179                              1.24E+09                                                 1.38E+08
+       246.084                              1.32E+09                                                 1.46E+08
+       246.064                              1.36E+09                                                 1.50E+08
+       245.781                              1.40E+09                                                 1.54E+08
+       245.771                              1.44E+09                                                 1.58E+08
+       245.732                              1.50E+09                                                 1.64E+08
+       245.634                              1.56E+09                                                 1.70E+08
+        245.57                              1.63E+09                                                 1.78E+08
+       245.353                              1.85E+09                                                 2.01E+08
+       245.344                              1.93E+09                                                 2.08E+08
+       245.258                              2.10E+09                                                 2.27E+08
+        245.24                              2.16E+09                                                 2.34E+08
+       245.228                              2.39E+09                                                 2.59E+08
+       245.124                              2.41E+09                                                 2.61E+08
+       245.091                              2.47E+09                                                 2.67E+08
+       244.808                              2.66E+09                                                 2.88E+08
+       244.691                              2.84E+09                                                 3.08E+08
+       244.668                              2.88E+09                                                 3.14E+08
+       244.641                              3.09E+09                                                 3.37E+08
+       244.591                              3.25E+09                                                 3.57E+08
+       244.585                              3.40E+09                                                 3.76E+08
+       244.558                              3.53E+09                                                 3.92E+08
+       244.415                              3.74E+09                                                 4.19E+08
+        244.28                              3.82E+09                                                 4.29E+08
+       244.244                              4.02E+09                                                 4.56E+08
+       244.101                              4.55E+09                                                 5.34E+08
+       244.058                              4.79E+09                                                 5.73E+08
+       243.957                              5.21E+09                                                 6.48E+08
+       243.856                              5.94E+09                                                 8.14E+08
+       243.776                              7.12E+09                                                 1.23E+09
+       243.645                              8.50E+09                                                 2.17E+09
+       243.589                              8.95E+09                                                 2.66E+09
+       243.319                              9.52E+09                                                 3.47E+09
+       243.306                              1.03E+10                                                 5.11E+09

@@ -1,0 +1,44 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 18   2015 06 04 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Tunisian Soil/Desert Dust (SDTo1) #11 2015 03 18 
+For this file the Mainz Cold Chamber temperature was set at -25 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+252.0 	 -9999 	 -9999 	 -9999 	 -9999 	 -9999 	 
+253.0 	 -9999 	 860232255781.3425 	 -9999 	 10053906.7035 	 -9999 	 
+254.0 	 -9999 	 354809834791.0792 	 -9999 	 4146816.1098 	 -9999 	 
+255.0 	 -9999 	 153341000789.2940 	 -9999 	 1792162.6461 	 -9999 	 
+256.0 	 -9999 	 93598335294.2256 	 -9999 	 1093924.2563 	 -9999 	 
+257.0 	 -9999 	 69697647375.1193 	 -9999 	 814586.5718 	 -9999 	 
+258.0 	 -9999 	 50675076349.3671 	 -9999 	 592261.5507 	 -9999 	 
+259.0 	 -9999 	 45600632831.0332 	 -9999 	 532954.3330 	 -9999 	 
+260.0 	 -9999 	 35261854633.7584 	 -9999 	 412120.5573 	 -9999 	 
+261.0 	 -9999 	 28118598664.0736 	 -9999 	 328634.2330 	 -9999 	 
+262.0 	 -9999 	 30304015953.2760 	 -9999 	 354176.1508 	 -9999 	 
+263.0 	 -9999 	 13645678497.5722 	 -9999 	 159482.9508 	 -9999 	 
+264.0 	 -9999 	 13224907038.6872 	 -9999 	 154565.2126 	 -9999 	 

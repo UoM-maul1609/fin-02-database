@@ -1,0 +1,57 @@
+43  1001																	
+"Hiranuma, Naruki; Moehler, Ottmar; Ulrich, Romy; Saathoff, Harald"																	
+"Karlsruhe Institute of Technology (KIT), Institute for Meteorology and Climate Research Atmospheric Aerosol Research (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen"																	
+Name of instrument: AIDA																	
+Fifth Ice Nucleation Workshop (FIN-2)																	
+1 1																	
+2015 03 24  2015 03 24																	
+0																	
+Experiment time (s): time after the start (=0) of each expansion experiment																	
+17																	
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0																	
+-9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999 -9999																	
+Temperature (K)																	
+Pressure (hPa)																	
+SSw (%): derived from the single path TDL data (Fahey et al., 2014 AMT)																	
+INP per cubic metre air (std m-3): based on the WELAS measurements with the ice thresh of 15 micron																	
+low confidence level for INPs (std m-3): INP - 20%INP																	
+upper confidence level for INPs (std m-3): INP + 20%INP																	
+Length of measurement time interval (s)																	
+Upper bound of T within given time interval (K)																	
+Lower bound of T within given time interval (K)																	
+Data processing uncertainty in T (K)																	
+Upper bound of pressure within given time interval (hPa)																	
+Lower bound of pressure within given time interval (hPa)																	
+Data processing uncertainty in pressure (hPa)																	
+Data processing uncertainty in SSw (%)																	
+Droplet inferred by WELAS per cubic metre air  (std m-3)																	
+Total aerosol measured by CPC per cubic metre air  (std m-3)																	
+Dilution corrected total aerosol per cubic metre air  (std m-3)																	
+4																	
+FIN02_17 3/24/2015  12:13:00 PM																	
+Buck-2 (N/A)																	
+Buck-2 (N/A)																	
+																	
+"The uncertainty in temperature is +/- 0.3 K (M�hler et al., 2003 ACP)"																	
+"The uncertainty in INP number is +/- 20% (M�hler et al., 2006 ACP)"																	
+10																	
+"The TDL data is offset by +5% in order to match the expected liquid-phase saturation (Murphy and Koop, 2005 Q. J. R. Meteorol. Soc.) conditions expected for dense supercoold liquid clouds present in AIDA during the immersion freezing event. The reason for this systematic deviation of the TDL measurement from the expected saturation is unclear."																	
+																	
+																	
+These files are version 1 as described in the original specification (contact: Naruki via seong.moon@kit.edu)																	
+Experiment time (s)	Temperature (K)	Pressure (hPa)	SSw (%)	INP per cubic metre air (std m-3)	low cl INP per cubic metre air (std m-3)	high cl INP per cubic metre air (std m-3)	Length of measurement time interval (s)	Upper bound of T within given time interval (K)	Lower bound of T within given time interval (K)	Data processing uncertainty in T (K)	Upper bound of pressure within given time interval (hPa)	Lower bound of pressure within given time interval (hPa)	Data processing uncertainty in pressure (hPa)	Data processing uncertainty in SSw (%)	Droplet inferred by WELAS per cubic metre air  (std m-3)	Total aerosol measured by CPC per cubic metre air  (std m-3)	Dilution corrected total aerosol per cubic metre air  (std m-3)
+																	
+8.09048E+01	2.53567E+02	9.40389E+02	8.58240E-01	6.68314E+05	5.34651E+05	8.01977E+05	2.02900E+01	2.53883E+02	2.53264E+02	2.22955E-01	9.46808E+02	9.33856E+02	4.53865E+00	7.18661E-02	4.66325E+08	8.69673E+08	9.00775E+08
+1.01300E+02	2.53056E+02	9.27340E+02	7.30140E-01	1.28619E+06	1.02895E+06	1.54343E+06	2.05000E+01	2.53264E+02	2.52804E+02	1.46702E-01	9.33856E+02	9.20911E+02	4.60759E+00	7.45530E-02	5.31933E+08	7.82897E+08	8.88415E+08
+1.21645E+02	2.52582E+02	9.15033E+02	5.84300E-02	3.02225E+06	2.41780E+06	3.62670E+06	2.01904E+01	2.52804E+02	2.52351E+02	1.57324E-01	9.20911E+02	9.08942E+02	4.15612E+00	4.20726E-01	5.64731E+08	7.15143E+08	8.76509E+08
+1.41780E+02	2.52122E+02	9.02845E+02	1.53850E-01	6.34033E+06	5.07226E+06	7.60840E+06	2.00801E+01	2.52351E+02	2.51921E+02	1.61793E-01	9.08942E+02	8.97034E+02	4.31095E+00	2.81418E-01	5.80585E+08	7.27778E+08	8.65195E+08
+1.61830E+02	2.51701E+02	8.90909E+02	5.78440E-01	1.07999E+07	8.63992E+06	1.29599E+07	2.00195E+01	2.51921E+02	2.51505E+02	1.55419E-01	8.97034E+02	8.85614E+02	4.33116E+00	2.03528E-01	5.35494E+08	7.17679E+08	8.54055E+08
+1.85910E+02	2.51269E+02	8.77517E+02	-7.08130E-01	1.98637E+07	1.58910E+07	2.38364E+07	2.81406E+01	2.51505E+02	2.51082E+02	1.66841E-01	8.85614E+02	8.70044E+02	5.72542E+00	9.85716E-01	3.68610E+08	7.73080E+08	8.41033E+08
+																	
+																	
+																	
+																	
+																	
+																	
+																	
+																	

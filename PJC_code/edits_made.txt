@@ -1,0 +1,24 @@
+ETH_INC files:
+header lines all wrong. Changed
+
+KIT_AIDA files:
+header lines wrong. Changed.
+
+KIT_COLDSTAGE files:
+2 files: header lines wrong. Changed.
+last file had N/A in so changed to NaN
+
+PNNL file:
+is not NASA Ames..
+
+CNR ISAC filters:
+header lines wrong. Changed.
+
+CSU impingers:
+docx file, changed to txt file
+
+KIT AIDA Aerosol:
+exported to Excel 97 for compatibility with old version of MATLAB
+
+
+

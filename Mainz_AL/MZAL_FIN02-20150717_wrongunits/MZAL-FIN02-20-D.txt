@@ -1,0 +1,40 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 23   2015 07 14 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Soil Dust from Argentina (SDAr01) #20  
+For this file the Mainz Cold Chamber temperature was set at -25 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+256.0 	 -9999 	 -9999 	 -9999 	 -9999 	 -9999 	 
+257.0 	 -9999 	 674745816897.2022 	 -9999 	 8448750.2218 	 -9999 	 
+258.0 	 -9999 	 662959885184.7448 	 -9999 	 8301174.0670 	 -9999 	 
+259.0 	 -9999 	 455437695475.0737 	 -9999 	 5702709.4267 	 -9999 	 
+260.0 	 -9999 	 304828522070.2528 	 -9999 	 3816874.4125 	 -9999 	 
+261.0 	 -9999 	 168963178332.2653 	 -9999 	 2115652.5238 	 -9999 	 
+262.0 	 -9999 	 148448428660.1568 	 -9999 	 1858779.5036 	 -9999 	 
+263.0 	 -9999 	 63782996856.3679 	 -9999 	 798651.2778 	 -9999 	 
+264.0 	 -9999 	 8523212583.5544 	 -9999 	 106722.4018 	 -9999 	 

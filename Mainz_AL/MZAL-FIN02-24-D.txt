@@ -1,0 +1,42 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 25   2015 06 05 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Blind Test Sample #24  2015 03 25
+For this file the Mainz Cold Chamber temperature was set at -24 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+252.0 	 -9999 	 -9999 	 -9999.0000 	 -9999.0000 	 -9999.0000 	 
+253.0 	 -9999 	 1074512.2845 	 -9999.0000 	 12837.9812 	 -9999.0000 	 
+254.0 	 -9999 	 350126.6860 	 -9999.0000 	 4183.2187 	 -9999.0000 	 
+255.0 	 -9999 	 132367.2100 	 -9999.0000 	 1581.4875 	 -9999.0000 	 
+256.0 	 -9999 	 60782.5314 	 -9999.0000 	 726.2132 	 -9999.0000 	 
+257.0 	 -9999 	 36516.4208 	 -9999.0000 	 436.2883 	 -9999.0000 	 
+258.0 	 -9999 	 28070.4645 	 -9999.0000 	 335.3783 	 -9999.0000 	 
+259.0 	 -9999 	 17335.5842 	 -9999.0000 	 207.1209 	 -9999.0000 	 
+260.0 	 -9999 	 6176.4264 	 -9999.0000 	 73.7943 	 -9999.0000 	 
+261.0 	 -9999 	 3819.7963 	 -9999.0000 	 45.6379 	 -9999.0000 	 
+262.0 	 -9999 	 3903.1113 	 -9999.0000 	 46.6333 	 -9999.0000 	 

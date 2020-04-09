@@ -1,0 +1,36 @@
+28  1001															
+Peckhaus, Andreas; Kiselev, Alexei															
+Karlsruher Institut f�r Technologie (KIT), Institut f�r Meteorologie und Klimaforschung, Atmosph�rische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen															
+KIT Cold Stage 															
+Fifth Ice Nucleation Workshop (FIN-2)															
+1															
+2015 03 25  2015 03 25															
+0															
+Temperature (K)															
+5															
+1.0 1.0 1.0 1.0 1.0															
+-9999 -9999 -9999 -9999 -9999															
+Time interval between previous and this measurement (s)															
+Number of INP per litre of water (l-1)															
+Confidence interval for number of INP per litre of water (l-1)															
+Meas. stdev INP per litre water (l-1)															
+3															
+FIN02-MI-G (Mystery Sample)															
+For this file a temperature ramp was applied at -1 K min-1															
+The uncertainty in temperature is 0.2K															
+9															
+Confidence intervals for INP should be expressed in the same units as the number of INP.															
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.															
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only															
+one experiment is done, set this field to -9999).															
+															
+T-Binned/Processed data 															
+Averaged Temperature (K)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1)	Meas. Stdev INP per litre water (l-1)											
+253.3477	214.5667	14139122.2313	8751060.5688	6314218.6437											
+252.4450	199.7617	57387098.0514	23618745.8510	20871871.3393											
+251.4096	263.2120	204861696.4576	36932852.6494	32637539.4169											
+250.3671	327.8258	575849004.9718	44850039.8998	39633952.9734											
+249.4930	380.5868	1488269287.6515	148677963.2323	131386625.6552											
+248.5434	438.7896	3220219674.7393	332898165.3585	294181906.1977											
+247.6175	495.4969	5959531247.8926	705897862.2982	623801511.4565											
+246.6156	626.7338	9186936924.9069	279264781.6199	201500021.2551											

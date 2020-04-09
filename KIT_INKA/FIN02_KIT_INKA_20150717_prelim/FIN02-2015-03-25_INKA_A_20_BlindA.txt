@@ -1,0 +1,45 @@
+32  1001		
+"Schiebel, Thea; Höhler, Kristina"			
+"Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen"		
+"INKA"		
+Fifth Ice Nucleation Workshop (FIN-2)		
+1 1		
+2015 03 25  2015 07 14		
+0		
+Time from the start of the day (seconds)		
+10		
+1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0		
+-9999		
+Supersaturation over water (%)		
+Scan number (#) 		
+Temperature (K)		
+Confidence interval for temperature (K)		
+Time interval between previous and this measurement (s)		
+Residence time for aerosol particles in instrument (s)		
+Uncertainty in supersaturation over water (%)		
+Number of INP per cubic metre of air (std m-3)		
+Confidence interval for number of INP per cubic metre of air (std m-3)		
+Size threshold discriminating between aerosol particles and ice crystals (um)		
+5		
+Dust type / blind sample A, sampled from AIDA		
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (vapour pressure over liquid)		
+Murphy and Koop, Review of the vapour pressures of ice and supercooled water Q.J.R.M.S. (2005) 131. pp. 1539 - 1565. (saturation vapour pressure over ice)		
+For this file temperature was adjusted to that of interest and supersaturation was stepwise increased		
+The uncertainty in temperature is 1K 			
+3		
+These files are version 1 as described in the original specification @ xxxx		
+		
+Time (s)	SSw (%)             Scan number (#)        Temperature (K)    ci Temperature (K)    Time interval (s)              Residence time (s)    ci SSw (%)                     INP per cubic metre air (std m-3)    ci INP per cubic metre air (std m-3)    size bin for ice discrimination (um)	
+		
+59370     -0.10      1     248.3  -9999         119       8.4  -9999.00 1.94035E+004  -9999  -9999
+59990     -0.05      1     248.2  -9999         119       8.1  -9999.00 6.17723E+004  -9999  -9999
+60840      0.00      1     248.2  -9999         119       7.8  -9999.00 6.18329E+005  -9999  -9999
+61440      0.01      1     248.3  -9999         119       7.8  -9999.00 1.42114E+006  -9999  -9999
+61922      0.03      -1     248.3  -9999         123       7.7  -9999.00 2.99026E+006  -9999  -9999
+62520      0.04      -1     248.3  -9999         119       7.6  -9999.00 4.45368E+006  -9999  -9999
+64260     -0.09      2     245.1  -9999         120       8.2  -9999.00 1.10866E+005  -9999  -9999
+65100     -0.05      2     245.2  -9999         119       8.0  -9999.00 4.98887E+005  -9999  -9999
+65912      0.00      2     245.3  -9999         127       7.7  -9999.00 6.93542E+006  -9999  -9999
+66750      0.01      -2     245.3  -9999         119       7.7  -9999.00 1.20390E+007  -9999  -9999
+67320      0.03      -2     245.3  -9999         119       7.6  -9999.00 1.71912E+007  -9999  -9999
+67860      0.04      -2     245.3  -9999         119       7.5  -9999.00 1.99955E+007  -9999  -9999

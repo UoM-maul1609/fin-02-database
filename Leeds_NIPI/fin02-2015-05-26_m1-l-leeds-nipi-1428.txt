@@ -1,0 +1,67 @@
+27	1001
+Price, Hannah
+School of Earth and Environment, University of Leeds, Leeds LS2 9JT, (+44)01133439085
+Leeds Microlitre NIPI (Nucleation by Immersed Particle Instrument)
+Fifth Ice Nucleation Workshop(FIN02) - Mystery Suspensions
+7	15
+2015 06 06	2015 06 06
+0
+Temperature (degrees Celsius)
+4
+1.0	1.0	1.0	1.0
+-9999
+Temperature (degrees Celsius)
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Confidence interval for number of INP per litre of water (l-1)
+6
+FIN02 aliquot: fin02-m1-l (Mystery suspension 1)
+This drop freeze assay was performed in Leeds
+For this file a temperature ramp was applied at -1 K min-1
+The uncertainty in temperature is 0.4 K
+Number of droplets = 41
+Sample was diluted by a factor of 0.1 (numbers of INP are reported per litre of water in the original suspension)
+3
+Confidence intervals are calculated based on the errors in concentration due to dilution, an error in microlitre droplet volume of 30%. Background subtraction was performed based on previous measurements on Leeds MilliQ water, via a linear fit to K vs temperature. The uncertainties in the gradient and y-intercept of this linear fit were propagated into the confidence intervals reported. Poisson counting errors are not included.
+ 
+Temperature (degrees C)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1)
+-11.26              -9999.0         238168.10150          74104.24278
+-11.91                 39.0         488454.03798         150055.34765
+-12.07                  9.6         747361.16705         227976.69615
+-12.21                  8.4        1013251.41803         307979.06765
+-12.63                 25.2        1284550.27218         390178.82630
+-12.87                 14.4        1564483.38110         474692.34263
+-13.42                 33.0        1849509.51507         561662.51519
+-13.44                  1.2        2147839.78863         651218.88460
+-13.47                  1.8        2455254.03932         743532.19896
+-13.57                  6.0        2771703.99970         838778.26487
+-13.75                 10.8        3097616.91150         937149.34130
+-13.86                  6.6        3435339.64783        1038854.51830
+-13.97                  6.6        3784896.10531        1144129.15078
+-14.08                  6.6        4147148.68178        1253232.88893
+-14.60                 31.2        4516806.71926        1366464.25157
+-14.98                 22.8        4902124.61460        1484136.25153
+-15.22                 14.4        5305362.60928        1606608.88907
+-15.24                  1.2        5730519.40448        1734285.88151
+-15.28                  2.4        6174146.68088        1867640.34209
+-15.29                  0.6        6639121.79100        2007198.65187
+-15.39                  6.0        7124717.85218        2153570.79936
+-15.51                  7.2        7634747.11616        2307453.20436
+-15.61                  6.0        8172879.96775        2469656.77014
+-15.74                  7.8        8740991.80869        2641135.23555
+-15.76                  1.2        9346686.01143        2823008.01673
+-15.94                 10.8        9986878.86587        3016629.07759
+-16.01                  4.2       10674674.89249        3223608.74875
+-16.13                  7.2       11411942.59441        3445935.98698
+-16.17                  2.4       12211053.70615        3686063.97345
+-16.21                  2.4       13079828.19780        3947098.07994
+-16.43                 13.2       14025128.48933        4233036.70678
+-16.79                 21.6       15064224.85900        4549135.52155
+-16.87                  4.8       16238507.61369        4902486.51123
+-17.35                 28.8       17549708.68154        5303112.65673
+-17.60                 15.0       19076493.99198        5765582.68673
+-17.73                  7.8       20891391.51450        6312553.73353
+-18.05                 19.2       23100210.66873        6982013.03713
+-18.07                  1.2       25975509.54958        7845050.82894
+-18.37                 18.0       30005654.91394        9061471.03431
+-18.63                 15.6       36913114.86629       11140929.03078

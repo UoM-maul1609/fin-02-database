@@ -1,0 +1,59 @@
+32  1001
+Reicher, Naama; Rudich, Yinon
+The Weizmann Institute of Science, Rehovot, Israel
+WeIzmann Supercooled Droplets Observation on Microarray (WISDOM)
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 03 12  2015 03 12
+0
+Temperature (K)
+5
+1.0 1.0 1.0 1.0 1.0
+-9999 -9999 -9999 -9999 -9999
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Confidence interval for number of INP per litre of water (l-1)
+Number of INP per cubic metre of air (std m-3)
+Confidence interval for number of INP per cubic metre of air (std m-3)
+3
+Dust #15   
+For this file a temperature ramp was applied at -1 K min-1
+The uncertainty in temperature is 0.2 (1 standard deviation)
+9
+Confidence intervals for INP should be expressed in the same units as the number of INP.
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only
+one experiment is done, set this field to -9999).
+
+These files are version 1 as described in the original specification @ xxxx
+
+Temperature (K)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1) 	INP per cubic metre air (std m-3)	ci INP per cubic metre air (std m-3)
+265	-9999	3253808200	-9999	37870409.82	-9999
+264	60	9395225991	-9999	109349118.6	-9999
+263	60	12352442803	-9999	143767561.7	-9999
+262	60	15536081598	-9999	180821284.2	-9999
+261	60	18672697589	-9999	217327717.8	-9999
+260	60	22048060092	-9999	256612873.3	-9999
+259	60	25619564881	-9999	298180888.9	-9999
+258	60	27128568568	-9999	315743875	-9999
+257	60	27128568568	-9999	315743875	-9999
+256	60	27605075541	-9999	321289842.4	-9999
+255	60	29906761261	-9999	348078692.9	-9999
+254	60	31216821079	-9999	363326211.9	-9999
+253	60	31806453947	-9999	370188828.5	-9999
+252	60	33256004588	-9999	387059852.7	-9999
+251	60	33256004588	-9999	387059852.7	-9999
+250	60	34023398529	-9999	395991394.2	-9999
+249	60	34023398529	-9999	395991394.2	-9999
+248	60	34023398529	-9999	395991394.2	-9999
+247	60	34023398529	-9999	395991394.2	-9999
+246	60	34023398529	-9999	395991394.2	-9999
+245	60	34023398529	-9999	395991394.2	-9999
+244	60	34706149128	-9999	403937789.2	-9999
+243	60	38114989188	-9999	443612583.2	-9999
+242	60	38114989188	-9999	443612583.2	-9999
+241	60	38114989188	-9999	443612583.2	-9999
+240	60	38114989188	-9999	443612583.2	-9999
+239	60	38114989188	-9999	443612583.2	-9999
+238	60	38114989188	-9999	443612583.2	-9999
+237	60	44606408816	-9999	519164891.9	-9999

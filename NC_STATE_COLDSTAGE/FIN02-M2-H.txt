@@ -1,0 +1,65 @@
+37  1001
+Petters, Markus (markus_petters@ncsu.edu); Taylor, Hans; Petters, Sarah; Scott, Margaret; Hester, Mary; Goodnight, Seth; Wu, Mark;
+North Carolina State University, Raleigh, North Carolina, USA
+Karlsruher Institut für Technologie (KIT), Institut für Meteorologie und Klimaforschung, Atmosphärische Aerosolforschung (IMK-AAF), Herrmann-von-Helmholtz-Platz 1, 76344 Eggenstein-Leopoldshafen
+NC State Cold Stage
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 05 20
+0
+Time from start of day (seconds)
+6
+1.0 1.0 1.0 1.0 1.0 1.0
+-9999 -9999 -9999 -9999 -9999 -9999
+Temperature (K)
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Confidence interval for temperature @ INP concentration (K)
+3
+FIN02-M2-H
+For this file a temperature ramp was applied at -2 K min-1
+The uncertainty in temperature is 0.1 K (1 standard deviation)
+15
+Confidence intervals are expressed as margin of error that is 2 standard deviations away from the best estimate.
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats.  Confidence intervals
+are expressed in +/- temperature coordinates.
+-----------------------------------------------------------------------------------------------------------------
+Experiment description: each sample was ran 3 times undiluted, 3 times at 1% dilution (1:100) and 3 times at 0.1% diltution (1:1000), experiments were
+combined and binned at 1-degree intervals.  Raw data is available upon request.
+-----------------------------------------------------------------------------------------------------------------
+Conversion factors:
+Noise subtraction for undiluted samples: FIN02
+Noise subtraction for diluted samples: In-house HPLC water
+-----------------------------------------------------------------------------------------------------------------
+The file format has been altered from the original specification.
+
+Time (s)        Temperature (K)    Time interval (s)    INP per litre water (l-1)    ci Tf (K)
+
+-9999              276.0               -9999                -9999                        -9999.00
+-9999              275.0               30                   -9999                        -9999.00
+-9999              274.0               30                   -9999                        -9999.00
+-9999              273.0               30                   -9999                        -9999.00
+-9999              272.0               30                   -9999                        -9999.00
+-9999              271.0               30                   -9999                        -9999.00
+-9999              270.0               30                   -9999                        -9999.00
+-9999              269.0               30                   -9999                        -9999.00
+-9999              268.0               30                   -9999                        -9999.00
+-9999              267.0               30                   -9999                        -9999.00
+-9999              266.0               30                   -9999                        -9999.00
+-9999              265.0               30                   -9999                        -9999.00
+-9999              264.0               30                   87006                        0.59    
+-9999              263.0               30                   162319                       0.81    
+-9999              262.0               30                   286531                       1.02    
+-9999              261.0               30                   445651                       1.16    
+-9999              260.0               30                   747939                       0.35    
+-9999              259.0               30                   1285479                      0.34    
+-9999              258.0               30                   2418194                      0.30    
+-9999              257.0               30                   5178949                      0.19    
+-9999              256.0               30                   10343557                     0.80    
+-9999              255.0               30                   29798591                     1.12    
+-9999              254.0               30                   75369402                     0.85    
+-9999              253.0               30                   168067694                    0.82    
+-9999              252.0               30                   443483212                    0.89    
+-9999              251.0               30                   1254514905                   0.78    
+-9999              250.0               30                   2284357393                   0.65    
+-9999              249.0               30                   3775767523                   0.46    

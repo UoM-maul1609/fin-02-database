@@ -1,0 +1,43 @@
+32  1001
+Reicher, Naama; Rudich, Yinon
+The Weizmann Institute of Science, Rehovot, Israel
+WeIzmann Supercooled Droplets Observation on Microarray (WISDOM)
+Fifth Ice Nucleation Workshop (FIN-2)
+1 1
+2015 03 12  2015 03 12
+0
+Temperature (K)
+5
+1.0 1.0 1.0 1.0 1.0
+-9999 -9999 -9999 -9999 -9999
+Time interval between previous and this measurement (s)
+Number of INP per litre of water (l-1)
+Confidence interval for number of INP per litre of water (l-1)
+Number of INP per cubic metre of air (std m-3)
+Confidence interval for number of INP per cubic metre of air (std m-3)
+3
+Dust #11   
+For this file a temperature ramp was applied at -1 K min-1
+The uncertainty in temperature is 0.2 (1 standard deviation)
+9
+Confidence intervals for INP should be expressed in the same units as the number of INP.
+They are to be expressed as margin of error that is 2 standard deviations away from the best estimate.
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only
+one experiment is done, set this field to -9999).
+
+These files are version 1 as described in the original specification @ xxxx
+
+Temperature (K)	Time interval (s)	INP per litre water (l-1)	ci INP per litre water (l-1) 	INP per cubic metre air (std m-3)	ci INP per cubic metre air (std m-3)
+248	-9999	130818879.7	-9999	1528997.735	-9999
+247	60	163605689.9	-9999	1912206.631	-9999
+246	60	163605689.9     -9999	1912206.631	-9999
+245	60	229278281.1	-9999	2679781.184	-9999
+244	60	361021212	-9999	4219579.133	-9999
+243	60	592858683.5	-9999	6929271.874	-9999
+242	60	960534803.8	-9999	11226632.9	-9999
+241	60	1162844957	-9999	13591213.35	-9999
+240	60	1468681032	-9999	17165794.23	-9999
+239	60	2019567810	-9999	23604502.75	-9999
+238	60	3150045027	-9999	36817405.25	-9999
+237	60	6003106586	-9999	70163697.99	-9999
+236	60	1.24575E+11	-9999	1456016494	-9999

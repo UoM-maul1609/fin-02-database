@@ -1,0 +1,40 @@
+31  1001 
+Szakall, Miklos; Eppers, Oliver 
+Johannes Gutenberg University Mainz, Germany, Institute for Atmospheric Physics, Wind Tunnel Laboratory, D-55128 Mainz  
+Acoustic Levitator at the Mainz Wind Tunnel Laboratory 
+Fifth Ice Nucleation Workshop (FIN-2) 
+1 1 
+2015 03 16   2015 06 12 
+0 
+Temperature (K) 
+5 
+1.0 1.0 1.0 1.0 1.0 
+-9999 -9999 -9999 -9999 -9999 
+Time interval between previous and this measurement (s) 
+Number of INP per litre of water (l-1) 
+Confidence interval for number of INP per litre of water (l-1) 
+Number of INP per cubic metre of air (std m-3) 
+Confidence interval for number of INP per cubic metre of air (std m-3) 
+3 
+ Illite NX IS03 #7 2015 03 16   
+For this file the Mainz Cold Chamber temperature was set at -27 C. The drop surface temp was measured by an infrared thermometer. 
+The uncertainty in temperature is 0.5 K 
+9 
+Confidence intervals for INP have not yet been derived. 
+They are going to be expressed as margin of error that is 2 standard deviations away from the best estimate. 
+(i.e. 1.96*s/sqrt(N), where s is the standard deviation and N is the number of repeats. If only 
+one experiment is done, set this field to -9999). INPs are without background supression.
+ 
+These files are version 1 as described in the original specification @ xxxx 
+ 
+Temperature (K) 	 Time interval (s) 	 INP per litre water (l-1) 	 ci INP per litre water (l-1) 	 INP per cubic metre air (std m-3) 	 ci INP per cubic metre air (std m-3) 
+ 
+251.0 	 -9999 	 100521795.3076 	 -9999 	 1130870.1972 	 -9999 	 
+252.0 	 -9999 	 74531174.5307 	 -9999 	 838475.7135 	 -9999 	 
+253.0 	 -9999 	 58508230.6260 	 -9999 	 658217.5945 	 -9999 	 
+254.0 	 -9999 	 54849086.0726 	 -9999 	 617052.2183 	 -9999 	 
+255.0 	 -9999 	 34495645.7137 	 -9999 	 388076.0143 	 -9999 	 
+256.0 	 -9999 	 21644614.7188 	 -9999 	 243501.9156 	 -9999 	 
+257.0 	 -9999 	 7958512.4301 	 -9999 	 89533.2648 	 -9999 	 
+258.0 	 -9999 	 7958512.4301 	 -9999 	 89533.2648 	 -9999 	 
+259.0 	 -9999 	 7702435.1116 	 -9999 	 86652.3950 	 -9999 	 
