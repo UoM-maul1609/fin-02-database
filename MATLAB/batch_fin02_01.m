@@ -2,7 +2,8 @@
 
 % Read the following
 % Bielefeld
-dir1='../Bielefeld/';
+cd readscripts/
+dir1='../../Bielefeld/';
 d=dir([dir1,'*.txt']);
 for i=1:length(d)
     BIELEFELD(i).DAT=...
@@ -10,7 +11,7 @@ for i=1:length(d)
 end
 
 % CNR_ISAC_filters
-dir1='../CNR_ISAC_filters/';
+dir1='../../CNR_ISAC_filters/';
 d=dir([dir1,'*.prn']);
 for i=1:length(d)
     CNR_ISAC(i).DAT=...
@@ -19,7 +20,7 @@ end
 
 
 % CSU_CFDC - needs updating to latest files
-dir1='../CSU_CFDC/';
+dir1='../../CSU_CFDC/';
 d=dir([dir1,'*.na']);
 for i=1:length(d)
     CSU_CFDC(i).DAT=...
@@ -27,7 +28,7 @@ for i=1:length(d)
 end
 
 % CSU_impinger
-dir1='../CSU_impinger/';
+dir1='../../CSU_impinger/';
 d=dir([dir1,'*.txt']);
 for i=1:length(d)
     CSU_impinger(i).DAT=...
@@ -36,7 +37,7 @@ end
 
 
 % ETH_INC
-dir1='../ETH_INC/';
+dir1='../../ETH_INC/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     ETH_INC(i).DAT=...
@@ -44,7 +45,7 @@ for i=1:length(d)
 end
 
 % KIT_AIDA
-dir1='../KIT_AIDA/';
+dir1='../../KIT_AIDA/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     KIT_AIDA(i).DAT=...
@@ -53,7 +54,7 @@ end
 
 
 % KIT_COLDSTAGE
-dir1='../KIT_COLDSTAGE/KIT_ColdStage/';
+dir1='../../KIT_COLDSTAGE/KIT_ColdStage/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     KIT_COLDSTAGE(i).DAT=...
@@ -62,7 +63,7 @@ end
 
 
 % KIT_INKA
-dir1='../KIT_INKA/';
+dir1='../../KIT_INKA/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     KIT_INKA(i).DAT=...
@@ -73,7 +74,7 @@ end
 
 
 % Leeds_NIPI
-dir1='../Leeds_NIPI/';
+dir1='../../Leeds_NIPI/';
 d=dir([dir1,'fin*.txt']);
 for i=1:length(d)
     Leeds_NIPI(i).DAT=...
@@ -82,7 +83,7 @@ end
 
 
 % Leipzig_SPIN
-dir1='../Leipzig_SPIN/';
+dir1='../../Leipzig_SPIN/';
 d=dir([dir1,'SPIN*.txt']);
 for i=1:length(d)
     Leipzig_SPIN(i).DAT=...
@@ -90,7 +91,7 @@ for i=1:length(d)
 end
 
 % Mainz_AL
-dir1='../Mainz_AL/';
+dir1='../../Mainz_AL/';
 d=dir([dir1,'MZAL-FIN*.txt']);
 for i=1:length(d)
     Mainz_AL(i).DAT=...
@@ -100,7 +101,7 @@ for i=1:length(d)
 end
 
 % MIT_SPIN
-dir1='../MIT_SPIN/';
+dir1='../../MIT_SPIN/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     MIT_SPIN(i).DAT=...
@@ -109,7 +110,7 @@ end
 
 
 % NC_STATE_COLDSTAGE
-dir1='../NC_STATE_COLDSTAGE/';
+dir1='../../NC_STATE_COLDSTAGE/';
 d=dir([dir1,'FIN*.txt']);
 for i=1:2
     NC_STATE_CS(i).DAT=...
@@ -122,7 +123,7 @@ end
 
 
 % PNNL_CFDC
-dir1='../PNNL_CFDC/';
+dir1='../../PNNL_CFDC/';
 d=dir([dir1,'FIN*2015-03-*.txt']);
 for i=1:length(d)
     PNNL_CFDC(i).DAT=...
@@ -131,7 +132,7 @@ end
 
 
 % TAMU_CFDC
-dir1='../TAMU_CFDC/20161101/';
+dir1='../../TAMU_CFDC/20161101/';
 d=dir([dir1,'*.csv']);
 for i=1:length(d)
     TAMU_CFDC(i).DAT=...
@@ -140,7 +141,7 @@ for i=1:length(d)
 end
 
 % Frankfurt FRIDGE deposition
-dir1='../Frankfurt_FRIDGE/deposition/';
+dir1='../../Frankfurt_FRIDGE/deposition/';
 d=dir([dir1,'*.prn']);
 for i=1:length(d)
     FRANKFURT_FRIDGE_D(i).DAT=...
@@ -148,7 +149,7 @@ for i=1:length(d)
 end
 
 % Frankfurt FRIDGE wet suspension impinger
-dir1='../Frankfurt_FRIDGE/wet suspension/';
+dir1='../../Frankfurt_FRIDGE/wet suspension/';
 d=dir([dir1,'*Impinger*.prn']);
 for i=1:length(d)
     FRANKFURT_FRIDGE_WI(i).DAT=...
@@ -168,7 +169,7 @@ for i=1:length(d)
 end
 
 % Weizmann
-dir1='../Weizmann/';
+dir1='../../Weizmann/';
 d=dir([dir1,'FIN02_*.txt']);
 for i=1:length(d)
     Weizmann(i).DAT=...
@@ -176,14 +177,14 @@ for i=1:length(d)
 end
 
 % TU Wien
-dir1='../TU Wien/';
+dir1='../../TU Wien/';
 d=dir([dir1,'FIN02_*.txt']);
 for i=1:length(d)
     TUWien(i).DAT=...
         readtuwien01([dir1,d(i).name]);
 end
 
-
+cd ../
 % now do plots
 
 
