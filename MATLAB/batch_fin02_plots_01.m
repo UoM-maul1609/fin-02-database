@@ -1,6 +1,6 @@
 % program to plot out data for comparisons
 
-figure('name','mystery samples');
+figure('name','Blind data - per unit volume');
 
 
 % Bielefeld - +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -326,7 +326,7 @@ errorbar(Temp,...
 
 % ETH++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 % 2nd is FIN02-2015-03-24_PINC_Blind2@NAUA-23.txt
-iplt1=3;
+iplt1=2;
 iplt2_min=1;
 iplt2_max=length(ETH_INC(iplt1).DAT);
 Temp=[];
@@ -750,7 +750,7 @@ set(gca,'GridColor',[1 1 1])
 set(gca,'GridAlpha',1)
 set(gca,'yscale','log')
 set(gca,'YTick',10.^[0:1:13]);
-ylim([1 10^13]);
+ylim([1e3 10^13]);
 
 xlabel('Temperature (K)')
 ylabel('Number of INP per L^{-1} of water');
@@ -940,7 +940,7 @@ set(gca,'GridColor',[1 1 1])
 set(gca,'GridAlpha',1)
 set(gca,'yscale','log')
 set(gca,'YTick',10.^[0:1:13]);
-ylim([1 10^13]);
+ylim([1e3 10^13]);
 
 xlabel('Temperature (K)')
 ylabel('Number of INP per L^{-1} of water');
@@ -1101,5 +1101,5 @@ lh=legend({'BINARY','KIT-CS','NCSU-CS','M-AL','NIPI','VODCA',...
     'WISDOM','IS','FRIDGE-IMM'})
 legend boxoff;
 
-
+set(gcf,'InvertHardCopy','Off');
 
