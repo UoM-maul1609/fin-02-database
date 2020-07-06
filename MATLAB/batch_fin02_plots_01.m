@@ -190,7 +190,7 @@ INPa=[];
 ci_INPa=[];
 
 for iplt2=iplt2_min:iplt2_max
-    ind=find(CSU_CFDC(iplt1).DAT(iplt2).SSw>0 & ...
+    ind=find(CSU_CFDC(iplt1).DAT(iplt2).SSw>=4 &CSU_CFDC(iplt1).DAT(iplt2).SSw<4.5 & ...
         CSU_CFDC(iplt1).DAT(iplt2).Break_Flag==0);
     Temp=[Temp,mean(CSU_CFDC(iplt1).DAT(iplt2).Temp(ind)+273.15)];
     INPa=[INPa,mean(CSU_CFDC(iplt1).DAT(iplt2).INP(ind))];
@@ -553,7 +553,7 @@ INPa=[];
 ci_INPa=[];
 
 for iplt2=iplt2_min:iplt2_max
-    ind=find(CSU_CFDC(iplt1).DAT(iplt2).SSw>0 & ...
+    ind=find(CSU_CFDC(iplt1).DAT(iplt2).SSw>=4 &CSU_CFDC(iplt1).DAT(iplt2).SSw<4.5 & ...
         CSU_CFDC(iplt1).DAT(iplt2).Break_Flag==0);
     Temp=[Temp,mean(CSU_CFDC(iplt1).DAT(iplt2).Temp(ind)+273.15)];
     INPa=[INPa,mean(CSU_CFDC(iplt1).DAT(iplt2).INP(ind))];

@@ -21,7 +21,7 @@ end
 
 % CSU_CFDC - needs updating to latest files
 dir1='../../CSU_CFDC/';
-d=dir([dir1,'*.na']);
+d=dir([dir1,'FIN*.txt']);
 for i=1:length(d)
     CSU_CFDC(i).DAT=...
         readcsu_cfdc01([dir1,d(i).name]);
