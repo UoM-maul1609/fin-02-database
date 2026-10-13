@@ -7,6 +7,7 @@ mapping is fixed so an instrument looks the same in every figure.
 from __future__ import annotations
 
 import matplotlib as mpl
+import numpy as np
 import matplotlib.pyplot as plt
 
 from .config import FIGURES, instruments
@@ -84,7 +85,48 @@ def panel_letter(ax, letter, x=-0.02, y=1.02):
             ha="right", va="bottom", color=INK)
 
 
+def _fix_log_axis(axis):
+    """One labelled major tick per decade (every second decade labelled when
+    the axis spans more than eleven), minor ticks at 2-9 for short ranges."""
+    from matplotlib import ticker
+    if axis.get_scale() != "log" or not isinstance(axis.get_major_locator(), ticker.LogLocator):
+        return
+    lo, hi = sorted(axis.get_view_interval())
+    if lo <= 0:
+        return
+    span = np.log10(hi) - np.log10(lo)
+    axis.set_major_locator(ticker.LogLocator(base=10, numticks=100))
+    step = 2 if span > 11.5 else 1
+    def fmt(v, _):
+        e = int(round(np.log10(v)))
+        return f"$10^{{{e}}}$" if e % step == 0 else ""
+    axis.set_major_formatter(ticker.FuncFormatter(fmt))
+    if span <= 4.5:
+        axis.set_minor_locator(ticker.LogLocator(base=10, subs=np.arange(2, 10), numticks=200))
+    else:
+        axis.set_minor_locator(ticker.NullLocator())
+    axis.set_minor_formatter(ticker.NullFormatter())
+
+
+def fix_log_axes(fig):
+    for ax in fig.axes:
+        _fix_log_axis(ax.xaxis)
+        _fix_log_axis(ax.yaxis)
+
+
+CHAMBER_TITLE = "Symbol fill (CFDCs)"
+
+
+def chamber_handles(ms=5):
+    """Legend entries explaining the filled/open convention for CFDC data."""
+    return [plt.Line2D([], [], ls="none", marker="o", color=INK2, mfc=INK2, ms=ms,
+                       label="filled: sampled from NAUA"),
+            plt.Line2D([], [], ls="none", marker="o", color=INK2, mfc="white", mew=0.9, ms=ms,
+                       label="open: sampled from AIDA")]
+
+
 def save(fig, name):
+    fix_log_axes(fig)
     for ext in ("pdf", "png"):
         fig.savefig(FIGURES / f"{name}.{ext}")
     plt.close(fig)

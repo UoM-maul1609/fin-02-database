@@ -58,8 +58,8 @@ def fig_timeline(D):
     insts = [i for i, sp in instruments().items() if sp["kind"] in ("cfdc", "filter")]
     fig = plt.figure(figsize=(7.2, 7.3))
     gs = fig.add_gridspec(5, 1, height_ratios=[1.5, 1, 0.22, 1.5, 1], hspace=0.12)
-    days = {"2015-03-24": ("Arizona Test Dust", ["NAUA22", "NAUA23", "AIDA17", "AIDA18"], "AIDA18 (ASD)"),
-            "2015-03-25": ("Argentinian soil dust", ["NAUA24", "NAUA25", "AIDA19", "AIDA20"], "AIDA20 (ATD)")}
+    days = {"2015-03-24": ("Arizona Test Dust", ["NAUA22", "NAUA23", "AIDA17", "AIDA18"], "AIDA18 expansion\n(other dust: ASD)"),
+            "2015-03-25": ("Argentinian soil dust", ["NAUA24", "NAUA25", "AIDA19", "AIDA20"], "AIDA20 expansion\n(other dust: ATD)")}
     for k, (day, (title, ss, other)) in enumerate(days.items()):
         ax = fig.add_subplot(gs[3 * k])
         axl = fig.add_subplot(gs[3 * k + 1], sharex=ax)
@@ -73,19 +73,20 @@ def fig_timeline(D):
         for a, b in smp[ss[0]]["windows"][:4]:
             for axx in (ax, axl):
                 axx.axvspan(aer.hms(a) / 3600, aer.hms(b) / 3600, color=P.CAT[7], alpha=0.08, lw=0)
-        ax.text(aer.hms(smp[ss[0]]["windows"][0][0]) / 3600 + 0.08, 0.05, "impinger\nsampling",
-                fontsize=6.5, color=P.CAT[7], va="bottom", transform=ax.get_xaxis_transform())
         for s in ss[2:]:
             tr = aer.hms(smp[s]["tref"]) / 3600
             for axx in (ax, axl):
                 axx.axvline(tr, color=P.INK, lw=0.8, ls=":")
-            lab = s if s == ss[2] else other
-            ax.text(tr - 0.08, 0.95, f"{lab}\nexpansion", fontsize=6.3, ha="right", va="top",
+            lab = f"{s}\nexpansion" if s == ss[2] else other
+            ax.text(tr - 0.08, 0.95, lab, fontsize=6.3, ha="right", va="top",
                     color=P.INK2, transform=ax.get_xaxis_transform())
         ax.set_yscale("log")
         ax.set_ylabel("Surface\n(10$^{-3}$ m$^2$ m$^{-3}$)")
         ax.set_title(f"{day}: {title}", loc="left")
-        ax.legend(loc="upper right", fontsize=6.5, bbox_to_anchor=(1.0, 0.8))
+        hh, _ = ax.get_legend_handles_labels()
+        hh.append(plt.Line2D([], [], color=P.INK, lw=0.8, ls=":", label="start of AIDA expansion"))
+        hh.append(plt.Rectangle((0, 0), 1, 1, color=P.CAT[7], alpha=0.15, lw=0, label="impinger sampling"))
+        ax.legend(handles=hh, loc="upper right", fontsize=6.3, bbox_to_anchor=(1.0, 0.78))
         plt.setp(ax.get_xticklabels(), visible=False)
         P.panel_letter(ax, "ab"[k])
         for j, inst in enumerate(insts):
@@ -165,8 +166,10 @@ def fig_drop_spectra(D):
     fig, axs = plt.subplots(2, 2, figsize=(7.2, 6.2))
     panels = [("NAUA22", "inp_a", "INP per m$^3$ air"), ("NAUA24", "inp_a", "INP per m$^3$ air"),
               ("M2", "inp_w", "INP per L suspension"), ("M1", "inp_w", "INP per L suspension")]
-    titles = {"NAUA22": "ATD, impinger (NAUA22)", "NAUA24": "ASD, impinger (NAUA24)",
-              "M2": "ATD, bulk suspension (M2)", "M1": "ASD, bulk suspension (M1)"}
+    titles = {"NAUA22": "ATD: airborne dust, impinger sample (NAUA22)",
+              "NAUA24": "ASD: airborne dust, impinger sample (NAUA24)",
+              "M2": "ATD: suspension of weighed powder (M2)",
+              "M1": "ASD: suspension of weighed powder (M1)"}
     insts = sorted(d.instrument.unique(), key=lambda i: list(P.STYLE).index(i))
     for k, (ax, (s, col, ylab)) in enumerate(zip(axs.flat, panels)):
         g = d[d["sample"] == s]
@@ -184,7 +187,7 @@ def fig_drop_spectra(D):
             ax.plot(gi.T_K, gi[col], P.marker(inst), color=P.color(inst), ms=ms, ls="none",
                     alpha=0.85 if len(gi) > 100 else 1, mew=0, zorder=2)
         ax.set_yscale("log")
-        ax.set_title(titles[s], loc="left")
+        ax.set_title(titles[s], loc="left", fontsize=8)
         ax.set_ylabel(ylab)
         ax.set_xlim(234, 274)
         P.panel_letter(ax, "abcd"[k])
@@ -226,11 +229,16 @@ def fig_agreement(D):
     fig = plt.figure(figsize=(7.2, 7.4))
     gs = fig.add_gridspec(3, 2, height_ratios=[0.8, 1, 1], hspace=0.42, wspace=0.08)
     ax0 = fig.add_subplot(gs[0, :])
-    cols = {"NAUA22": P.CAT[7], "M2": P.CAT[0], "NAUA24": P.CAT[1], "M1": P.CAT[6]}
-    labs = {"NAUA22": "ATD impinger", "M2": "ATD bulk", "NAUA24": "ASD impinger", "M1": "ASD bulk"}
+    # colour = preparation (as in Figs 5 and 7), line style and marker = dust
+    cols = {"NAUA22": P.PREP_COLOR["impinger"], "NAUA24": P.PREP_COLOR["impinger"],
+            "M2": P.PREP_COLOR["bulk"], "M1": P.PREP_COLOR["bulk"]}
+    lss = {"NAUA22": ("-", "o"), "M2": ("-", "o"), "NAUA24": ("--", "s"), "M1": ("--", "s")}
+    labs = {"NAUA22": "ATD, impinger sample", "M2": "ATD, bulk suspension",
+            "NAUA24": "ASD, impinger sample", "M1": "ASD, bulk suspension"}
     for s in ["NAUA22", "M2", "NAUA24", "M1"]:
         e = ens[ens["sample"] == s].sort_values("Tbin")
-        ax0.plot(e.Tbin, 10 ** e.sd, "-" if s.startswith("NAUA") else "--", color=cols[s], label=labs[s])
+        ax0.plot(e.Tbin, 10 ** e.sd, lss[s][0], marker=lss[s][1], ms=3, color=cols[s],
+                 mfc=cols[s] if lss[s][1] == "o" else "white", mew=0.9, label=labs[s])
     ax0.set_yscale("log")
     ax0.set_yticks([1, 2, 3, 5, 10])
     ax0.set_yticklabels(["1", "2", "3", "5", "10"])
@@ -258,7 +266,7 @@ def fig_agreement(D):
         ax.set_yticks(ticks)
         ax.set_yticklabels(["×0.03", "×0.1", "×0.3", "×1", "×3", "×10", "×30"] if k % 2 == 0 else [])
         ax.set_xlim(236, 270)
-        ax.set_title(labs[s], loc="left", fontsize=8)
+        ax.set_title(f"{labs[s]} ({s})", loc="left", fontsize=8)
         if k % 2 == 0:
             ax.set_ylabel("instrument ÷ median\nof the others")
         if k >= 2:
@@ -306,7 +314,11 @@ def two_population_fits(D, n_boot=300):
 
 def fig_impinger_vs_bulk(D, fits=None):
     bb, fits = fits if fits is not None else two_population_fits(D)
-    fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.4), sharey=True)
+    fig = plt.figure(figsize=(7.2, 5.4))
+    gs = fig.add_gridspec(2, 2, height_ratios=[1.35, 0.8], hspace=0.42, wspace=0.08)
+    axs = [fig.add_subplot(gs[0, 0])]
+    axs.append(fig.add_subplot(gs[0, 1], sharey=axs[0]))
+    axr = fig.add_subplot(gs[1, :])
     T = np.linspace(TWO_POP_TMIN, 268, 200)
     rows = []
     for k, (ax, dust) in enumerate(zip(axs, DUSTS)):
@@ -347,6 +359,34 @@ def fig_impinger_vs_bulk(D, fits=None):
                      "null_rmse_log10": F["null"]["rmse_log10"], "n_bins": f["n"],
                      "frac_boot_f1_gt_f2": float((boot.f1 > boot.f2).mean())})
     axs[0].set_ylabel("$n_{s,\\mathrm{BET}}$ (m$^{-2}$)")
+    axs[1].tick_params(labelleft=False)
+    # (c) ratio impinger / bulk: data (1-K ensemble medians) and two-population model
+    axr.axhline(0, color=P.MUTED, lw=0.8)
+    for dust, ls, mk in (("ATD", "-", "o"), ("ASD", "--", "s")):
+        ei, _ = A.ensemble(bb[bb["sample"] == IMP[dust]])
+        eb, _ = A.ensemble(bb[bb["sample"] == BULK[dust]])
+        m = ei.merge(eb, on="Tbin", suffixes=("_i", "_b")).sort_values("Tbin")
+        axr.plot(m.Tbin, m.median_i - m.median_b, mk, color=P.INK2, ms=3.5, ls="none",
+                 mfc=P.INK2 if dust == "ATD" else "white", mew=0.9)
+        f = fits[dust]["fit"]
+        p = (f["a"], f["b"], f["c"], f["d"])
+        TT = np.linspace(TWO_POP_TMIN, 268, 100)
+        rr = (A.two_pop(TT, p, f["f1"], f["f2"]) - A.two_pop(TT, p, 1, 1)) / np.log(10)
+        axr.plot(TT, rr, ls, color=P.INK, lw=1.5, label=f"{dust}: two-population model")
+        axr.plot([], [], mk, color=P.INK2, ms=3.5, mfc=P.INK2 if dust == "ATD" else "white",
+                 label=f"{dust}: ensemble medians")
+        k = fits[dust]["null"]["k"]
+        axr.axhline(np.log10(k), color=P.INK2, lw=0.8, ls=ls, alpha=0.5)
+    axr.set_yticks(np.log10([0.3, 1, 3, 10, 30, 100]))
+    axr.set_yticklabels(["×0.3", "×1", "×3", "×10", "×30", "×100"])
+    axr.set_ylim(np.log10(0.25), np.log10(120))
+    axr.set_xlim(236, 270)
+    axr.set_xlabel("Temperature (K)")
+    axr.set_ylabel("impinger ÷ bulk\n$n_{s,\\mathrm{BET}}$")
+    axr.legend(ncol=2, fontsize=6.3, loc="upper left")
+    axr.text(0.995, 0.04, "thin lines: best single constant factor", transform=axr.transAxes,
+             ha="right", fontsize=6.3, color=P.INK2)
+    P.panel_letter(axr, "c")
     h = [plt.Line2D([], [], color=P.PREP_COLOR["impinger"], marker="o", lw=1.8, ms=3, label="impinger samples"),
          plt.Line2D([], [], color=P.PREP_COLOR["bulk"], marker="o", lw=1.8, ms=3, label="bulk suspensions"),
          plt.Line2D([], [], color=P.INK2, ls=":", label="population 1 (shallow)"),
@@ -406,12 +446,16 @@ def fig_cfdc_scans(D, value="ns_bet", name="fig06_cfdc_scans", chambers=("NAUA",
     for ax in axs[-1]:
         ax.set_xlabel("Supersaturation over water, SS$_w$ (%)")
         ax.set_xlim(-31, 21)
-    h = _legend_handles(insts) + [
-        plt.Line2D([], [], ls="none", marker="o", color=P.INK2, label="filled: NAUA"),
-        plt.Line2D([], [], ls="none", marker="o", mfc="white", color=P.INK2, label="open: AIDA"),
-        plt.Line2D([], [], ls="none", marker="o", color=P.NEUTRAL_B, ms=2.5, label="droplet breakthrough")]
-    fig.legend(handles=h, loc="lower center", ncol=6, bbox_to_anchor=(0.5, -0.035))
-    fig.tight_layout(rect=(0, 0.045, 1, 1))
+    leg1 = fig.legend(handles=_legend_handles(insts), loc="lower left", ncol=4,
+                      bbox_to_anchor=(0.02, -0.045), title="Instrument (colour and shape)",
+                      title_fontsize=7, alignment="left")
+    h2 = P.chamber_handles() + [
+        plt.Line2D([], [], ls="none", marker="o", color=P.NEUTRAL_B, ms=2.5, mew=0,
+                   label="grey: possible droplet breakthrough\n(flagged by the group; excluded)")]
+    fig.legend(handles=h2, loc="lower right", ncol=1, bbox_to_anchor=(0.99, -0.045),
+               title=P.CHAMBER_TITLE, title_fontsize=7, alignment="left")
+    fig.add_artist(leg1)
+    fig.tight_layout(rect=(0, 0.075, 1, 1))
     sb.to_csv(TABLES / f"{name}_bins.csv", index=False)
     return P.save(fig, name)
 
@@ -477,10 +521,18 @@ def fig_summary(D, fits, value="ns_bet", name="fig07_summary"):
     ylab = "$n_{s,\\mathrm{BET}}$ (m$^{-2}$)" if value == "ns_bet" else "$n_{s,\\mathrm{geo}}$ (m$^{-2}$)"
     axs[0].set_ylabel(ylab)
     h1, l1 = axs[0].get_legend_handles_labels()
-    h = h1 + [plt.Line2D([], [], color=P.INK, marker="*", ms=7, label="AIDA expansions")] + _legend_handles(insts)
-    h += [plt.Line2D([], [], ls="none", marker="o", color=P.INK2, label="CFDC filled: NAUA, open: AIDA")]
-    fig.legend(handles=h, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.12), fontsize=6.3)
-    fig.tight_layout(rect=(0, 0.06, 1, 1))
+    h = h1 + [plt.Line2D([], [], color=P.INK, marker="*", ms=7, label="AIDA expansions")]
+    leg0 = fig.legend(handles=h, loc="upper left", ncol=1, bbox_to_anchor=(0.01, 0.0), fontsize=6.3,
+                      title="Drop freezing, filters, AIDA", title_fontsize=6.8, alignment="left")
+    leg1 = fig.legend(handles=_legend_handles(insts), loc="upper center", ncol=2, bbox_to_anchor=(0.56, 0.0),
+                      fontsize=6.3, title="CFDCs at SS$_w$ = 4-7.5 %", title_fontsize=6.8, alignment="left")
+    h2 = P.chamber_handles() + [plt.Line2D([], [], ls="none", marker="o", color=P.INK2, alpha=0.4, ms=5,
+                                           label="faded: no data at 4-7.5 %;\nhighest SS$_w$ below breakthrough")]
+    fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(0.995, 0.0), fontsize=6.3,
+               title=P.CHAMBER_TITLE, title_fontsize=6.8, alignment="left")
+    fig.add_artist(leg0)
+    fig.add_artist(leg1)
+    fig.tight_layout()
     return P.save(fig, name)
 
 
@@ -505,26 +557,40 @@ def cfdc_vs_drop(D, value="ns_bet"):
 
 
 def fig_ratios(D):
+    """(a, b) each CFDC and AIDA value divided by the impinger drop-freezing
+    median at the same temperature, one panel per dust; (c) the same CFDC
+    sampling AIDA versus NAUA."""
     iv, aida = cfdc_vs_drop(D)
-    fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.3), gridspec_kw={"width_ratios": [1.6, 1]})
-    ax = axs[0]
+    fig = plt.figure(figsize=(7.2, 6.3))
+    gs = fig.add_gridspec(2, 2, height_ratios=[1, 0.9], hspace=0.38, wspace=0.08)
     insts = sorted(iv.instrument.unique(), key=lambda i: list(P.STYLE).index(i))
-    for r in iv.itertuples():
-        x = r.Tnom + {"ATD": -0.35, "ASD": 0.35}[r.dust] + (insts.index(r.instrument) - 3) * 0.08
-        ax.plot(x, r.log10_ratio, P.marker(r.instrument), color=P.color(r.instrument),
-                mfc=P.color(r.instrument) if r.chamber == "NAUA" else "white", ms=4.5, mew=0.9,
-                alpha=1 if r.flag == "window" else 0.5)
-    for s, g in aida.groupby("sample"):
-        ax.plot(g.T_K, g.log10_ratio, "*", color=P.INK, ms=7, mew=0)
-    ax.axhspan(-1, 1, color=P.GRID, alpha=0.6, lw=0, zorder=0)
-    ax.axhline(0, color=P.MUTED, lw=0.8)
-    ax.set_xlabel("Temperature (K)")
-    ax.set_ylabel("log$_{10}$(online / impinger drop-freezing median)")
-    ax.text(0.02, 0.97, "left of each T: ATD; right: ASD\nshaded: within a factor of 10", transform=ax.transAxes,
-            va="top", fontsize=6.5, color=P.INK2)
-    P.panel_letter(ax, "a")
+    fac_ticks = [-1, 0, 1, 2, 3]
+    fac_labels = ["×0.1", "×1", "×10", "×100", "×1000"]
+    for k, dust in enumerate(DUSTS):
+        ax = fig.add_subplot(gs[0, k])
+        ax.axhspan(-1, 1, color=P.GRID, alpha=0.6, lw=0, zorder=0)
+        ax.axhline(0, color=P.MUTED, lw=0.8)
+        g = iv[iv.dust == dust]
+        for r in g.itertuples():
+            x = r.Tnom + (insts.index(r.instrument) - (len(insts) - 1) / 2) * 0.22 \
+                + {"NAUA": -0.06, "AIDA": 0.06}[r.chamber]
+            ax.plot(x, r.log10_ratio, P.marker(r.instrument), color=P.color(r.instrument),
+                    mfc=P.color(r.instrument) if r.chamber == "NAUA" else "white", ms=4.8, mew=0.9,
+                    alpha=1 if r.flag == "window" else 0.4, ls="none")
+        ga = aida[aida.dust == dust]
+        ax.plot(ga.T_K, ga.log10_ratio, "*", color=P.INK, ms=7, mew=0, ls="none")
+        ax.set_xticks([245, 248, 253])
+        ax.set_xlim(243, 255)
+        ax.set_ylim(-1.6, 3.9)
+        ax.set_yticks(fac_ticks)
+        ax.set_yticklabels(fac_labels if k == 0 else [])
+        ax.set_xlabel("Temperature (K)")
+        if k == 0:
+            ax.set_ylabel("online ÷ impinger drop-freezing median")
+        ax.set_title(P.DUST_LABEL[dust], loc="left")
+        P.panel_letter(ax, "ab"[k])
     # NAUA vs AIDA sampling consistency for each CFDC
-    ax = axs[1]
+    ax = fig.add_subplot(gs[1, :])
     rows = []
     for (inst, dust, Tn), g in iv.groupby(["instrument", "dust", "Tnom"]):
         if set(g.chamber) >= {"NAUA", "AIDA"}:
@@ -532,23 +598,37 @@ def fig_ratios(D):
             rows.append({"instrument": inst, "dust": dust, "Tnom": Tn, "log10_AIDA_over_NAUA": r})
     nv = pd.DataFrame(rows)
     insts_b = [i for i in insts if i in set(nv.instrument)]
+    tcol = {245.0: "#0d366b", 248.0: "#2a78d6", 253.0: "#86b6ef"}
     for r in nv.itertuples():
-        ax.plot(r.log10_AIDA_over_NAUA, insts_b.index(r.instrument) + {"ATD": -0.15, "ASD": 0.15}[r.dust],
-                {"ATD": "o", "ASD": "s"}[r.dust], color=P.color(r.instrument), ms=4,
-                mfc={245.0: P.color(r.instrument), 248.0: "white", 253.0: P.color(r.instrument)}[r.Tnom],
-                alpha={245.0: 1, 248.0: 1, 253.0: 0.45}[r.Tnom])
+        ax.plot(r.log10_AIDA_over_NAUA, insts_b.index(r.instrument) + {"ATD": -0.2, "ASD": 0.2}[r.dust]
+                + {245.0: -0.08, 248.0: 0.0, 253.0: 0.08}[r.Tnom],
+                {"ATD": "o", "ASD": "s"}[r.dust], color=tcol[r.Tnom], ms=5, mew=0, ls="none")
     ax.axvline(0, color=P.MUTED, lw=0.8)
     ax.axvspan(-np.log10(3), np.log10(3), color=P.GRID, alpha=0.6, lw=0, zorder=0)
     ax.set_yticks(range(len(insts_b)))
-    ax.set_yticklabels([P.label(i) for i in insts_b], fontsize=6.5)
-    ax.invert_yaxis()
-    ax.set_xlabel("log$_{10}$(AIDA / NAUA sampling)")
-    ax.text(0.02, 0.02, "circles ATD, squares ASD\nfilled 245 K, open 248 K,\nfaint 253 K; shaded: factor 3",
-            transform=ax.transAxes, fontsize=6, color=P.INK2)
-    P.panel_letter(ax, "b")
-    h = _legend_handles(insts) + [plt.Line2D([], [], ls="none", marker="*", color=P.INK, ms=7, label="AIDA")]
-    fig.legend(handles=h, fontsize=6.3, ncol=8, loc="lower center", bbox_to_anchor=(0.5, -0.06))
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    ax.set_yticklabels([P.label(i) for i in insts_b], fontsize=6.8)
+    ax.set_ylim(len(insts_b) - 0.5, -0.5)
+    ax.grid(axis="y", visible=False)
+    xt = np.log10([0.3, 0.5, 1, 2, 3, 5, 10, 20])
+    ax.set_xticks(xt)
+    ax.set_xticklabels(["×0.3", "×0.5", "×1", "×2", "×3", "×5", "×10", "×20"])
+    ax.set_xlim(np.log10(0.25), np.log10(25))
+    ax.set_xlabel("same CFDC: value when sampling AIDA ÷ value when sampling NAUA")
+    P.panel_letter(ax, "c")
+    h_inst = _legend_handles(insts) + [plt.Line2D([], [], ls="none", marker="*", color=P.INK, ms=7, label="AIDA expansion")]
+    leg1 = fig.legend(handles=h_inst, loc="upper left", ncol=4, bbox_to_anchor=(0.01, 0.0), fontsize=6.3,
+                      title="(a, b) instrument", title_fontsize=6.8, alignment="left")
+    h_fill = P.chamber_handles() + [plt.Line2D([], [], ls="none", marker="o", color=P.INK2, alpha=0.4, ms=5,
+                                               label="faded: highest SS$_w$ below breakthrough")]
+    leg2 = fig.legend(handles=h_fill, loc="upper center", ncol=1, bbox_to_anchor=(0.66, 0.0), fontsize=6.3,
+                      title="(a, b) symbol fill (CFDCs)", title_fontsize=6.8, alignment="left")
+    h_c = [plt.Line2D([], [], ls="none", marker="o", color=P.INK2, ms=5, label="ATD"),
+           plt.Line2D([], [], ls="none", marker="s", color=P.INK2, ms=5, label="ASD")] + \
+          [plt.Line2D([], [], ls="none", marker="o", color=c, ms=5, label=f"{T:.0f} K") for T, c in tcol.items()]
+    fig.legend(handles=h_c, loc="upper right", ncol=1, bbox_to_anchor=(0.995, 0.0), fontsize=6.3,
+               title="(c) shape: dust; colour: T", title_fontsize=6.8, alignment="left")
+    fig.add_artist(leg1)
+    fig.add_artist(leg2)
     iv.to_csv(TABLES / "cfdc_immersion_values.csv", index=False)
     aida.to_csv(TABLES / "aida_vs_drop.csv", index=False)
     nv.to_csv(TABLES / "cfdc_aida_vs_naua.csv", index=False)
@@ -597,17 +677,19 @@ def fig_below_saturation(D):
                     gi = gi.assign(b=pd.cut(gi.SSw, edges, labels=0.5 * (edges[1:] + edges[:-1])).astype(float))
                     gg = gi.groupby("b").ns_bet.apply(lambda x: 10 ** np.log10(x).median()).reset_index()
                     ax.plot(gg.b, gg.ns_bet, P.marker(inst), color=P.color(inst), ms=3.8, ls="none",
-                            mfc="white", mew=0.9)
+                            mew=0)
             ax.set_yscale("log")
-            ax.set_title(f"{dust}, {Tn:.0f} K (AIDA samples)", loc="left")
+            ax.set_title(f"{dust}, {Tn:.0f} K", loc="left")
             P.panel_letter(ax, "abcd"[i * 2 + j])
             if j == 0:
                 ax.set_ylabel("$n_{s,\\mathrm{BET}}$ (m$^{-2}$)")
     for ax in axs[-1]:
         ax.set_xlabel("SS$_w$ (%)")
     insts = sorted(set(insts), key=lambda i: list(P.STYLE).index(i))
-    fig.legend(handles=_legend_handles(insts), loc="lower center", ncol=5, bbox_to_anchor=(0.5, -0.02))
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    fig.legend(handles=_legend_handles(insts), loc="lower center", ncol=5, bbox_to_anchor=(0.5, -0.02),
+               title="All instruments sampling from AIDA (lines: filter methods; symbols: CFDCs, 2-% bins)",
+               title_fontsize=7)
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
     return P.save(fig, "fig09_below_water_saturation")
 
 
@@ -1108,7 +1190,7 @@ def fig_ns_fits(D, fits=None):
         if k == 0:
             ax.set_ylabel("$n_{s,\\mathrm{BET}}$ (m$^{-2}$)")
         else:
-            ax.set_yticklabels([])
+            ax.tick_params(labelleft=False)
         ax.set_title(P.DUST_LABEL[dust], loc="left")
         P.panel_letter(ax, "ab"[k])
     h = [plt.Line2D([], [], color=cols["impinger"], lw=1.8, label="impinger, two-segment fit"),
@@ -1120,13 +1202,12 @@ def fig_ns_fits(D, fits=None):
     # one row per instrument; marker = sample, colour = preparation
     t = ti[(ti.surface == "ns_bet") & (ti.n >= 3)].copy()
     rows = [i for i in P.STYLE if i in set(t.instrument)]
-    style = {("ATD", "impinger"): (P.PREP_COLOR["impinger"], "o", True),
-             ("ATD", "bulk"): (P.PREP_COLOR["bulk"], "o", True),
-             ("ASD", "impinger"): (P.PREP_COLOR["impinger"], "s", False),
-             ("ASD", "bulk"): (P.PREP_COLOR["bulk"], "s", False),
-             ("ATD", "filter"): (P.NEUTRAL_B, "o", True), ("ASD", "filter"): (P.NEUTRAL_B, "s", False),
-             ("ATD", "CFDC (SSw 4-7.5 %)"): (P.CAT[5], "o", True), ("ASD", "CFDC (SSw 4-7.5 %)"): (P.CAT[5], "s", False),
-             ("ATD", "AIDA expansion"): (P.INK, "o", True), ("ASD", "AIDA expansion"): (P.INK, "s", False)}
+    # colour = data type, shape = dust (circle ATD, square ASD); all symbols filled
+    style = {(dust, prep): (c, {"ATD": "o", "ASD": "s"}[dust], True)
+             for dust in DUSTS
+             for prep, c in (("impinger", P.PREP_COLOR["impinger"]), ("bulk", P.PREP_COLOR["bulk"]),
+                             ("filter", P.NEUTRAL_B), ("CFDC (SSw 4-7.5 %)", P.CAT[5]),
+                             ("AIDA expansion", P.INK))}
     offs = {("ATD", "impinger"): -0.27, ("ATD", "bulk"): -0.09, ("ASD", "impinger"): 0.09, ("ASD", "bulk"): 0.27}
     for k, (col, xlab) in enumerate((("b", "slope $b$ (K$^{-1}$)"), ("log10ns250", "log$_{10}$ $n_{s,\\mathrm{BET}}$ at 250 K"))):
         ax = fig.add_subplot(gs[1, k])
@@ -1153,16 +1234,20 @@ def fig_ns_fits(D, fits=None):
         ax.set_xlabel(xlab)
         ax.grid(axis="y", visible=False)
         P.panel_letter(ax, "cd"[k])
-    h2 = [plt.Line2D([], [], ls="none", marker="o", color=P.PREP_COLOR["impinger"], label="ATD impinger"),
-          plt.Line2D([], [], ls="none", marker="o", color=P.PREP_COLOR["bulk"], label="ATD bulk"),
-          plt.Line2D([], [], ls="none", marker="s", mfc="white", color=P.PREP_COLOR["impinger"], label="ASD impinger"),
-          plt.Line2D([], [], ls="none", marker="s", mfc="white", color=P.PREP_COLOR["bulk"], label="ASD bulk"),
-          plt.Line2D([], [], ls="none", marker="o", color=P.NEUTRAL_B, label="FRIDGE NAUA filters"),
-          plt.Line2D([], [], ls="none", marker="o", color=P.CAT[5], label="CFDC (filled ATD, open ASD)"),
-          plt.Line2D([], [], ls="none", marker="o", color=P.INK, label="AIDA 251-254 K")]
-    fig.legend(handles=h2, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.035), fontsize=6.3)
-    fig.text(0.5, -0.06, "Error bars: 95 % least-squares intervals. Vertical lines: ensemble fits (red impinger, blue bulk; solid ATD, dashed ASD).",
-             ha="center", fontsize=6.3, color=P.INK2)
+    h2 = [plt.Line2D([], [], ls="none", marker="s", color=c, ms=5, label=l)
+          for c, l in ((P.PREP_COLOR["impinger"], "drop freezing, impinger"), (P.PREP_COLOR["bulk"], "drop freezing, bulk"),
+                       (P.NEUTRAL_B, "FRIDGE NAUA filters (immersion)"), (P.CAT[5], "CFDC (SS$_w$ 4-7.5 %)"),
+                       (P.INK, "AIDA, 251-254 K"))]
+    leg = fig.legend(handles=h2, loc="lower left", ncol=3, bbox_to_anchor=(0.03, -0.05), fontsize=6.3,
+                     title="(c, d) colour: data type", title_fontsize=6.8, alignment="left")
+    h3 = [plt.Line2D([], [], ls="none", marker="o", color=P.INK2, ms=5, label="ATD"),
+          plt.Line2D([], [], ls="none", marker="s", color=P.INK2, ms=5, label="ASD"),
+          plt.Line2D([], [], color=P.INK2, lw=0.9, label="ensemble fit, ATD"),
+          plt.Line2D([], [], color=P.INK2, lw=0.9, ls="--", label="ensemble fit, ASD")]
+    fig.legend(handles=h3, loc="lower right", ncol=2, bbox_to_anchor=(0.99, -0.05), fontsize=6.3,
+               title="(c, d) shape: dust; vertical lines", title_fontsize=6.8, alignment="left")
+    fig.add_artist(leg)
+    fig.text(0.5, -0.075, "Error bars: 95 % least-squares intervals.", ha="center", fontsize=6.3, color=P.INK2)
     return P.save(fig, "fig11_ns_fits")
 
 
