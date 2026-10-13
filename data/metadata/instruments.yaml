@@ -1,0 +1,316 @@
+# Instruments that submitted FIN-02 blind-test data, with the file -> sample
+# mapping used in the analysis.  Paths are glob patterns relative to data/raw.
+# Sample keys:
+#   NAUA22 / NAUA24 : impinger samples collected from NAUA (ATD / ASD)
+#   M1 / M2         : bulk ("mystery") suspensions (ASD / ATD)
+#   NAUA23 / NAUA25 : online sampling of NAUA (ATD / ASD)
+#   AIDA17..AIDA20  : online sampling of AIDA (17, 20 = ATD; 18, 19 = ASD)
+# Version choices follow data/raw/campaign_metadata/received.txt.
+
+instruments:
+
+  # ------------------------------------------------------------------ drop freezing
+  BINARY:
+    label: BINARY
+    kind: drop
+    institution: Bielefeld University
+    people: [Carsten Budke, Thomas Koop]
+    method: Cold-stage droplet array (0.6 uL droplets, -1 K/min)
+    reference: budke2015
+    reader: binary
+    files:
+      NAUA22: Bielefeld/FIN02-2015-03-24_BINARY_FIN02-22-E_r00.txt
+      NAUA24: Bielefeld/FIN02-2015-03-25_BINARY_FIN02-24-E_r00.txt
+      M1: Bielefeld/FIN02-2015-03-25_BINARY_FIN02-M1-E_r00.txt
+      M2: Bielefeld/FIN02-2015-03-25_BINARY_FIN02-M2-E_r00.txt
+
+  CSU-IS:
+    label: CSU-IS
+    kind: drop
+    institution: Colorado State University
+    people: [Thomas C. J. Hill, Paul J. DeMott, Ezra J. T. Levin, Kaitlyn J. Suski]
+    method: Ice spectrometer, 50-60 uL aliquots in 96-well plates (-0.3 K/min)
+    reference: hill2016
+    reader: csu_is
+    files:
+      NAUA22: CSU_impinger/CSU impinger sample FIN02-22-A Tom Hill.txt
+      NAUA24: CSU_impinger/CSU impinger sample FIN02-24-A Tom Hill.txt
+      M1: CSU_impinger/FIN02-2015-03-NAUA-Mystery_sample_1-CSU.txt
+      M2: CSU_impinger/FIN02-2015-03-NAUA-Mystery_sample_2-CSU.txt
+
+  KIT-CS:
+    label: KIT-CS
+    kind: drop
+    institution: Karlsruhe Institute of Technology
+    people: [Andreas Peckhaus, Alexei Kiselev]
+    method: Cold stage, nL droplets in oil (-1 K/min)
+    reference: peckhaus2016
+    reader: kit_cs
+    files:
+      NAUA22: KIT_COLDSTAGE/KIT_ColdStage/FIN02-2015-03-24_KIT_ColdStage_NAUA_22-G.txt
+      NAUA24: KIT_COLDSTAGE/KIT_ColdStage/FIN02-2015-03-25_KIT_ColdStage_NAUA_24-G.txt
+      M1: KIT_COLDSTAGE/KIT_ColdStage/FIN02-2015-03-25_KIT_ColdStage_NAUA_MI-G.txt
+      M2: KIT_COLDSTAGE/KIT_ColdStage/FIN02-2015-03-25_KIT_ColdStage_NAUA_MII-G.txt
+
+  Leeds-NIPI:
+    label: Leeds-µL-NIPI
+    kind: drop
+    institution: University of Leeds
+    people: [Hannah C. Price, Theodore W. Wilson, Thomas F. Whale, Daniel O'Sullivan, Benjamin J. Murray]
+    method: Microlitre Nucleation by Immersed Particle Instrument (-1 K/min)
+    reference: whale2015
+    reader: leeds
+    files:
+      NAUA22: Leeds_NIPI/fin02-2015-03-24_22-l-leeds-nipi-*.txt
+      NAUA24: Leeds_NIPI/fin02-2015-03-25_24-l-leeds-nipi-*.txt
+      M1: Leeds_NIPI/fin02-2015-0*_m1-l-leeds-nipi-*.txt
+      M2: Leeds_NIPI/fin02-2015-0*_m2-l-leeds-nipi-*.txt
+
+  M-AL:
+    label: M-AL
+    kind: drop
+    institution: Johannes Gutenberg University Mainz
+    people: [Miklós Szakáll, Oliver Eppers]
+    method: Acoustic levitator, single levitated drops (IR surface temperature)
+    reference: diehl2014
+    reader: mainz
+    files:
+      NAUA22: Mainz_AL/MZAL-FIN02-22-D.txt
+      NAUA24: Mainz_AL/MZAL-FIN02-24-D.txt
+      M1: Mainz_AL/MZAL-FIN02-M1-D.txt
+      M2: Mainz_AL/MZAL-FIN02-M2-D.txt
+      NAUA09: Mainz_AL/MZAL-FIN02-9-D.txt
+      NAUA20: Mainz_AL/MZAL-FIN02-20-D.txt
+
+  NCSU-CS:
+    label: NCSU-CS
+    kind: drop
+    institution: North Carolina State University
+    people: [Markus D. Petters, Hans Taylor, Sarah S. Petters, Danielle Dillane, Margaret Scott, Mary Hester, Mark Wu]
+    method: Cold stage, droplets in oil (-2 K/min)
+    reference: wright2013
+    reader: ncsu
+    files:
+      NAUA22: NC_STATE_COLDSTAGE/FIN02-22-H.txt
+      NAUA24: NC_STATE_COLDSTAGE/FIN02-24-H.txt
+      M1: NC_STATE_COLDSTAGE/FIN02-M1-H.txt
+      M2: NC_STATE_COLDSTAGE/FIN02-M2-H.txt
+
+  WISDOM:
+    label: WISDOM
+    kind: drop
+    institution: Weizmann Institute of Science
+    people: [Naama Reicher, Yinon Rudich]
+    method: Microfluidic droplet array (WISDOM, -1 K/min)
+    reference: reicher2018
+    reader: wisdom
+    files:
+      NAUA22: Weizmann/FIN02_22.txt
+      NAUA24: Weizmann/FIN02_24.txt
+      M1: Weizmann/FIN02_M1.txt
+      M2: Weizmann/FIN02_M2.txt
+      NAUA09: Weizmann/FIN02_09.txt
+      NAUA20: Weizmann/FIN02_20.txt
+      NAUA26: Weizmann/FIN02_26.txt
+
+  VODCA:
+    label: VODCA
+    kind: drop
+    institution: TU Wien
+    people: [Laura Felgitsch, Hinrich Grothe]
+    method: Vienna Optical Droplet Crystallization Analyzer (emulsion)
+    reference: pummer2012
+    reader: vodca
+    files:
+      NAUA22: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-22-C}
+      NAUA24: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-24-C}
+      M1: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-M1-C}
+      M2: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-M2-C}
+      NAUA09: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-9-C}
+      NAUA20: {path: TU_Wien/FIN02_TU_Wien_171120.xlsx, sheet: FIN02-20-C}
+
+  FRIDGE-CS:
+    label: FRIDGE-CS
+    kind: drop
+    institution: Goethe University Frankfurt
+    people: [Daniel Weber, Jann Schrod, Anja Danielczok, Heinz G. Bingemer]
+    method: FRIDGE operated as an immersion cold stage (-1 K/min)
+    reference: schrod2016
+    reader: fridge_wet
+    files:
+      NAUA22: {path: "Frankfurt_FRIDGE/wet suspension/FIN02-2015-03-24_NAUA_Exp_22_Impinger.na.prn", kind: impinger}
+      NAUA24: {path: "Frankfurt_FRIDGE/wet suspension/FIN02-2015-03-25_NAUA_Exp_24_Impinger.na.prn", kind: impinger}
+      M1: {path: "Frankfurt_FRIDGE/wet suspension/Mytery-Vial M1.na.prn", kind: bulk}
+      M2: {path: "Frankfurt_FRIDGE/wet suspension/Mytery-Vial M2.na.prn", kind: bulk}
+
+  FRIDGE-filter:
+    label: FRIDGE (NAUA filters, imm.)
+    kind: drop_filter
+    institution: Goethe University Frankfurt
+    people: [Daniel Weber, Jann Schrod, Heinz G. Bingemer]
+    method: Immersion freezing of FRIDGE's own NAUA filter samples
+    reference: schrod2016
+    reader: fridge_wet
+    files:
+      NAUA22: {path: "Frankfurt_FRIDGE/wet suspension/FIN02-2015-03-24_NAUA_Exp_22_sample_1*.na.prn", kind: filter}
+      NAUA24: {path: "Frankfurt_FRIDGE/wet suspension/FIN02-2015-03-25_NAUA_Exp_24_sample_1*.na.prn", kind: filter}
+
+  # ------------------------------------------------------------------ online CFDC-type
+  CSU-CFDC:
+    label: CSU-CFDC
+    kind: cfdc
+    institution: Colorado State University
+    people: [Kaitlyn J. Suski, Ezra J. T. Levin, Paul J. DeMott]
+    method: Cylindrical CFDC with OPC (3 um and larger "bin 165" cut sizes)
+    reference: demott2015
+    reader: csu_cfdc
+    files:
+      # cut size as recommended by the CSU group (CSU_CFDC/Cutsize_Justification.xlsx):
+      # NAUA samples -> bin 165 (aerosol influence at small sizes); AIDA samples -> 3 um
+      NAUA23: {path: CSU_CFDC/FIN02-2015-03-24_NAUA_N1_n25_n20_r01.txt, cut: "165"}
+      NAUA25: {path: CSU_CFDC/FIN02-2015-03-25_NAUA_N2_n28_n25_r01.txt, cut: "165"}
+      AIDA17: {path: CSU_CFDC/FIN02-2015-03-24_AIDA_A1_n20_n25_r01.txt, cut: "3um"}
+      AIDA18: {path: CSU_CFDC/FIN02-2015-03-24_AIDA_A2_n20_n25_r01.txt, cut: "3um"}
+      AIDA19: {path: CSU_CFDC/FIN02-2015-03-25_AIDA_A3_n25_n28_r01.txt, cut: "3um"}
+      AIDA20: {path: CSU_CFDC/FIN02-2015-03-25_AIDA_A4_n25_n28_r01.txt, cut: "3um"}
+
+  ETH-PINC:
+    label: ETH-PINC
+    kind: cfdc
+    institution: ETH Zurich
+    people: [Monika Kohn, Zamin A. Kanji]
+    method: Portable Ice Nucleation Chamber (parallel-plate CFDC)
+    reference: chou2011
+    reader: pinc
+    files:
+      NAUA23: ETH_INC/FIN02-2015-03-24_PINC_Blind2@NAUA-23.txt
+      NAUA25: ETH_INC/FIN02-2015-03-25_PINC_Blind5@NAUA-25.txt
+      AIDA17: ETH_INC/FIN02-2015-03-24_PINC_Blind1@AIDA-17.txt
+      AIDA18: ETH_INC/FIN02-2015-03-24_PINC_Blind3@AIDA-18.txt
+      AIDA19: ETH_INC/FIN02-2015-03-25_PINC_Blind4@AIDA-19.txt
+      AIDA20: ETH_INC/FIN02-2015-03-25_PINC_Blind6@AIDA-20.txt
+
+  KIT-INKA:
+    label: KIT-INKA
+    kind: cfdc
+    institution: Karlsruhe Institute of Technology
+    people: [Thea Schiebel, Kristina Höhler]
+    method: Ice Nucleation Instrument of the KArlsruhe type (cylindrical CFDC)
+    reference: schiebel2016
+    reader: inka
+    files:
+      NAUA23: KIT_INKA/FIN02-2015-03-24_INKA_N_23_BlindA.txt
+      NAUA25: KIT_INKA/FIN02-2015-03-25_INKA_N_25_BlindB.txt
+      AIDA17: KIT_INKA/FIN02-2015-03-24_INKA_A_17_BlindA.txt
+      AIDA18: KIT_INKA/FIN02-2015-03-24_INKA_A_18_BlindB.txt
+      AIDA19: KIT_INKA/FIN02-2015-03-25_INKA_A_19_BlindB.txt
+      AIDA20: KIT_INKA/FIN02-2015-03-25_INKA_A_20_BlindA.txt
+
+  SPIN-TROPOS:
+    label: SPIN-TROPOS
+    kind: cfdc
+    institution: Leibniz Institute for Tropospheric Research (TROPOS)
+    people: [Paul Herenz, Thomas B. Kristensen, Frank Stratmann, André Welti]
+    method: SPectrometer for Ice Nuclei (parallel-plate CFDC)
+    reference: garimella2016
+    reader: spin
+    files:
+      NAUA23: Leipzig_SPIN/SPIN4_Sample1_NAUA_0[34567].txt
+      NAUA25: Leipzig_SPIN/SPIN4_Sample2_NAUA_1[2345].txt
+      AIDA17: Leipzig_SPIN/SPIN4_Sample1_AIDA_0[12].txt
+      AIDA18: Leipzig_SPIN/SPIN4_Sample2_AIDA_0[89].txt
+      AIDA19: Leipzig_SPIN/SPIN4_Sample2_AIDA_1[01].txt
+      AIDA20: Leipzig_SPIN/SPIN4_Sample1_AIDA_1[67].txt
+
+  SPIN-MIT:
+    label: SPIN-MIT
+    kind: cfdc
+    institution: Massachusetts Institute of Technology
+    people: [Sarvesh Garimella, Daniel A. Rothenberg, Chien Wang, Daniel J. Cziczo]
+    method: SPectrometer for Ice Nuclei (parallel-plate CFDC)
+    reference: garimella2016
+    reader: spin
+    files:
+      NAUA23: MIT_SPIN/FIN02-2015-03-24_SPIN1_blind_NAUA_1.txt
+      NAUA25: MIT_SPIN/FIN02-2015-03-25_SPIN1_blind_NAUA_2.txt
+      AIDA17: MIT_SPIN/FIN02-2015-03-24_SPIN1_blind_AIDA_1.txt
+      AIDA18: MIT_SPIN/FIN02-2015-03-24_SPIN1_blind_AIDA_2.txt
+
+  PNNL-CIC:
+    label: PNNL-CIC
+    kind: cfdc
+    institution: Pacific Northwest National Laboratory
+    people: [Gourihar Kulkarni]
+    method: Compact Ice Chamber (parallel-plate CFDC), constant SSw
+    reference: friedman2011
+    reader: pnnl
+    files:
+      AIDA17: {path: PNNL_CFDC/FIN02-2015-03-24_PNNL_CIC_Blind_1.txt, line: 1}
+      NAUA23: {path: PNNL_CFDC/FIN02-2015-03-24_PNNL_CIC_Blind_1.txt, line: 2}
+      AIDA18: {path: PNNL_CFDC/FIN02-2015-03-24_PNNL_CIC_Blind_1.txt, line: 3}
+      AIDA19: {path: PNNL_CFDC/FIN02-2015-03-25_PNNL_CIC_Blind_2.txt, line: 1}
+      NAUA25: {path: PNNL_CFDC/FIN02-2015-03-25_PNNL_CIC_Blind_2.txt, line: 2}
+      AIDA20: {path: PNNL_CFDC/FIN02-2015-03-25_PNNL_CIC_Blind_2.txt, line: 3}
+
+  TAMU-CFDC:
+    label: TAMU-CFDC
+    kind: cfdc
+    institution: Texas A&M University
+    people: [Sarah D. Brooks, Jake Zenker, Matthew Wilson, Kristen N. Collier]
+    method: Cylindrical CFDC with CASPOL detection (2 and 5 um cut sizes)
+    reference: glen2014
+    reader: tamu
+    files:
+      NAUA23: TAMU_CFDC/20161101/150324NAUAcomp2_V2.csv
+      NAUA25: TAMU_CFDC/20161101/150325NAUAcomp1_V2.csv
+      AIDA17: TAMU_CFDC/20161101/150324AIDAcomp1_V2.csv
+      AIDA18: TAMU_CFDC/20161101/150324AIDAcomp2_V2.csv
+      # NB: in the V2 (2016-11-01) resubmission the 25 March AIDA file labels
+      # are swapped relative to V1; the time stamps identify comp2_V2 as the
+      # morning experiment (AIDA19) and comp1_V2 as the afternoon (AIDA20).
+      AIDA19: TAMU_CFDC/20161101/150325AIDAcomp2_V2.csv
+      AIDA20: TAMU_CFDC/20161101/150325AIDAcomp1_V2.csv
+
+  # ------------------------------------------------------------------ filter (deposition / condensation)
+  DFPC-ISAC:
+    label: DFPC-ISAC
+    kind: filter
+    institution: CNR-ISAC Bologna
+    people: [Franco Belosi, Gianni Santachiara]
+    method: Dynamic filter processing chamber on AIDA filter samples
+    reference: santachiara2010
+    reader: cnr
+    files:
+      AIDA17: CNR_ISAC_filters/FIN02-2015-03-24_AIDA_Filter_method_Sample_A.prn
+      AIDA18: CNR_ISAC_filters/FIN02-2015-03-24_AIDA_Filter_method_Sample_B.prn
+      AIDA19: CNR_ISAC_filters/FIN02-2015-03-25_AIDA_Filter_method_Sample_C.prn
+      AIDA20: CNR_ISAC_filters/FIN02-2015-03-25_AIDA_Filter_method_Sample_D.prn
+
+  FRIDGE-dep:
+    label: FRIDGE (dep./cond.)
+    kind: filter
+    institution: Goethe University Frankfurt
+    people: [Daniel Weber, Jann Schrod, Heinz G. Bingemer]
+    method: FRIDGE static diffusion chamber on AIDA wafer samples
+    reference: schrod2016
+    reader: fridge_dep
+    files:
+      AIDA17: Frankfurt_FRIDGE/deposition/FIN02-2015-03-24_AIDA_Exp_17_sample_*.na.prn
+      AIDA18: Frankfurt_FRIDGE/deposition/FIN02-2015-03-24_AIDA_Exp_18_sample_*.na.prn
+      AIDA19: Frankfurt_FRIDGE/deposition/FIN02-2015-03-25_AIDA_Exp_19_sample_*.na.prn
+      AIDA20: Frankfurt_FRIDGE/deposition/FIN02-2015-03-25_AIDA_Exp_20_sample_*.na.prn
+
+  # ------------------------------------------------------------------ cloud chamber
+  AIDA:
+    label: AIDA
+    kind: aida
+    institution: Karlsruhe Institute of Technology
+    people: [Naruki Hiranuma, Ottmar Möhler, Romy Ullrich, Harald Saathoff, Seonggi Moon]
+    method: Expansion cloud chamber (WELAS ice threshold 15 um)
+    reference: mohler2003
+    reader: aida
+    files:
+      AIDA17: KIT_AIDA/FIN02-2015-03-24_AIDA_AIDA_FIN02_17.txt
+      AIDA18: KIT_AIDA/FIN02-2015-03-24_AIDA_AIDA_FIN02_18.txt
+      AIDA19: KIT_AIDA/FIN02-2015-03-25_AIDA_AIDA_FIN02_19.txt
+      AIDA20: KIT_AIDA/FIN02-2015-03-25_AIDA_AIDA_FIN02_20.txt

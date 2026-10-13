@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying paper."
+title: "FIN-02 blind intercomparison: data and analysis"
+version: 1.0.0
+date-released: 2026-10-13
+authors:
+  - family-names: Connolly
+    given-names: Paul J.
+    affiliation: The University of Manchester
+    email: p.connolly@manchester.ac.uk
+  - name: "FIN-02 blind-intercomparison participants"
+license: MIT
+repository-code: "https://github.com/UoM-maul1609/fin-02-database"
+keywords:
+  - ice nucleation
+  - INP
+  - intercomparison
+  - FIN-02
+  - AIDA

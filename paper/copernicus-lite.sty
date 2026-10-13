@@ -1,0 +1,41 @@
+% copernicus-lite.sty -- minimal stand-in for copernicus.cls (manuscript mode).
+% The copernicus.cls bundled with the 2020 draft (v. 2010s) hangs on \cite
+% with current TeX Live; this file provides the same author-facing macros on
+% top of the standard article class so that the manuscript builds anywhere.
+% For submission, switch back to the current official Copernicus package.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{copernicus-lite}[2026/10/13]
+\RequirePackage{url}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{mathptmx}
+\RequirePackage[a4paper,margin=2.5cm]{geometry}
+\RequirePackage{graphicx,amsmath,amssymb,array,booktabs,xcolor,setspace,authblk}
+\RequirePackage[authoryear,round]{natbib}
+\RequirePackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\RequirePackage{lineno}
+\bibpunct{(}{)}{;}{a}{,}{,}
+\setstretch{1.25}
+\linenumbers
+% authors / affiliations (Copernicus syntax)
+\renewcommand\Authfont{\normalsize}
+\renewcommand\Affilfont{\footnotesize}
+\setlength{\affilsep}{0.6em}
+\newcommand{\Author}[3][]{\author[#1]{#2 #3}}
+\newcommand{\correspondence}[1]{\gdef\@correspondence{#1}}
+\newcommand{\runningtitle}[1]{}
+\newcommand{\runningauthor}[1]{}
+\newcommand{\firstpage}[1]{}
+\let\maketitleorig\maketitle
+\renewcommand{\maketitle}{\maketitleorig\begin{center}\small\textit{Correspondence:} \@correspondence\end{center}}
+% sectioning
+\newcommand{\introduction}[1][Introduction]{\section{#1}}
+\newcommand{\conclusions}[1][Conclusions]{\section{#1}}
+\newcommand{\authorcontribution}[1]{\section*{Author contributions}#1}
+\newcommand{\competinginterests}[1]{\section*{Competing interests}#1}
+\newenvironment{acknowledgements}{\section*{Acknowledgements}}{}
+% Copernicus table rules
+\newcommand{\tophline}{\toprule}
+\newcommand{\middlehline}{\midrule}
+\newcommand{\bottomhline}{\bottomrule}
+\renewcommand{\figurename}{Figure}
+\endinput

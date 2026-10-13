@@ -1,0 +1,250 @@
+{
+  "title": "FIN-02 blind intercomparison of ice-nucleation measurement techniques: data and analysis",
+  "upload_type": "software",
+  "description": "Submitted data files, campaign metadata and the Python analysis for the formal blind intercomparison of ice-nucleating particle measurement techniques during FIN-02 (AIDA facility, Karlsruhe, March 2015). Running scripts/run_all.py regenerates every figure, table and number in the accompanying paper.",
+  "creators": [
+    {
+      "name": "Connolly, Paul J.",
+      "affiliation": "The University of Manchester, Department of Earth and Environmental Sciences, Manchester, UK"
+    },
+    {
+      "name": "Hoose, Corinna",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Liu, Xiaohong",
+      "affiliation": "University of Wyoming, Department of Atmospheric Science, Laramie, WY, USA"
+    },
+    {
+      "name": "Simpson, Emma",
+      "affiliation": "The University of Manchester, Department of Earth and Environmental Sciences, Manchester, UK"
+    },
+    {
+      "name": "Belosi, Franco",
+      "affiliation": "CNR-ISAC Bologna"
+    },
+    {
+      "name": "Bingemer, Heinz G.",
+      "affiliation": "Goethe University Frankfurt"
+    },
+    {
+      "name": "Brooks, Sarah D.",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Budke, Carsten",
+      "affiliation": "Bielefeld University"
+    },
+    {
+      "name": "Collier, Kristen N.",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Cziczo, Daniel J.",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Danielczok, Anja",
+      "affiliation": "Goethe University Frankfurt"
+    },
+    {
+      "name": "DeMott, Paul J.",
+      "affiliation": "Colorado State University"
+    },
+    {
+      "name": "Dillane, Danielle",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Eppers, Oliver",
+      "affiliation": "Johannes Gutenberg University Mainz"
+    },
+    {
+      "name": "Felgitsch, Laura",
+      "affiliation": "TU Wien"
+    },
+    {
+      "name": "Garimella, Sarvesh",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Grothe, Hinrich",
+      "affiliation": "TU Wien"
+    },
+    {
+      "name": "Herenz, Paul",
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+    },
+    {
+      "name": "Hester, Mary",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Hill, Thomas C. J.",
+      "affiliation": "Colorado State University"
+    },
+    {
+      "name": "Hiranuma, Naruki",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Höhler, Kristina",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Kanji, Zamin A.",
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Kiselev, Alexei",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Kohn, Monika",
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Koop, Thomas",
+      "affiliation": "Bielefeld University"
+    },
+    {
+      "name": "Kristensen, Thomas B.",
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+    },
+    {
+      "name": "Kulkarni, Gourihar",
+      "affiliation": "Pacific Northwest National Laboratory"
+    },
+    {
+      "name": "Levin, Ezra J. T.",
+      "affiliation": "Colorado State University"
+    },
+    {
+      "name": "Moon, Seonggi",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Murray, Benjamin J.",
+      "affiliation": "University of Leeds"
+    },
+    {
+      "name": "O'Sullivan, Daniel",
+      "affiliation": "University of Leeds"
+    },
+    {
+      "name": "Peckhaus, Andreas",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Petters, Markus D.",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Petters, Sarah S.",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Price, Hannah C.",
+      "affiliation": "University of Leeds"
+    },
+    {
+      "name": "Reicher, Naama",
+      "affiliation": "Weizmann Institute of Science"
+    },
+    {
+      "name": "Rothenberg, Daniel A.",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Rudich, Yinon",
+      "affiliation": "Weizmann Institute of Science"
+    },
+    {
+      "name": "Saathoff, Harald",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Santachiara, Gianni",
+      "affiliation": "CNR-ISAC Bologna"
+    },
+    {
+      "name": "Schiebel, Thea",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Schrod, Jann",
+      "affiliation": "Goethe University Frankfurt"
+    },
+    {
+      "name": "Scott, Margaret",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Stratmann, Frank",
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+    },
+    {
+      "name": "Suski, Kaitlyn J.",
+      "affiliation": "Colorado State University"
+    },
+    {
+      "name": "Szakáll, Miklós",
+      "affiliation": "Johannes Gutenberg University Mainz"
+    },
+    {
+      "name": "Taylor, Hans",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Ullrich, Romy",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Wang, Chien",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Weber, Daniel",
+      "affiliation": "Goethe University Frankfurt"
+    },
+    {
+      "name": "Welti, André",
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+    },
+    {
+      "name": "Whale, Thomas F.",
+      "affiliation": "University of Leeds"
+    },
+    {
+      "name": "Wilson, Matthew",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Wilson, Theodore W.",
+      "affiliation": "University of Leeds"
+    },
+    {
+      "name": "Wu, Mark",
+      "affiliation": "North Carolina State University"
+    },
+    {
+      "name": "Zenker, Jake",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Möhler, Ottmar",
+      "affiliation": "Karlsruhe Institute of Technology"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ice nucleation",
+    "INP",
+    "intercomparison",
+    "FIN-02",
+    "AIDA",
+    "immersion freezing",
+    "CFDC"
+  ],
+  "access_right": "open"
+}

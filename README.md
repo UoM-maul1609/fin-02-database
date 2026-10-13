@@ -1,47 +1,119 @@
-# FIN-02 Ice Nucleation Data
+# FIN-02 blind intercomparison: data and analysis
 
-This repository is of data and analysis from the First Ice Nucleation workshop, part 2 (FIN-02), which took place at the Aerosol Interactions and Dynamics in the Atmosphere (AIDA) facility in Karlsruhe, Germany, in 2015.
+[![tests](https://github.com/UoM-maul1609/fin-02-database/actions/workflows/tests.yml/badge.svg)](https://github.com/UoM-maul1609/fin-02-database/actions/workflows/tests.yml)
+<!-- After the first Zenodo release, add: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
+Reproducible analysis of the **formal (blind) intercomparison** of ice-nucleation
+measurement techniques carried out during the second phase of the Fifth
+International Workshop on Ice Nucleation (FIN-02), AIDA facility, Karlsruhe
+Institute of Technology, March 2015.
 
-# Table of contents
-1. [Overview](#overview)
-2. [Dependencies](#Dependencies)
-3. [Folder structure](#Folder-Structure)
-4. [Code of Conduct](#Code-of-Conduct)
+Two dusts (Arizona Test Dust and an Argentinian soil dust, SDAr01) were
+prepared by the referees and measured — without the participants knowing what
+they were — by:
 
-## Overview <a name="overview"></a>
+* **9 immersion-freezing (drop-freezing) techniques**, on impinger samples of
+  the NAUA aerosol and on bulk suspensions of the weighed powder
+  (BINARY, CSU-IS, KIT-CS, Leeds-µL-NIPI, M-AL, NCSU-CS, WISDOM, VODCA, FRIDGE);
+* **7 continuous-flow diffusion chambers** sampling NAUA and AIDA
+  (CSU-CFDC, ETH-PINC, KIT-INKA, SPIN-TROPOS, SPIN-MIT, PNNL-CIC, TAMU-CFDC);
+* **2 filter/wafer methods** for deposition/condensation freezing
+  (FRIDGE, DFPC-ISAC), and
+* the **AIDA expansion cloud chamber**.
 
-In 2015 many groups involved in measuring ice nucleating particles in the atmosphere took part in an intercomparison workshop between their instruments. Part of the workshop involved a so-called 'blind' intercomparison where scientists did not know the samples they were given beforehand. Samples were prepared by Dr Paul Connolly and Prof. Corinna Hoose. 
+The repository contains every submitted data file, the campaign metadata, a
+Python package that harmonises the submissions, and the manuscript.
 
-There were 4 different types of techniques.
+## Quick start
 
-+ devices that freeze droplet suspensions that contain ice nucleating particles mixed into pure water with a spatula.
-+ the same devices that freeze droplet suspensions where aerosolized samples are collected into a water sample using an impinger.
-+ The AIDA chamber, where aerosolized samples go through a cloud expansion and the number of ice crystals are counted.
-+ Continuous Flow Diffusion Chambers, where aerosol is sampled and ice is nucleated on the aerosol at different humidities.
+```bash
+conda env create -f environment.yml      # or: pip install -e ".[test]"
+conda activate fin02
+make figures      # builds data/processed/, figures/, tables/  (~3 min)
+make test         # 29 regression / sanity tests
+make paper        # paper/fin02_blind.pdf (needs a LaTeX installation)
+```
 
-A preliminary paper discussing the results is [here](paper/blind_comparison_emmas_copy.docx).
+`make quick` runs the same pipeline with fewer bootstrap replicates (~1 min).
 
+## Repository layout
 
+```
+data/
+  raw/                     every file submitted by the participants (unchanged)
+    campaign_metadata/     sampling logs, experiment lists, file key, questionnaire
+  metadata/
+    instruments.yaml       instrument -> files -> sample mapping, people, references
+    samples.yaml           blind key, impinger volumes/windows, bulk masses, SSA
+  processed/               harmonised tidy tables (generated)
+src/fin02/
+  nasa_ames.py             tolerant reader for the submitted NASA-Ames files
+  readers.py               one reader per instrument -> common tidy schema
+  aerosol.py               NAUA/AIDA size distributions, time interpolation
+  ns.py                    water->air conversion and n_s (BET and geometric)
+  analysis.py              binning, ensemble statistics, two-population model, CFDC selection
+  linelosses.py            sampling-line penetration
+  figures.py               every figure and LaTeX table of the paper
+  database.py              builds data/processed
+scripts/run_all.py         end-to-end pipeline
+tests/                     pytest suite
+paper/                     manuscript (LaTeX), bibliography
+figures/, tables/          generated outputs; tables/results.json holds every number quoted in the text
+docs/data_issues.md        all corrections applied to submitted data
+```
 
-## Dependencies <a name="Dependencies"></a>
+## Harmonised data
 
-Scripts to plot and analyse data are written in MATLAB. They are in the [PJC\_code](PJC_code) directory. You will need to install MATLAB on your computer to use these scripts.
+`data/processed/drop_freezing.csv` — one row per spectrum point:
+`instrument, sample, run, T_K, inp_w (INP L-1 water), inp_a (INP m-3 air, common conversion),
+inp_a_rep (as reported), ns_bet, ns_geo (m-2), *_lo/*_hi bounds, dust, prep, file`.
 
-More will be added on how these scripts can be run.
+`data/processed/online.csv` — CFDC and filter data:
+`instrument, sample, time_s, scan, T_K, SSw, inp (std m-3), breakthrough, ns_bet, ns_geo, S_ref, M_ref, ...`.
 
-## Folder structure <a name="Folder-Structure"></a>
+`data/processed/aida.csv` — AIDA expansions incl. activated fraction and n_s;
+`data/processed/aerosol.csv` — NAUA/AIDA size-distribution summary.
 
+## Key methodological choices
 
-### Directory layout
-Each dataset has its own folder. There are other folders that contain scripts and code to analyse and plot the data.
-                             
-    ├── PJC_code    						# code for analysing and plotting data
-    ├── various other directories           # too many to list
-    └── README.md						    # this readme
-----------
+* Impinger INP per m³ of air are recomputed for **all** groups from INP per litre
+  of water with the sampling-log volumes (37.0 mL / 3.13 m³ and 36.6 mL / 3.01 m³).
+* `ns_bet = INP / (M × SSA_BET)` treats impinger and bulk samples identically;
+  `ns_geo = INP / S` uses the SMPS+APS sphere-equivalent surface.
+  **The BET SSA values (27.7 and 30.6 m² g⁻¹) are those of the 2016–2020 analysis
+  and their source still needs to be confirmed** (`data/metadata/samples.yaml`).
+* Spread statistics weight instruments equally (one value per instrument per 1-K bin).
+* CFDCs are compared at SSw = 4–7.5 % (RHw ≈ 105 %), excluding droplet breakthrough;
+  TAMU-CFDC uses the 5 µm cut; CSU-CFDC follows the operators' per-sample cut choice (channel 165 for NAUA, 3 µm for AIDA) and a 3–5 % SSw window for ATD at 253 K (`cfdc_window_overrides` in samples.yaml).
 
+See `docs/data_issues.md` for every correction made to the submitted files.
 
-## Code of Conduct<a name="Code-of-Conduct"></a>
+## Data use
 
-To be arranged.
+The data were contributed by the FIN-02 participants under the FIN-02 data
+agreement. **Please keep this repository private until all data providers
+have agreed to public release** and the licence for `data/` has been settled
+(the code is MIT-licensed, see `LICENSE`).
+
+## Versions
+
+Each version of the manuscript is tied to a git tag. Archive releases on
+Zenodo (GitHub integration, metadata in `.zenodo.json`) and cite the concept
+DOI in the paper.
+
+* **matlab-2020**: the earlier MATLAB analysis (2015–2020), kept for reference.
+* **v1.0.0 (2026-10-13)**: draft circulated to co-authors.
+  - Python package `fin02`: readers for all 20 submitted data sets, common
+    water-to-air conversion, BET and geometric n_s, time-matched aerosol surface.
+  - Agreement statistics, two-population model, n_s(T) fits (single and
+    two-segment exponential, per instrument and ensemble), CFDC comparison at
+    SSw 4–7.5 %, sampling-line losses, sensitivity tests.
+  - CSU-CFDC: the operators' per-sample optical threshold, and 104 % RH for ATD
+    at 253 K, following P. DeMott and K. Suski.
+  - Every correction applied to the submitted files is listed in
+    `docs/data_issues.md`.
+
+## Citation
+
+See `CITATION.cff`. Overview of FIN-02: DeMott et al. (2018), AMT 11, 6231–6257,
+doi:10.5194/amt-11-6231-2018.

@@ -1,0 +1,179 @@
+# Blind-test sample key and preparation details.
+# Sources: FIN2_filenames.xlsx, "FIN02 offline tables.pdf" (S. S. Petters and
+# M. D. Petters), FIN02_ExperimentHours_*.pdf, FIN02_ExperimentParameters_AIDA.pdf,
+# and the bulk-suspension preparation log in the 2020 draft manuscript.
+
+dusts:
+  none:
+    name: no aerosol (impinger blank)
+    density_kg_m3: .nan
+    ssa_bet_m2_g: .nan
+  ATD:
+    name: Arizona Test Dust
+    density_kg_m3: 2600.0
+    # BET specific surface area used in the 2016-2020 referee analysis
+    # (PJC_code/idea_about_two_populations.m).  ns scales as 1/SSA.
+    ssa_bet_m2_g: 27.705
+  ASD:
+    name: Argentinian soil dust (SDAr01)
+    density_kg_m3: 2600.0
+    ssa_bet_m2_g: 30.555
+
+samples:
+  NAUA22:
+    dust: ATD
+    prep: impinger
+    chamber: NAUA
+    date: 2015-03-24
+    tref: "07:30:00"          # NAUA reference time (local)
+    # impinger sampling windows (both impingers), local time
+    windows:
+      - ["08:37:38", "09:12:49"]
+      - ["09:13:36", "09:42:01"]
+      - ["09:42:45", "10:13:52"]
+      - ["10:14:19", "10:44:46"]
+      - ["08:34:36", "08:37:47"]
+      - ["08:39:40", "09:13:41"]
+      - ["09:14:48", "09:42:50"]
+      - ["09:43:47", "10:14:23"]
+      - ["10:15:08", "10:44:55"]
+    water_volume_mL: 37.0
+    air_volume_m3: 3.13
+    flow_L_min: 12.5
+  NAUA24:
+    dust: ASD
+    prep: impinger
+    chamber: NAUA
+    date: 2015-03-25
+    tref: "07:48:00"
+    windows:
+      - ["08:56:01", "09:25:39"]
+      - ["09:26:34", "09:56:15"]
+      - ["09:56:50", "10:27:53"]
+      - ["10:28:41", "10:58:27"]
+      - ["08:55:11", "08:56:08"]
+      - ["08:56:47", "09:26:42"]
+      - ["09:27:35", "09:56:53"]
+      - ["09:57:20", "10:28:45"]
+      - ["10:29:13", "10:58:32"]
+    water_volume_mL: 36.6
+    air_volume_m3: 3.01
+    flow_L_min: 12.5
+  M1:
+    dust: ASD
+    prep: bulk
+    dust_mass_g: 2.0789
+    water_mass_g: 236.39
+  M2:
+    dust: ATD
+    prep: bulk
+    dust_mass_g: 2.0978
+    water_mass_g: 226.14
+  NAUA23:
+    dust: ATD
+    prep: online
+    chamber: NAUA
+    date: 2015-03-24
+    tref: "11:40:00"
+    aerosol_exp: [22, 23]     # NAUA22 and 23 are the same aerosol fill
+  NAUA25:
+    dust: ASD
+    prep: online
+    chamber: NAUA
+    date: 2015-03-25
+    tref: "11:30:00"
+    aerosol_exp: [24, 25]
+  AIDA17:
+    dust: ATD
+    prep: online
+    chamber: AIDA
+    date: 2015-03-24
+    tref: "12:13:00"          # start of expansion (AIDA reference time)
+    exp_start: "09:17:00"
+    p0_hPa: 995.0        # chamber conditions before expansion
+    T0_K: 256.8
+  AIDA18:
+    dust: ASD
+    prep: online
+    chamber: AIDA
+    date: 2015-03-24
+    tref: "19:07:00"
+    exp_start: "16:25:00"
+    p0_hPa: 992.4        # chamber conditions before expansion
+    T0_K: 256.9
+  AIDA19:
+    dust: ASD
+    prep: online
+    chamber: AIDA
+    date: 2015-03-25
+    tref: "12:07:00"
+    exp_start: "08:15:00"
+    p0_hPa: 990.5        # chamber conditions before expansion
+    T0_K: 249.0
+  AIDA20:
+    dust: ATD
+    prep: online
+    chamber: AIDA
+    date: 2015-03-25
+    tref: "19:01:00"
+    exp_start: "15:35:00"
+    p0_hPa: 991.4        # chamber conditions before expansion
+    T0_K: 249.0
+
+  # ---- non-blind (open) impinger samples of the same Argentinian soil dust,
+  # used only for a blind-vs-open reproducibility check
+  NAUA09:
+    dust: ASD
+    prep: impinger
+    blind: false
+    chamber: NAUA
+    date: 2015-03-17
+    windows:
+      - ["08:39:50", "09:23:55"]
+      - ["09:24:54", "10:00:36"]
+      - ["10:40:34", "11:12:54"]
+      - ["11:13:32", "11:23:08"]
+      - ["08:38:48", "09:21:09"]
+      - ["09:23:52", "10:00:41"]
+      - ["10:40:41", "11:11:37"]
+      - ["11:12:45", "11:23:18"]
+    water_volume_mL: 36.0
+    air_volume_m3: 3.03
+    flow_L_min: 12.5
+  NAUA20:
+    dust: ASD
+    prep: impinger
+    blind: false
+    chamber: NAUA
+    date: 2015-03-23
+    windows:
+      - ["08:50:04", "09:53:39"]
+      - ["09:54:53", "10:26:54"]
+      - ["10:27:40", "10:49:47"]
+      - ["08:50:52", "09:54:58"]
+      - ["09:56:57", "10:27:45"]
+      - ["10:28:38", "10:49:53"]
+    water_volume_mL: 36.6
+    air_volume_m3: 2.92
+    flow_L_min: 12.5
+  NAUA26:
+    dust: none
+    prep: blank
+    blind: false
+    chamber: NAUA
+    date: 2015-03-26
+
+# NAUA aerosol is reported at chamber conditions; CFDC INP are per standard
+# m3.  FRIDGE assumed T = 293 K, p = 990 hPa for NAUA (factor 0.911).
+naua_std_factor: 0.9108611
+
+# CFDC "immersion-relevant" condition agreed in the referee questionnaire:
+# compare at RHw ~ 105-106 % (SSw 4-7.5 % window used here), excluding
+# droplet-breakthrough data.
+cfdc_ssw_window: [4.0, 7.5]
+# group-specific reporting conditions that replace the common window
+# (P. DeMott, pers. comm. 2020: for ATD at -20 C the CSU CFDC should be read at
+# RHw = 104 % because of small ice formed in the cooling evaporation section)
+cfdc_window_overrides:
+  - {instrument: CSU-CFDC, dust: ATD, Tnom: 253.0, window: [3.0, 5.0]}
+cfdc_temperatures_K: [245.0, 248.0, 253.0]
