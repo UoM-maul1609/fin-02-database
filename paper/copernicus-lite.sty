@@ -13,6 +13,9 @@
 \RequirePackage[authoryear,round]{natbib}
 \RequirePackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \RequirePackage{lineno}
+% names awaiting confirmed removal from the author list (consultation draft only)
+\newsavebox{\cl@strikebox}
+\DeclareRobustCommand{\pendingremoval}[1]{\textcolor{red}{\sbox{\cl@strikebox}{#1}\usebox{\cl@strikebox}\llap{\rule[0.55ex]{\wd\cl@strikebox}{0.6pt}}}}
 \bibpunct{(}{)}{;}{a}{,}{,}
 \setstretch{1.25}
 \linenumbers

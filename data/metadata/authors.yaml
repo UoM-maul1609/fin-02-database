@@ -1,0 +1,8 @@
+# Author-list status during co-author consultation (Oct-Nov 2026).
+# Names under pending_removal are shown struck through in the draft until
+# their removal is confirmed; then delete them here AND from instruments.yaml.
+pending_removal:
+  - name: Daniel A. Rothenberg
+    reason: not named in the SPIN-MIT blind files; D. Cziczo says MIT contribution was S. Garimella and himself (to confirm)
+  - name: Chien Wang
+    reason: not named in the SPIN-MIT blind files; MIT address bounces (to confirm with D. Cziczo)

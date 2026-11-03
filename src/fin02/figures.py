@@ -1047,10 +1047,16 @@ def table_authors():
         a = AFFIL_LONG.get(inst, inst)
         if a not in affs:
             affs.append(a)
+    from .config import META, load_yaml
+    status = load_yaml(META / "authors.yaml") if (META / "authors.yaml").exists() else {}
+    pending = {p["name"] for p in (status.get("pending_removal") or [])}
     lines = []
     for first, last, inst in people:
         k = affs.index(AFFIL_LONG.get(inst, inst)) + 1
-        lines.append(rf"\Author[{k}]{{{first}}}{{{last}}}")
+        if f"{first} {last}" in pending:   # shown struck through until removal is confirmed
+            lines.append(rf"\Author[{k}]{{\pendingremoval{{{first}}}}}{{\pendingremoval{{{last}}}}}")
+        else:
+            lines.append(rf"\Author[{k}]{{{first}}}{{{last}}}")
     lines += [rf"\affil[{i + 1}]{{{a}}}" for i, a in enumerate(affs)]
     (TABLES / "authors.tex").write_text("\n".join(lines))
     pd.DataFrame(people, columns=["first", "last", "institution_2015"]).to_csv(TABLES / "authors.csv", index=False)
