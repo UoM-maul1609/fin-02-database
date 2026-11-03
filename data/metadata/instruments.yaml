@@ -276,7 +276,7 @@ instruments:
     label: DFPC-ISAC
     kind: filter
     institution: CNR-ISAC Bologna
-    people: [Franco Belosi, Gianni Santachiara]
+    people: [Franco Belosi, Gianni Santachiara, Alessia Nicosia]
     method: Dynamic filter processing chamber on AIDA filter samples
     reference: santachiara2010
     reader: cnr

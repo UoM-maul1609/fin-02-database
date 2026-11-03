@@ -670,8 +670,11 @@ def fig_below_saturation(D):
                     continue
                 insts.append(inst)
                 if instruments()[inst]["kind"] == "filter":
-                    gg = gi.groupby("SSw").ns_bet.apply(lambda x: 10 ** np.log10(x).median()).reset_index()
-                    ax.plot(gg.SSw, gg.ns_bet, P.marker(inst) + "-", color=P.color(inst), ms=5, lw=1.2)
+                    # each AIDA expansion separately: solid = morning, dashed = afternoon (other dust)
+                    for smp, gs in gi.groupby("sample"):
+                        gg = gs.groupby("SSw").ns_bet.apply(lambda x: 10 ** np.log10(x).median()).reset_index()
+                        ls = "-" if smp in ("AIDA17", "AIDA19") else "--"
+                        ax.plot(gg.SSw, gg.ns_bet, P.marker(inst), ls=ls, color=P.color(inst), ms=5, lw=1.2)
                 else:
                     edges = np.arange(-16, 3, 2.0)
                     gi = gi.assign(b=pd.cut(gi.SSw, edges, labels=0.5 * (edges[1:] + edges[:-1])).astype(float))
@@ -686,10 +689,13 @@ def fig_below_saturation(D):
     for ax in axs[-1]:
         ax.set_xlabel("SS$_w$ (%)")
     insts = sorted(set(insts), key=lambda i: list(P.STYLE).index(i))
-    fig.legend(handles=_legend_handles(insts), loc="lower center", ncol=5, bbox_to_anchor=(0.5, -0.02),
-               title="All instruments sampling from AIDA (lines: filter methods; symbols: CFDCs, 2-% bins)",
+    h = _legend_handles(insts) + [
+        plt.Line2D([], [], color=P.INK2, lw=1.2, ls="-", label="filters: morning expansion\n(AIDA17 ATD, AIDA19 ASD)"),
+        plt.Line2D([], [], color=P.INK2, lw=1.2, ls="--", label="filters: afternoon expansion\n(AIDA20 ATD, AIDA18 ASD)")]
+    fig.legend(handles=h, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.06),
+               title="All instruments sampling from AIDA (filter methods: one line per expansion; CFDCs: both expansions, medians in 2-% bins)",
                title_fontsize=7)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.tight_layout(rect=(0, 0.1, 1, 1))
     return P.save(fig, "fig09_below_water_saturation")
 
 
