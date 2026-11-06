@@ -72,7 +72,7 @@ instruments:
     institution: Johannes Gutenberg University Mainz
     people: [Miklós Szakáll, Oliver Eppers]
     method: Acoustic levitator, single levitated drops (IR surface temperature)
-    reference: diehl2014
+    reference: szakall2021
     reader: mainz
     files:
       NAUA22: Mainz_AL/MZAL-FIN02-22-D.txt
