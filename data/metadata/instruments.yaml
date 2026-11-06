@@ -305,7 +305,7 @@ instruments:
     label: AIDA
     kind: aida
     institution: Karlsruhe Institute of Technology
-    people: [Naruki Hiranuma, Ottmar Möhler, Romy Ullrich, Harald Saathoff, Seonggi Moon]
+    people: [Naruki Hiranuma, Ottmar Möhler, Romy Ullrich, Harald Saathoff]
     method: Expansion cloud chamber (WELAS ice threshold 15 um)
     reference: mohler2003
     reader: aida
