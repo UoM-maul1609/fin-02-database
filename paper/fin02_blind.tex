@@ -230,7 +230,7 @@ As a null model we fit a cubic polynomial in $T$ to the bulk data with the impin
 
 \subsection{Sampling-line losses}
 
-Penetration through each instrument's sampling line was estimated for diffusion \citep{gormley1949}, gravitational settling in horizontal laminar flow \citep{heyder1977} and inertial deposition in bends \citep{pui1987}, following \citet{baron2001}, for the line configurations reported in the referee questionnaire (diameters and flows assumed where they were not reported).
+Penetration through each instrument's sampling line was estimated for diffusion \citep{gormley1949}, gravitational settling in horizontal laminar flow \citep{heyder1977} and inertial deposition in bends \citep{pui1987}, following \citet{baron2001}, for the line configurations reported by the groups after the experiments (diameters and flows assumed where they were not reported).
 The penetration curves were applied to every measured NAUA surface-area distribution.
 
 \section{Results}
@@ -280,7 +280,7 @@ Here a few degrees of temperature offset translate into large concentration diff
 Systematic offsets of individual instruments were mostly smaller than a factor of 3 (Table~\ref{tab:bias}).
 The largest were NCSU-CS ($-0.88$ in $\log_{10}$, or $-2.9$\,K, for the ATD bulk sample), WISDOM ($-1.2$, ATD bulk, 247--253\,K), VODCA ($+1.2$, ATD bulk, only four bins at 247--250\,K) and Leeds-$\mu$L-NIPI ($+0.55$, ATD impinger, 250--266\,K).
 Between 252 and 262\,K the ATD impinger spectra share the same plateau shape but differ in level by up to a factor of 30, FRIDGE-CS lying lowest and Leeds-$\mu$L-NIPI highest.
-No instrument was systematically high or low for all four samples, and the agreement for the ASD samples (median spread a factor of 1.8--1.9) is as good as that obtained in open intercomparisons with well-characterised mineral samples \citep{hiranuma2015,demott2018}.
+Systematic offsets common to all four samples were smaller than a factor of 3 for most instruments (Sect.~\ref{sec:discussion_spread}), and the agreement for the ASD samples (median spread a factor of 1.8--1.9) is as good as that obtained in open intercomparisons with well-characterised mineral samples \citep{hiranuma2015,demott2018}.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{fig04_agreement}
@@ -520,7 +520,7 @@ Sampling-line losses & -- & -- & -- & $\le6$\,\% of aerosol surface \\
 \end{tabular}
 \end{table*}
 
-\subsection{What controls the spread between immersion-freezing techniques?}
+\subsection{What controls the spread between immersion-freezing techniques?}\label{sec:discussion_spread}
 
 Two features of the data point to the main sources of the differences.
 First, the spread is closely linked to the steepness of the spectrum.
@@ -582,9 +582,9 @@ The CSU group's choice of a higher threshold for the NAUA samples and of about 1
 Second, the dust contained super-micron particles at concentrations much higher than in the atmosphere, which overlap with small ice crystals in size and inflate the ice count unless the threshold is raised; the sensitivity of the CSU-CFDC and TAMU-CFDC results to the threshold (factors of 2--10) shows how large this effect can be, and a 2-$\mu$m threshold (TAMU-CFDC) is probably too low for such samples.
 Third, humidity was scanned quickly: in the CSU-CFDC ATD scans the relative humidity rose by more than 2\,\% per minute above water saturation, about twice the rate used in the ICIS-2007 workshop \citep{demott2011}, and non-steady conditions favour local supersaturations above the nominal value and earlier droplet breakthrough.
 The other chambers were operated more slowly or at constant conditions: KIT-INKA increased the humidity stepwise (about 0.3\,\% per minute), ETH-PINC at about 2\,\% RH$_i$ per minute \todo{ETH: M.~Burkert-Kohn to confirm}, and PNNL-CIC was held at a constant set point of 8\,\% $SS_w$ (reported values 5.7--7.1\,\%), well below its droplet-breakthrough limit of about 20\,\% \citep{kulkarni2020} \todo{SPIN-TROPOS, SPIN-MIT and TAMU-CFDC: please supply scan rates}.
-The temperature uncertainties reported by the CFDC groups (0.1--1.5\,K) correspond, for the local slope of the drop-freezing spectra at 253\,K, to factors of up to about 3 in $\ns$; they contribute to the 253-K spread but cannot explain it.
 Scans above about 110\,\% relative humidity are therefore increasingly affected by breakthrough even where it was not flagged, which is one reason for our upper limit of 7.5\,\% $SS_w$.
-None of these artefacts arises in field operation at constant humidity with an upstream impactor, so the 253-K spread should not be taken as typical of CFDC field data.
+The temperature uncertainties reported by the CFDC groups (0.1--1.5\,K) correspond, for the local slope of the drop-freezing spectra at 253\,K, to factors of up to about 3 in $\ns$; they contribute to the 253-K spread but cannot explain it.
+These artefacts are much reduced in field operation at constant humidity with an upstream impactor and at atmospheric aerosol concentrations, so the 253-K spread should not be taken as typical of CFDC field data.
 
 Not all differences go in the same direction.
 ETH-PINC reports a plateau above water saturation at all temperatures, at the lowest values of the CFDCs, rather than the sharp rise from near zero to a high value expected near water saturation for a steep immersion-freezing spectrum.
@@ -604,7 +604,7 @@ The AIDA results at 245--247\,K agree with drop freezing, and the fitted AIDA sl
 The discrepancy is therefore confined to the first, smallest ice fractions of each expansion ($f_\mathrm{ice}=7\times10^{-4}$ to $2\times10^{-2}$).
 Possible explanations include a small population of very active particles that is not preserved in impinger samples and CFDC residence times, and the detection of ice at the start of the expansion.
 These need to be investigated with the original AIDA data.
-\todo{AIDA co-authors: please check the high-temperature INP counts (WELAS ice threshold, possible contribution of large aerosol) and whether the dilution correction (questionnaire item 5) is applied in the submitted files.}
+\todo{AIDA co-authors: please check the high-temperature INP counts (WELAS ice threshold, possible contribution of large aerosol) and whether the dilution correction is applied in the submitted files.}
 
 \subsection{Comparison with the open FIN-02 experiments}
 
@@ -673,9 +673,9 @@ The FIN-02 blind intercomparison measured two dusts, unknown to the participants
 
 \begin{enumerate}
 \item \textbf{Immersion-freezing techniques agree to within a factor of 2--3.} Nine techniques measuring identical, centrally prepared suspensions agreed with a typical spread of a factor of 1.8--2.8 (one standard deviation), and 86--100\,\% of all comparisons fell within a factor of 10. This corresponds to a temperature uncertainty of about 1.4\,K. Agreement is best for the soil dust and worst where the ATD spectrum is steepest (248--252\,K). About 40\,\% of the spread is systematic and instrument specific.
-\item \textbf{CFDCs agree with immersion freezing at 245--248\,K but not at 253\,K.} At $SS_w=4$--7.5\,\%, 90\,\% of CFDC values at 245 and 248\,K lie within a factor of 10 of drop freezing of the same aerosol (spread between CFDCs a factor of 4--5, median ratios 0.5--1.0). At 253\,K the CFDCs are on median 12 times higher and differ among themselves by a factor of about 20. Small ice crystals formed late in the chamber, super-micron aerosol and fast humidity scans, all specific to laboratory operation with concentrated dust, can explain this; the choice of optical threshold changes CFDC values by factors of 2--10.
+\item \textbf{CFDCs agree with immersion freezing at 245--248\,K but not at 253\,K.} At $SS_w=4$--7.5\,\%, 87\,\% of CFDC values at 245 and 248\,K lie within a factor of 10 of drop freezing of the same aerosol (spread between CFDCs a factor of 4--5, median ratios 0.5--1.0). At 253\,K the CFDCs are on median 12 times higher and differ among themselves by a factor of about 20. Small ice crystals formed late in the chamber, super-micron aerosol and, in some chambers, fast humidity scans, all most pronounced in laboratory operation with concentrated dust, can explain this; the choice of optical threshold changes CFDC values by factors of 2--10.
 \item \textbf{AIDA agrees at 245--247\,K but is 40--200 times higher than drop freezing at 251--254\,K} for both dusts, although it is close to the median of the CFDCs that sampled the same aerosol. Why the online methods exceed drop freezing at these temperatures, which is not explained by sampling losses or size distributions, is the main open question of the comparison.
-\item \textbf{Sample preparation changes the measured ice activity of natural dusts.} Impinger samples of airborne dust were more active per unit surface than bulk suspensions of the same powder: for ATD by a factor rising from about 1 to 20 with temperature, for ASD by a nearly constant factor of 4--10. For ATD, a model with two INP populations in different proportions explains this behaviour and points to size-dependent composition; for ASD the offset may also reflect how the airborne surface is normalised.
+\item \textbf{Sample preparation changes the measured ice activity of natural dusts.} Impinger samples of airborne dust were more active per unit surface than bulk suspensions of the same powder: for ATD by a factor rising from about 1 to 20 with temperature, for ASD by a factor of 4--10 at all temperatures. For ATD, a model with two INP populations in different proportions explains this behaviour and points to size-dependent composition; for ASD the offset may also reflect how the airborne surface is normalised.
 \item \textbf{Simple parameterisations describe the data with a scatter of a factor of 3--5.} Single-exponential fits to the drop-freezing ensembles have slopes of $-0.60$ to $-0.74$\,K$^{-1}$, slightly steeper than the $-0.517$\,K$^{-1}$ of widely used desert-dust parameterisations; with the geometric surface, the ATD impinger fit reproduces the \citet{niemand2012} parameterisation at 250\,K, and the soil dust is about 9 times less active. Fits for every instrument and sample are provided.
 \item \textbf{Sampling-line losses are negligible} ($\le6$\,\% of the aerosol surface), whereas \textbf{data-processing errors were not}: unit, dilution and labelling errors in the submitted files changed some values by up to a factor of 1000 and were found only by systematic, scripted checking.
 \item \textbf{For INP research, the measurement is no longer the main limitation for immersion freezing.} Data from different immersion-freezing techniques can be combined with an uncertainty of a factor of 2--3 (1--2\,K), smaller than atmospheric variability. Larger uncertainties come from sample collection and preparation (up to a factor of 20), from the conversion to $\ns$ (up to a factor of 10), and from CFDC operation near $-20\,^\circ$C (an order of magnitude). These steps should be standardised and reported with every data set.
@@ -686,7 +686,7 @@ The FIN-02 blind intercomparison measured two dusts, unknown to the participants
 All submitted blind-test data files, the campaign metadata (sampling logs, experiment lists, size distributions) and the Python package used for this paper are available at \url{https://github.com/UoM-maul1609/fin-02-database} (version 1.0.0) and archived at Zenodo (\todo{Zenodo DOI, created on the first GitHub release}).
 The file \texttt{docs/data\_issues.md} lists every correction applied to the submitted files.
 The command \texttt{python scripts/run\_all.py} rebuilds the harmonised database (\texttt{data/processed}), all figures, all tables and the numbers quoted in the text (\texttt{tables/results.json}).
-\todo{Confirm that all data providers agree to open release (data agreement forms were signed in 2015).}
+\todo{List here any groups whose raw files are not released.}
 
 \appendix
 
