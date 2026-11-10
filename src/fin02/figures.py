@@ -469,6 +469,44 @@ def fig_cfdc_scans(D, value="ns_bet", name="fig06_cfdc_scans", chambers=("NAUA",
     return P.save(fig, name)
 
 
+def _ew_mk(T):
+    """Saturation vapour pressure over water (Pa), Murphy and Koop (2005)."""
+    return np.exp(54.842763 - 6763.22 / T - 4.210 * np.log(T) + 0.000367 * T
+                  + np.tanh(0.0415 * (T - 218.8)) * (53.878 - 1331.22 / T - 9.44523 * np.log(T) + 0.014025 * T))
+
+
+def _ei_mk(T):
+    """Saturation vapour pressure over ice (Pa), Murphy and Koop (2005)."""
+    return np.exp(9.550426 - 5723.265 / T + 3.53068 * np.log(T) - 0.00728332 * T)
+
+
+def table_cfdc_scan_rates(D):
+    """Humidity scan rate of each CFDC scan, from the submitted time series.
+
+    Rate = least-squares slope of RH against time, (a) over -15 <= SSw <= 10 % and
+    (b) above water saturation only (0 <= SSw <= 10 %), in % per minute (RHw and RHi).
+    """
+    on = online_prepared(D)
+    c = on[(on.kind == "cfdc") & np.isfinite(on.time_s)].copy()
+    c["RHw"] = 100.0 + c.SSw
+    c["RHi"] = c.RHw * _ew_mk(c.T_K) / _ei_mk(c.T_K)
+    rows = []
+    for (inst, s, scan), g in c.groupby(["instrument", "sample", "scan"]):
+        g = g.sort_values("time_s")
+        for rng, lo, hi, nmin, tmin in (("scan", -15, 10, 4, 60), ("above_sat", 0, 10, 3, 30)):
+            w = g[g.SSw.between(lo, hi)]
+            if len(w) < nmin or np.ptp(w.time_s.to_numpy()) < tmin:
+                continue
+            tm = w.time_s.to_numpy() / 60.0
+            rows.append({"instrument": inst, "sample": s, "scan": scan, "range": rng,
+                         "T_nom": float(w.Tnom.median()), "n": len(w), "duration_min": np.ptp(tm),
+                         "dRHw_dt_pct_per_min": np.polyfit(tm, w.RHw, 1)[0],
+                         "dRHi_dt_pct_per_min": np.polyfit(tm, w.RHi, 1)[0]})
+    out = pd.DataFrame(rows)
+    out.to_csv(TABLES / "cfdc_scan_rates.csv", index=False, float_format="%.3g")
+    return out
+
+
 def table_cfdc_activated_fraction(D):
     """Activated fraction (INP / total SMPS+APS number) of each CFDC in the comparison window.
 

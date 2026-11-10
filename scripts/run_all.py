@@ -32,6 +32,7 @@ for name, fn in [
     ("impinger vs bulk", lambda: F.fig_impinger_vs_bulk(D, fits)),
     ("CFDC scans", lambda: F.fig_cfdc_scans(D)),
     ("CFDC activated fraction", lambda: F.table_cfdc_activated_fraction(D)),
+    ("CFDC scan rates", lambda: F.table_cfdc_scan_rates(D)),
     ("summary (BET)", lambda: F.fig_summary(D, fits, "ns_bet", "fig07_summary_bet")),
     ("summary (geometric)", lambda: F.fig_summary(D, fits, "ns_geo", "fig10_summary_geometric")),
     ("online vs drop", lambda: F.fig_ratios(D)),
