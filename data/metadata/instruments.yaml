@@ -86,7 +86,8 @@ instruments:
     label: NCSU-CS
     kind: drop
     institution: North Carolina State University
-    people: [Markus D. Petters, Hans Taylor, Sarah S. Petters, Danielle Dillane, Margaret Scott, Mary Hester, Mark Wu]
+    people: [Markus D. Petters, Sarah S. Petters]
+    acknowledge: [Hans Taylor, Danielle Dillane, Margaret Scott, Mary Hester, Mark Wu]   # M. Petters, 6 Nov 2026
     method: Cold stage, droplets in oil (-2 K/min)
     reference: wright2013
     reader: ncsu
@@ -178,7 +179,7 @@ instruments:
     label: ETH-PINC
     kind: cfdc
     institution: ETH Zurich
-    people: [Monika Kohn, Zamin A. Kanji]
+    people: [Monika Burkert-Kohn, Zamin A. Kanji]
     method: Portable Ice Nucleation Chamber (parallel-plate CFDC)
     reference: chou2011
     reader: pinc
@@ -242,7 +243,7 @@ instruments:
     institution: Pacific Northwest National Laboratory
     people: [Gourihar Kulkarni]
     method: Compact Ice Chamber (parallel-plate CFDC), constant SSw
-    reference: friedman2011
+    reference: friedman2011,kulkarni2020
     reader: pnnl
     files:
       AIDA17: {path: PNNL_CFDC/FIN02-2015-03-24_PNNL_CIC_Blind_1.txt, line: 1}

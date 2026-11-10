@@ -63,7 +63,7 @@ def penetration(d, L, D, Q_lpm, n_bends=0, angle_deg=90.0, rho_p=2600.0, T=293.1
 
 # Sampling configurations.  "source" records where each number comes from.
 CONFIGS = {
-    "worst case (2020 draft)": dict(L=5.0, D=0.010, Q_lpm=5.0, n_bends=1,
+    "pessimistic configuration": dict(L=5.0, D=0.010, Q_lpm=5.0, n_bends=1,
                                     source="upper-bound case of the 2020 draft"),
     "CSU-CFDC": dict(L=1.0, D=0.0046, Q_lpm=1.5, n_bends=0,
                      source="questionnaire: 1 m of 1/4-in. conductive tube, no bends; flow assumed"),

@@ -6,3 +6,36 @@ pending_removal:
     reason: not named in the SPIN-MIT blind files; D. Cziczo says MIT contribution was S. Garimella and himself (to confirm)
   - name: Chien Wang
     reason: not named in the SPIN-MIT blind files; MIT address bounces (to confirm with D. Cziczo)
+
+# Current affiliations of authors who have moved since 2015 ("now at" lines).
+# Only entries confirmed by the author (or their group leader) are listed.
+# Carsten Budke is now in industry and asked for no current affiliation.
+now_at:
+  Xiaohong Liu: ['Department of Atmospheric Sciences, Texas A\&M University, College Station, TX, USA']
+  Ezra J. T. Levin: ['Energy Institute, Colorado State University, Fort Collins, CO, USA']
+  Oliver Eppers: ['Aerosol Chemistry Department, Max Planck Institute for Chemistry, Mainz, Germany']
+  Markus D. Petters: &ucr
+    - Department of Chemical and Environmental Engineering, University of California Riverside, Riverside, CA, USA
+    - Center for Environmental Research and Technology, University of California Riverside, Riverside, CA, USA
+  Sarah S. Petters: *ucr
+
+# ORCIDs supplied by the authors (entered in the journal's submission system).
+orcid:
+  Xiaohong Liu: 0000-0002-3994-5955
+  Franco Belosi: none
+  Oliver Eppers: 0000-0001-9487-4603
+  Laura Felgitsch: 0000-0003-1216-9965
+  Hinrich Grothe: 0000-0002-2715-1429
+  Kristina Höhler: 0000-0001-5503-9816
+  Monika Burkert-Kohn: 0000-0003-1662-0389
+  Thomas Koop: 0000-0002-7571-3684
+  Gourihar Kulkarni: 0000-0001-8069-4281
+  Ezra J. T. Levin: 0000-0001-7390-4877
+  Benjamin J. Murray: 0000-0002-8198-8131
+  Alessia Nicosia: 0000-0002-7082-2347
+  Markus D. Petters: 0000-0002-4082-1693
+  Naama Reicher: 0000-0003-4555-1343
+  Yinon Rudich: 0000-0003-3149-0201
+  Harald Saathoff: 0000-0002-1301-8010
+  Miklós Szakáll: 0000-0002-0261-4802
+  Thomas F. Whale: 0000-0002-1062-2685

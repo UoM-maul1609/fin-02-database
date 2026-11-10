@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as pe
 import matplotlib.colors as mcolors
 import numpy as np
 import pandas as pd
@@ -178,14 +179,22 @@ def fig_drop_spectra(D):
         ens = ens.sort_values("Tbin")
         ax.fill_between(ens.Tbin, 10 ** ens.q25, 10 ** ens.q75, color=P.GRID, lw=0, zorder=0,
                         label="inter-quartile range")
-        ax.plot(ens.Tbin, 10 ** ens["median"], color=P.INK, lw=1.2, zorder=1, label="ensemble median")
+        ax.plot(ens.Tbin, 10 ** ens["median"], color=P.INK, lw=1.4, zorder=4, label="ensemble median",
+                path_effects=[pe.Stroke(linewidth=3.0, foreground="white"), pe.Normal()])
         for inst in insts:
             gi = g[g.instrument == inst]
             if gi.empty:
                 continue
-            ms = 2.2 if len(gi) > 100 else 3.8
+            dense = len(gi) > 100
+            ms = 2.2 if dense else 3.8
+            if not dense and col + "_lo" in gi and gi[col + "_lo"].notna().any():
+                # sparse data sets: show each point's reported confidence interval
+                lo = np.clip(gi[col] - gi[col + "_lo"], 0, None).fillna(0)
+                hi = np.clip(gi[col + "_hi"] - gi[col], 0, None).fillna(0)
+                ax.errorbar(gi.T_K, gi[col], yerr=[lo, hi], fmt="none", ecolor=P.color(inst),
+                            elinewidth=0.6, capsize=0, alpha=0.7, zorder=2)
             ax.plot(gi.T_K, gi[col], P.marker(inst), color=P.color(inst), ms=ms, ls="none",
-                    alpha=0.85 if len(gi) > 100 else 1, mew=0, zorder=2)
+                    alpha=0.85 if dense else 1, mew=0, zorder=3)
         ax.set_yscale("log")
         ax.set_title(titles[s], loc="left", fontsize=8)
         ax.set_ylabel(ylab)
@@ -460,6 +469,36 @@ def fig_cfdc_scans(D, value="ns_bet", name="fig06_cfdc_scans", chambers=("NAUA",
     return P.save(fig, name)
 
 
+def table_cfdc_activated_fraction(D):
+    """Activated fraction (INP / total SMPS+APS number) of each CFDC in the comparison window.
+
+    Answers whether a CFDC plateau could be caused by activating nearly all particles.
+    """
+    from . import aerosol as aer
+    on = online_prepared(D)
+    c = on[(on.kind == "cfdc") & np.isfinite(on.time_s)]
+    tab = aer.aerosol_table()
+    smp = samples()["samples"]
+    lo, hi = samples()["cfdc_ssw_window"]
+    rows = []
+    for (inst, s), g in c.groupby(["instrument", "sample"]):
+        spec = smp[s]
+        t = g.time_s.to_numpy(float)
+        if spec["chamber"] == "NAUA":
+            N = aer.naua_at(t, spec["aerosol_exp"], table=tab).N_m3.to_numpy() / samples()["naua_std_factor"]
+        else:
+            f = (spec["T0_K"] / 273.15) * (1013.25 / spec["p0_hPa"])
+            N = aer.aida_at(t, int(s[4:]), table=tab).N_m3.to_numpy() / f
+        g = g.assign(AF=g.inp.to_numpy() / N)
+        w = g[g.SSw.between(lo, hi) & ~g.breakthrough.astype(bool)]
+        for Tn, gw in w.groupby("Tnom"):
+            rows.append({"instrument": inst, "sample": s, "dust": spec["dust"], "chamber": spec["chamber"],
+                         "T_nom": Tn, "n": len(gw), "AF_median": gw.AF.median(), "AF_max": gw.AF.max()})
+    out = pd.DataFrame(rows)
+    out.to_csv(TABLES / "cfdc_activated_fraction.csv", index=False, float_format="%.3g")
+    return out
+
+
 def cfdc_values(D, value="ns_bet"):
     on = online_prepared(D)
     c = on[on.kind == "cfdc"]
@@ -486,7 +525,8 @@ def fig_summary(D, fits, value="ns_bet", name="fig07_summary"):
             ens, _ = A.ensemble(b)
             ens = ens.sort_values("Tbin")
             ax.fill_between(ens.Tbin, 10 ** ens.q25, 10 ** ens.q75, color=P.PREP_COLOR[prep], alpha=0.18, lw=0)
-            ax.plot(ens.Tbin, 10 ** ens["median"], color=P.PREP_COLOR[prep], lw=1.5,
+            ax.plot(ens.Tbin, 10 ** ens["median"], color=P.PREP_COLOR[prep], lw=1.6, zorder=6,
+                    path_effects=[pe.Stroke(linewidth=3.2, foreground="white"), pe.Normal()],
                     label=f"drop freezing, {prep} (median, IQR)")
         # FRIDGE own NAUA filters (immersion)
         g = dfilt[dfilt["dust"] == dust]
@@ -710,8 +750,8 @@ def fig_line_losses(D):
     rows = []
     for k, (name, cfg) in enumerate(LL.CONFIGS.items()):
         Pn, Re = LL.penetration(d, cfg["L"], cfg["D"], cfg["Q_lpm"], cfg["n_bends"])
-        col = P.STYLE.get(name, (P.INK, "-"))[0] if name in P.STYLE else (P.INK if "worst" in name else P.CAT[7])
-        ls = "--" if "worst" in name else "-"
+        col = P.STYLE.get(name, (P.INK, "-"))[0] if name in P.STYLE else (P.INK if "pessimistic" in name else P.CAT[7])
+        ls = "--" if "pessimistic" in name else "-"
         axs[0].plot(d * 1e6, Pn, ls, color=col, lw=1.3, label=name)
         for key in [k2 for k2 in sds if k2[0] == "NAUA"]:
             f, Re = LL.surface_penetration(sds[key], cfg)
@@ -997,7 +1037,7 @@ def write_results():
 
 LEAD = [
     ("Paul J.", "Connolly", "The University of Manchester, Department of Earth and Environmental Sciences, Manchester, UK"),
-    ("Corinna", "Hoose", "Karlsruhe Institute of Technology"),
+    ("Corinna", "Hoose", "Karlsruhe Institute of Technology (IMK-TRO)"),
     ("Xiaohong", "Liu", "University of Wyoming, Department of Atmospheric Science, Laramie, WY, USA"),
     ("Emma", "Simpson", "The University of Manchester, Department of Earth and Environmental Sciences, Manchester, UK"),
 ]
@@ -1010,7 +1050,8 @@ EXTRA = [  # organisers / aerosol characterisation / offline sampling
     ("Sarah S.", "Petters", "North Carolina State University"),
 ]
 AFFIL_LONG = {
-    "Karlsruhe Institute of Technology": "Institute of Meteorology and Climate Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+    "Karlsruhe Institute of Technology": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+    "Karlsruhe Institute of Technology (IMK-TRO)": "Institute of Meteorology and Climate Research Troposphere Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
     "Colorado State University": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA",
     "Massachusetts Institute of Technology": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA",
     "North Carolina State University": "Department of Marine, Earth and Atmospheric Sciences, North Carolina State University, Raleigh, NC, USA",
@@ -1047,26 +1088,45 @@ def author_list():
 
 
 def table_authors():
+    """Author block (Copernicus syntax): numbered 2015 affiliations, lettered "now at" lines."""
     people = author_list()
-    affs = []
-    for _, _, inst in people:
-        a = AFFIL_LONG.get(inst, inst)
-        if a not in affs:
-            affs.append(a)
     from .config import META, load_yaml
     status = load_yaml(META / "authors.yaml") if (META / "authors.yaml").exists() else {}
     pending = {p["name"] for p in (status.get("pending_removal") or [])}
+    now_at = status.get("now_at") or {}
+    affs, nows = [], []
+    for first, last, inst in people:
+        a = AFFIL_LONG.get(inst, inst)
+        if a not in affs:
+            affs.append(a)
+    for first, last, inst in people:
+        for a in now_at.get(f"{first} {last}", []):
+            if a not in affs and a not in nows:
+                nows.append(a)
+    letters = "abcdefghijklmnopqrstuvwxyz"
     lines = []
     for first, last, inst in people:
-        k = affs.index(AFFIL_LONG.get(inst, inst)) + 1
+        keys = [str(affs.index(AFFIL_LONG.get(inst, inst)) + 1)]
+        for a in now_at.get(f"{first} {last}", []):
+            keys.append(str(affs.index(a) + 1) if a in affs else letters[nows.index(a)])
+        k = ",".join(keys)
         if f"{first} {last}" in pending:   # shown struck through until removal is confirmed
             lines.append(rf"\Author[{k}]{{\pendingremoval{{{first}}}}}{{\pendingremoval{{{last}}}}}")
         else:
             lines.append(rf"\Author[{k}]{{{first}}}{{{last}}}")
     lines += [rf"\affil[{i + 1}]{{{a}}}" for i, a in enumerate(affs)]
+    lines += [rf"\affil[{letters[i]}]{{now at: {a}}}" for i, a in enumerate(nows)]
     (TABLES / "authors.tex").write_text("\n".join(lines))
     pd.DataFrame(people, columns=["first", "last", "institution_2015"]).to_csv(TABLES / "authors.csv", index=False)
     return people
+
+
+def acknowledged_people():
+    """People listed in the acknowledgements rather than as authors (instruments.yaml)."""
+    out = []
+    for spec in instruments().values():
+        out += [(p, spec["institution"]) for p in spec.get("acknowledge", [])]
+    return out
 
 
 # =============================================================================
@@ -1280,7 +1340,7 @@ def table_ns_fits():
     (TABLES / "tab_ns_fits_ensemble.tex").write_text("\n".join(lines))
     h = te[te.hinge_T_break.notna()] if "hinge_T_break" in te else te.iloc[:0]
     lines = [r"\begin{tabular}{lllrrrrr}", r"\tophline",
-             r"Surface & Dust & Data & $T_b$ (K) & log$_{10}\ns(T_b)$ & $b_\mathrm{cold}$ (K$^{-1}$) & $b_\mathrm{warm}$ (K$^{-1}$) & RMSE \\",
+             r"Surface & Dust & Data & $T_b$ (K) & log$_{10}\ns(T_b)$ & $b_\mathrm{low}$ (K$^{-1}$) & $b_\mathrm{high}$ (K$^{-1}$) & RMSE \\",
              r"\middlehline"]
     for r in h.itertuples():
         def iv(c, f=".2f"):
