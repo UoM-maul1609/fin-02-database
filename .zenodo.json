@@ -31,7 +31,8 @@
     },
     {
       "name": "Brooks, Sarah D.",
-      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA",
+      "orcid": "0000-0001-8185-9332"
     },
     {
       "name": "Budke, Carsten",
@@ -224,10 +225,6 @@
       "orcid": "0000-0002-1062-2685"
     },
     {
-      "name": "Wilson, Matthew",
-      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
-    },
-    {
       "name": "Wilson, Theodore W.",
       "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK"
     },
@@ -238,7 +235,7 @@
     },
     {
       "name": "Zenker, Jake",
-      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA; now at Sandia National Laboratories, Albuquerque, NM, USA"
     },
     {
       "name": "Möhler, Ottmar",
