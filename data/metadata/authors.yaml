@@ -22,7 +22,10 @@ now_at:
   Anja Niedorf: ['Satellite-Based Climate Monitoring, Deutscher Wetterdienst, Offenbach am Main, Germany']
   Jann Schrod: ['Hochschule Darmstadt -- University of Applied Sciences, Darmstadt, Germany']
   Daniel Weber: ['Chair of Autonomous and Energy-efficient Maritime Technologies, Technische Universität Berlin, Berlin, Germany']
-  Sarvesh Garimella: ['ACME AtronOmatic, LLC (MyRadar), Orlando, FL, USA']
+  Sarvesh Garimella: ['ACME AtronOmatic, LLC dba MyRadar, Orlando, FL, USA']
+  Daniel J. Cziczo: ['Department of the Geophysical Sciences, University of Chicago, Chicago, IL, USA']
+  Daniel A. Rothenberg: ['Brightband, PBC, San Francisco, CA, USA']
+  Martin J. Wolf: ['Spark Climate Solutions Inc., Covina, CA, USA']
 
 # ORCIDs supplied by the authors (entered in the journal's submission system).
 orcid:
@@ -54,3 +57,6 @@ orcid:
   Jann Schrod: 0000-0003-0671-3469
   Daniel Weber: 0000-0002-7780-7895
   Heinz G. Bingemer: none
+  Daniel J. Cziczo: 0000-0003-1851-8740
+  Daniel A. Rothenberg: 0000-0002-8270-4831
+  # Martin J. Wolf: sent as '00-0002-8553-8808' (13 Nov); full ORCID to confirm

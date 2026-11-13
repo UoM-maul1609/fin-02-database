@@ -48,7 +48,8 @@
     },
     {
       "name": "Cziczo, Daniel J.",
-      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at Department of the Geophysical Sciences, University of Chicago, Chicago, IL, USA",
+      "orcid": "0000-0003-1851-8740"
     },
     {
       "name": "DeMott, Paul J.",
@@ -66,7 +67,7 @@
     },
     {
       "name": "Garimella, Sarvesh",
-      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at ACME AtronOmatic, LLC (MyRadar), Orlando, FL, USA",
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at ACME AtronOmatic, LLC dba MyRadar, Orlando, FL, USA",
       "orcid": "0000-0002-0828-8286"
     },
     {
@@ -164,7 +165,8 @@
     },
     {
       "name": "Rothenberg, Daniel A.",
-      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at Brightband, PBC, San Francisco, CA, USA",
+      "orcid": "0000-0002-8270-4831"
     },
     {
       "name": "Rudich, Yinon",
@@ -228,6 +230,10 @@
     {
       "name": "Wilson, Theodore W.",
       "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK"
+    },
+    {
+      "name": "Wolf, Martin J.",
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at Spark Climate Solutions Inc., Covina, CA, USA"
     },
     {
       "name": "Zenker, Jake",

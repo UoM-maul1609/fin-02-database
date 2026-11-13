@@ -1239,8 +1239,13 @@ def ns_fits(D, n_boot=1000):
             if g.Tbin.round().nunique() < 2 or len(g) < 3:
                 continue
             f = A.fit_ns_exp(g.Tbin, g.lv)
+            # slope without the artefact-prone 253-K point (245 and 248 K only)
+            gl = g[g.Tbin < 250.5]
+            fl = A.fit_ns_exp(gl.Tbin, gl.lv) if gl.Tbin.round().nunique() >= 2 and len(gl) >= 2 else {}
             rows_i.append({"surface": value, "instrument": inst, "sample": "+".join(sorted(g["sample"].unique())),
-                           "dust": dust, "prep": "CFDC (SSw 4-7.5 %)", **f})
+                           "dust": dust, "prep": "CFDC (SSw 4-7.5 %)", **f,
+                           "b_245_248": fl.get("b", np.nan), "b_245_248_se": fl.get("b_se", np.nan),
+                           "n_245_248": len(gl)})
         for s, g in aida.groupby("sample"):
             f = A.fit_ns_exp(g.Tbin, g.lv)
             rows_i.append({"surface": value, "instrument": "AIDA", "sample": s, "dust": g.dust.iloc[0],
@@ -1420,12 +1425,19 @@ def table_ns_fits():
     ti = pd.read_csv(TABLES / "ns_fits_instrument.csv")
     ti = ti[ti.surface == "ns_bet"]
     order = {i: n for n, i in enumerate(P.STYLE)}
-    lines = [r"\begin{tabular}{lllrrrrr}", r"\tophline",
-             r"Instrument & Sample & Data & $T$ range (K) & $a$ & $b$ (K$^{-1}$) & log$_{10}\nsbet$(250\,K) & RMSE \\",
+    lines = [r"\begin{tabular}{lllrrrrrr}", r"\tophline",
+             r"Instrument & Sample & Data & $T$ range (K) & $a$ & $b$ (K$^{-1}$) & log$_{10}\nsbet$(250\,K) & RMSE & $b_{245\text{--}248}$ (K$^{-1}$) \\",
              r"\middlehline"]
     ti = ti.sort_values(["dust", "prep", "instrument"], key=lambda s: s.map(order) if s.name == "instrument" else s)
+
+    def b248(r):
+        b = getattr(r, "b_245_248", np.nan)
+        if not np.isfinite(b):
+            return "--"
+        se = getattr(r, "b_245_248_se", np.nan)
+        return f"{b:.3f}$\\pm${se:.3f}" if np.isfinite(se) and se > 0 else f"{b:.3f}"
     for r in ti.itertuples():
         lab = P.label(r.instrument) if r.instrument in P.STYLE else r.instrument
-        lines.append(rf"{lab} & {r.sample} ({r.dust}) & {r.prep.replace('%', chr(92) + '%')} & {r.T_min:.0f}--{r.T_max:.0f} & {r.a:.2f}$\pm${r.a_se:.2f} & {r.b:.3f}$\pm${r.b_se:.3f} & {r.log10ns250:.2f} & {r.rmse_log10:.2f} \\")
+        lines.append(rf"{lab} & {r.sample} ({r.dust}) & {r.prep.replace('%', chr(92) + '%')} & {r.T_min:.0f}--{r.T_max:.0f} & {r.a:.2f}$\pm${r.a_se:.2f} & {r.b:.3f}$\pm${r.b_se:.3f} & {r.log10ns250:.2f} & {r.rmse_log10:.2f} & {b248(r)} \\")
     lines += [r"\bottomhline", r"\end{tabular}"]
     (TABLES / "tab_ns_fits_instrument.tex").write_text("\n".join(lines).replace("µ", r"$\mu$"))
