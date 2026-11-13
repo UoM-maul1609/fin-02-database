@@ -50,7 +50,7 @@ for name, fn in [
     ("n_s fit tables", F.table_ns_fits),
 ]:
     print(f"[{time.time() - t0:5.1f}s] {name}: {fn()}")
-for t in (F.table_authors, F.table_instruments, F.table_two_pop, F.table_bias, F.table_cfdc, F.table_aerosol, F.table_aida):
+for t in (F.table_authors, F.write_zenodo_creators, F.table_instruments, F.table_two_pop, F.table_bias, F.table_cfdc, F.table_aerosol, F.table_aida):
     t()
 F.write_results()
 print(f"done in {time.time() - t0:.0f} s")

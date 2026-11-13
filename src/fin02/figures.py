@@ -1085,7 +1085,7 @@ EXTRA = [  # organisers / aerosol characterisation / offline sampling
     ("Daniel J.", "Cziczo", "Massachusetts Institute of Technology"),
     ("Naruki", "Hiranuma", "Karlsruhe Institute of Technology"),
     ("Markus D.", "Petters", "North Carolina State University"),
-    ("Sarah S.", "Petters", "North Carolina State University"),
+    ("Sarah Suda", "Petters", "North Carolina State University"),
 ]
 AFFIL_LONG = {
     "Karlsruhe Institute of Technology": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
@@ -1157,6 +1157,35 @@ def table_authors():
     (TABLES / "authors.tex").write_text("\n".join(lines))
     pd.DataFrame(people, columns=["first", "last", "institution_2015"]).to_csv(TABLES / "authors.csv", index=False)
     return people
+
+
+def write_zenodo_creators(path=None):
+    """Keep the creators list in .zenodo.json in step with the paper's author list."""
+    import json
+    from .config import META, load_yaml, ROOT
+    path = path or (ROOT / ".zenodo.json")
+    status = load_yaml(META / "authors.yaml") if (META / "authors.yaml").exists() else {}
+    pending = {p["name"] for p in (status.get("pending_removal") or [])}
+    now_at = status.get("now_at") or {}
+    orcid = status.get("orcid") or {}
+    creators = []
+    for first, last, inst in author_list():
+        full = f"{first} {last}"
+        if full in pending:
+            continue
+        aff = AFFIL_LONG.get(inst, inst).replace("\\&", "&")
+        now = [a.replace("\\&", "&").replace("--", "\u2013") for a in now_at.get(full, [])]
+        if now:
+            aff += "; now at " + "; ".join(now)
+        c = {"name": f"{last}, {first}", "affiliation": aff}
+        o = str(orcid.get(full, "")).strip()
+        if o and o.lower() != "none":
+            c["orcid"] = o
+        creators.append(c)
+    meta = json.loads(path.read_text())
+    meta["creators"] = creators
+    path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
+    return creators
 
 
 def acknowledged_people():

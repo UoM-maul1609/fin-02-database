@@ -1,11 +1,9 @@
 # Author-list status during co-author consultation (Oct-Nov 2026).
 # Names under pending_removal are shown struck through in the draft until
 # their removal is confirmed; then delete them here AND from instruments.yaml.
-pending_removal:
-  - name: Daniel A. Rothenberg
-    reason: not named in the SPIN-MIT blind files; D. Cziczo says MIT contribution was S. Garimella and himself (to confirm)
-  - name: Chien Wang
-    reason: not named in the SPIN-MIT blind files; MIT address bounces (to confirm with D. Cziczo)
+pending_removal: []
+# Removed 13 Nov 2026: Chien Wang (S. Garimella: advisor, did not take part).
+# Kept: Daniel A. Rothenberg (S. Garimella: helped with data collection during the campaign).
 
 # Current affiliations of authors who have moved since 2015 ("now at" lines).
 # Only entries confirmed by the author (or their group leader) are listed.
@@ -17,7 +15,11 @@ now_at:
   Markus D. Petters: &ucr
     - Department of Chemical and Environmental Engineering, University of California Riverside, Riverside, CA, USA
     - Center for Environmental Research and Technology, University of California Riverside, Riverside, CA, USA
-  Sarah S. Petters: *ucr
+  Sarah Suda Petters: *ucr
+  Naruki Hiranuma: ['Department of Physics, The University of Texas at El Paso, El Paso, TX, USA']
+  Hannah C. Price: ['Yorkshire Peat Partnership, Skipton, UK']
+  Thea Schiebel: ['Faculty 8 -- Mathematics and Physics, University of Stuttgart, Stuttgart, Germany']
+  Sarvesh Garimella: ['ACME AtronOmatic, LLC (MyRadar), Orlando, FL, USA']
 
 # ORCIDs supplied by the authors (entered in the journal's submission system).
 orcid:
@@ -39,3 +41,8 @@ orcid:
   Harald Saathoff: 0000-0002-1301-8010
   Miklós Szakáll: 0000-0002-0261-4802
   Thomas F. Whale: 0000-0002-1062-2685
+  Sarah Suda Petters: 0000-0002-4501-7127
+  Hannah C. Price: 0000-0002-1608-1592
+  Naruki Hiranuma: 0000-0001-7790-4807
+  Sarvesh Garimella: 0000-0002-0828-8286
+  Thea Schiebel: 0009-0001-8313-1967

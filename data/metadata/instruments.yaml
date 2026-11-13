@@ -86,7 +86,7 @@ instruments:
     label: NCSU-CS
     kind: drop
     institution: North Carolina State University
-    people: [Markus D. Petters, Sarah S. Petters]
+    people: [Markus D. Petters, Sarah Suda Petters]
     acknowledge: [Hans Taylor, Danielle Dillane, Margaret Scott, Mary Hester, Mark Wu]   # M. Petters, 6 Nov 2026
     method: Cold stage, droplets in oil (-2 K/min)
     reference: wright2013
@@ -227,7 +227,7 @@ instruments:
     label: SPIN-MIT
     kind: cfdc
     institution: Massachusetts Institute of Technology
-    people: [Sarvesh Garimella, Daniel A. Rothenberg, Chien Wang, Daniel J. Cziczo]
+    people: [Sarvesh Garimella, Daniel A. Rothenberg, Daniel J. Cziczo]
     method: SPectrometer for Ice Nuclei (parallel-plate CFDC)
     reference: garimella2016
     reader: spin

@@ -9,11 +9,12 @@
     },
     {
       "name": "Hoose, Corinna",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Troposphere Research, Karlsruhe Institute of Technology, Karlsruhe, Germany"
     },
     {
       "name": "Liu, Xiaohong",
-      "affiliation": "University of Wyoming, Department of Atmospheric Science, Laramie, WY, USA"
+      "affiliation": "University of Wyoming, Department of Atmospheric Science, Laramie, WY, USA; now at Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA",
+      "orcid": "0000-0002-3994-5955"
     },
     {
       "name": "Simpson, Emma",
@@ -21,219 +22,216 @@
     },
     {
       "name": "Belosi, Franco",
-      "affiliation": "CNR-ISAC Bologna"
+      "affiliation": "Institute of Atmospheric Sciences and Climate (ISAC-CNR), Bologna, Italy"
     },
     {
       "name": "Bingemer, Heinz G.",
-      "affiliation": "Goethe University Frankfurt"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
     },
     {
       "name": "Brooks, Sarah D.",
-      "affiliation": "Texas A&M University"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
     },
     {
       "name": "Budke, Carsten",
-      "affiliation": "Bielefeld University"
+      "affiliation": "Faculty of Chemistry, Bielefeld University, Bielefeld, Germany"
+    },
+    {
+      "name": "Burkert-Kohn, Monika",
+      "affiliation": "Institute for Atmospheric and Climate Science, ETH Zurich, Zurich, Switzerland",
+      "orcid": "0000-0003-1662-0389"
     },
     {
       "name": "Collier, Kristen N.",
-      "affiliation": "Texas A&M University"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
     },
     {
       "name": "Cziczo, Daniel J.",
-      "affiliation": "Massachusetts Institute of Technology"
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
     },
     {
       "name": "Danielczok, Anja",
-      "affiliation": "Goethe University Frankfurt"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
     },
     {
       "name": "DeMott, Paul J.",
-      "affiliation": "Colorado State University"
-    },
-    {
-      "name": "Dillane, Danielle",
-      "affiliation": "North Carolina State University"
+      "affiliation": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA"
     },
     {
       "name": "Eppers, Oliver",
-      "affiliation": "Johannes Gutenberg University Mainz"
+      "affiliation": "Institute for Atmospheric Physics, Johannes Gutenberg University Mainz, Mainz, Germany; now at Aerosol Chemistry Department, Max Planck Institute for Chemistry, Mainz, Germany",
+      "orcid": "0000-0001-9487-4603"
     },
     {
       "name": "Felgitsch, Laura",
-      "affiliation": "TU Wien"
+      "affiliation": "Institute of Materials Chemistry, TU Wien, Vienna, Austria",
+      "orcid": "0000-0003-1216-9965"
     },
     {
       "name": "Garimella, Sarvesh",
-      "affiliation": "Massachusetts Institute of Technology"
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA; now at ACME AtronOmatic, LLC (MyRadar), Orlando, FL, USA",
+      "orcid": "0000-0002-0828-8286"
     },
     {
       "name": "Grothe, Hinrich",
-      "affiliation": "TU Wien"
+      "affiliation": "Institute of Materials Chemistry, TU Wien, Vienna, Austria",
+      "orcid": "0000-0002-2715-1429"
     },
     {
       "name": "Herenz, Paul",
-      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
-    },
-    {
-      "name": "Hester, Mary",
-      "affiliation": "North Carolina State University"
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS), Leipzig, Germany"
     },
     {
       "name": "Hill, Thomas C. J.",
-      "affiliation": "Colorado State University"
+      "affiliation": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA"
     },
     {
       "name": "Hiranuma, Naruki",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany; now at Department of Physics, The University of Texas at El Paso, El Paso, TX, USA",
+      "orcid": "0000-0001-7790-4807"
     },
     {
       "name": "Höhler, Kristina",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+      "orcid": "0000-0001-5503-9816"
     },
     {
       "name": "Kanji, Zamin A.",
-      "affiliation": "ETH Zurich"
+      "affiliation": "Institute for Atmospheric and Climate Science, ETH Zurich, Zurich, Switzerland"
     },
     {
       "name": "Kiselev, Alexei",
-      "affiliation": "Karlsruhe Institute of Technology"
-    },
-    {
-      "name": "Kohn, Monika",
-      "affiliation": "ETH Zurich"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany"
     },
     {
       "name": "Koop, Thomas",
-      "affiliation": "Bielefeld University"
+      "affiliation": "Faculty of Chemistry, Bielefeld University, Bielefeld, Germany",
+      "orcid": "0000-0002-7571-3684"
     },
     {
       "name": "Kristensen, Thomas B.",
-      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS), Leipzig, Germany"
     },
     {
       "name": "Kulkarni, Gourihar",
-      "affiliation": "Pacific Northwest National Laboratory"
+      "affiliation": "Pacific Northwest National Laboratory, Richland, WA, USA",
+      "orcid": "0000-0001-8069-4281"
     },
     {
       "name": "Levin, Ezra J. T.",
-      "affiliation": "Colorado State University"
-    },
-    {
-      "name": "Moon, Seonggi",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA; now at Energy Institute, Colorado State University, Fort Collins, CO, USA",
+      "orcid": "0000-0001-7390-4877"
     },
     {
       "name": "Murray, Benjamin J.",
-      "affiliation": "University of Leeds"
+      "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK",
+      "orcid": "0000-0002-8198-8131"
+    },
+    {
+      "name": "Nicosia, Alessia",
+      "affiliation": "Institute of Atmospheric Sciences and Climate (ISAC-CNR), Bologna, Italy",
+      "orcid": "0000-0002-7082-2347"
     },
     {
       "name": "O'Sullivan, Daniel",
-      "affiliation": "University of Leeds"
+      "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK"
     },
     {
       "name": "Peckhaus, Andreas",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany"
     },
     {
       "name": "Petters, Markus D.",
-      "affiliation": "North Carolina State University"
+      "affiliation": "Department of Marine, Earth and Atmospheric Sciences, North Carolina State University, Raleigh, NC, USA; now at Department of Chemical and Environmental Engineering, University of California Riverside, Riverside, CA, USA; Center for Environmental Research and Technology, University of California Riverside, Riverside, CA, USA",
+      "orcid": "0000-0002-4082-1693"
     },
     {
-      "name": "Petters, Sarah S.",
-      "affiliation": "North Carolina State University"
+      "name": "Petters, Sarah Suda",
+      "affiliation": "Department of Marine, Earth and Atmospheric Sciences, North Carolina State University, Raleigh, NC, USA; now at Department of Chemical and Environmental Engineering, University of California Riverside, Riverside, CA, USA; Center for Environmental Research and Technology, University of California Riverside, Riverside, CA, USA",
+      "orcid": "0000-0002-4501-7127"
     },
     {
       "name": "Price, Hannah C.",
-      "affiliation": "University of Leeds"
+      "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK; now at Yorkshire Peat Partnership, Skipton, UK",
+      "orcid": "0000-0002-1608-1592"
     },
     {
       "name": "Reicher, Naama",
-      "affiliation": "Weizmann Institute of Science"
+      "affiliation": "Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot, Israel",
+      "orcid": "0000-0003-4555-1343"
     },
     {
       "name": "Rothenberg, Daniel A.",
-      "affiliation": "Massachusetts Institute of Technology"
+      "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
     },
     {
       "name": "Rudich, Yinon",
-      "affiliation": "Weizmann Institute of Science"
+      "affiliation": "Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot, Israel",
+      "orcid": "0000-0003-3149-0201"
     },
     {
       "name": "Saathoff, Harald",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+      "orcid": "0000-0002-1301-8010"
     },
     {
       "name": "Santachiara, Gianni",
-      "affiliation": "CNR-ISAC Bologna"
+      "affiliation": "Institute of Atmospheric Sciences and Climate (ISAC-CNR), Bologna, Italy"
     },
     {
       "name": "Schiebel, Thea",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany; now at Faculty 8 – Mathematics and Physics, University of Stuttgart, Stuttgart, Germany",
+      "orcid": "0009-0001-8313-1967"
     },
     {
       "name": "Schrod, Jann",
-      "affiliation": "Goethe University Frankfurt"
-    },
-    {
-      "name": "Scott, Margaret",
-      "affiliation": "North Carolina State University"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
     },
     {
       "name": "Stratmann, Frank",
-      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS), Leipzig, Germany"
     },
     {
       "name": "Suski, Kaitlyn J.",
-      "affiliation": "Colorado State University"
+      "affiliation": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA"
     },
     {
       "name": "Szakáll, Miklós",
-      "affiliation": "Johannes Gutenberg University Mainz"
-    },
-    {
-      "name": "Taylor, Hans",
-      "affiliation": "North Carolina State University"
+      "affiliation": "Institute for Atmospheric Physics, Johannes Gutenberg University Mainz, Mainz, Germany",
+      "orcid": "0000-0002-0261-4802"
     },
     {
       "name": "Ullrich, Romy",
-      "affiliation": "Karlsruhe Institute of Technology"
-    },
-    {
-      "name": "Wang, Chien",
-      "affiliation": "Massachusetts Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany"
     },
     {
       "name": "Weber, Daniel",
-      "affiliation": "Goethe University Frankfurt"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
     },
     {
       "name": "Welti, André",
-      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS)"
+      "affiliation": "Leibniz Institute for Tropospheric Research (TROPOS), Leipzig, Germany"
     },
     {
       "name": "Whale, Thomas F.",
-      "affiliation": "University of Leeds"
+      "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK",
+      "orcid": "0000-0002-1062-2685"
     },
     {
       "name": "Wilson, Matthew",
-      "affiliation": "Texas A&M University"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
     },
     {
       "name": "Wilson, Theodore W.",
-      "affiliation": "University of Leeds"
-    },
-    {
-      "name": "Wu, Mark",
-      "affiliation": "North Carolina State University"
+      "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK"
     },
     {
       "name": "Zenker, Jake",
-      "affiliation": "Texas A&M University"
+      "affiliation": "Department of Atmospheric Sciences, Texas A&M University, College Station, TX, USA"
     },
     {
       "name": "Möhler, Ottmar",
-      "affiliation": "Karlsruhe Institute of Technology"
+      "affiliation": "Institute of Meteorology and Climate Research Atmospheric Aerosol Research, Karlsruhe Institute of Technology, Karlsruhe, Germany"
     }
   ],
   "license": "MIT",
