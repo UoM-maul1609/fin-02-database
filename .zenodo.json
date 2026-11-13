@@ -51,10 +51,6 @@
       "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA"
     },
     {
-      "name": "Danielczok, Anja",
-      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
-    },
-    {
       "name": "DeMott, Paul J.",
       "affiliation": "Department of Atmospheric Science, Colorado State University, Fort Collins, CO, USA"
     },
@@ -134,6 +130,11 @@
       "orcid": "0000-0002-7082-2347"
     },
     {
+      "name": "Niedorf, Anja",
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany; now at Satellite-Based Climate Monitoring, Deutscher Wetterdienst, Offenbach am Main, Germany",
+      "orcid": "0000-0002-7781-6775"
+    },
+    {
       "name": "O'Sullivan, Daniel",
       "affiliation": "School of Earth and Environment, University of Leeds, Leeds, UK"
     },
@@ -186,7 +187,8 @@
     },
     {
       "name": "Schrod, Jann",
-      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany; now at Hochschule Darmstadt – University of Applied Sciences, Darmstadt, Germany",
+      "orcid": "0000-0003-0671-3469"
     },
     {
       "name": "Stratmann, Frank",
@@ -207,7 +209,8 @@
     },
     {
       "name": "Weber, Daniel",
-      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany"
+      "affiliation": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt, Frankfurt am Main, Germany; now at Chair of Autonomous and Energy-efficient Maritime Technologies, Technische Universität Berlin, Berlin, Germany",
+      "orcid": "0000-0002-7780-7895"
     },
     {
       "name": "Welti, André",

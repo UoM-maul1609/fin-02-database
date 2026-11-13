@@ -134,7 +134,7 @@ instruments:
     label: FRIDGE-CS
     kind: drop
     institution: Goethe University Frankfurt
-    people: [Daniel Weber, Jann Schrod, Anja Danielczok, Heinz G. Bingemer]
+    people: [Daniel Weber, Jann Schrod, Anja Niedorf, Heinz G. Bingemer]
     method: FRIDGE operated as an immersion cold stage (-1 K/min)
     reference: schrod2016
     reader: fridge_wet
@@ -288,11 +288,11 @@ instruments:
       AIDA20: CNR_ISAC_filters/FIN02-2015-03-25_AIDA_Filter_method_Sample_D.prn
 
   FRIDGE-dep:
-    label: FRIDGE (dep./cond.)
+    label: FRIDGE-DC
     kind: filter
     institution: Goethe University Frankfurt
     people: [Daniel Weber, Jann Schrod, Heinz G. Bingemer]
-    method: FRIDGE static diffusion chamber on AIDA wafer samples
+    method: FRIDGE operated as a static diffusion chamber (standard mode) on AIDA wafer samples
     reference: schrod2016
     reader: fridge_dep
     files:

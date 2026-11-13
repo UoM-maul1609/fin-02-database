@@ -115,7 +115,7 @@ Figure~\ref{fig:timeline} shows the evolution of the aerosol surface in both cha
 
 \subsection{Impinger samples}
 
-Impinger samples were collected from NAUA by S.~S.~Petters and M.~D.~Petters (NC State) with two impingers in parallel, each at 12.5\,L\,min$^{-1}$ for about 2\,h (NAUA22: 08:35--10:45 local time; NAUA24: 08:55--10:59).
+Impinger samples were collected from NAUA with two impingers in parallel, each at 12.5\,L\,min$^{-1}$ for about 2\,h (Table~\ref{tab:samples}).
 The impingers were filled with 20\,mL of ultrapure water and topped up every 30\,min; their contents were then combined and made up to 37.0\,mL (NAUA22) and 36.6\,mL (NAUA24), corresponding to sampled air volumes of 3.13 and 3.01\,m$^3$.
 The combined water was divided into aliquots, frozen, and shipped to the participants.
 The ratio of water volume to sampled air volume, 0.0118 and 0.0122\,L\,m$^{-3}$, converts INP per litre of water into INP per cubic metre of air.
@@ -124,8 +124,8 @@ Reference blanks of the impinger water, and an impinger sample taken from the em
 \subsection{Bulk suspensions}
 
 Two glass beakers were washed repeatedly with ultrapure (Milli-Q) water, baked at 200\,$^\circ$C for more than 2\,h, rinsed twice again and dried.
-2.0978\,g of ATD was suspended in 226.14\,g of water (M2) and 2.0789\,g of ASD in 236.39\,g of water (M1), giving 9.28 and 8.79\,kg of dust per m$^3$ of water.
-The suspensions were stirred magnetically for several hours, divided into vials, frozen to minimise ageing, and sent to the participants as ``mystery samples''.
+2.0978\,g of ATD was suspended in 226.14\,g of water (mystery sample M2) and 2.0789\,g of ASD in 236.39\,g of water (mystery sample M1), giving 9.28 and 8.79\,kg of dust per m$^3$ of water.
+The suspensions were stirred magnetically for several hours, divided into vials, frozen to minimise ageing, and sent to the participants as mystery samples M1 and M2.
 
 \subsection{Participating instruments}
 
@@ -143,7 +143,7 @@ Two further groups (Stony Brook University and the Frankfurt FINCH) took part in
 \section{Data harmonisation}
 \label{sec:methods}
 
-All groups submitted their data in a common NASA Ames format specification, but the files differed in header length, delimiters, line endings, missing-value flags, units and, for some groups, in which quantity had been divided by which dilution.
+All groups submitted their data in a common NASA Ames format specification, but the files differed in header length, delimiters, line endings, missing-value flags, units and, for some groups, in how dilution factors had been applied.
 Every file is read by a tolerant parser and converted into a tidy table with one row per data point; version choices (several groups resubmitted data, e.g. after corrections of units or cut size) follow the submission log and are recorded in the metadata files of the repository.
 \subsection{Issues identified during data processing}
 
@@ -154,7 +154,7 @@ Four of them changed results by more than a factor of 2:
 (ii) the WISDOM ``per m$^3$ of air'' values were low by a factor of $10^3$ (a litre/m$^3$ confusion);
 (iii) in the revised (2016) TAMU submission the labels of the two 25 March AIDA files were swapped, which the time stamps resolve unambiguously; and
 (iv) VODCA used water-to-air conversion factors 17 and 56\,\% smaller than those of the sampling log.
-Smaller issues included a requested temperature correction (+2.5\,K, M-AL), times given relative to the experiment reference time (ETH-PINC), air-only reporting (FRIDGE-CS) and header lengths that did not match the format specification.
+Smaller issues included a requested temperature correction (+2.5\,K, M-AL), times given relative to the experiment reference time (ETH-PINC), impinger results reported only per m$^3$ of air rather than per litre of water (FRIDGE-CS) and header lengths that did not match the format specification.
 None of these issues reflects a problem with the measurements themselves.
 
 \subsection{Common water-to-air conversion}
@@ -162,7 +162,7 @@ None of these issues reflects a problem with the measurements themselves.
 For the impinger samples each group had converted INP per litre of water, $c_\mathrm{w}$, into INP per standard m$^3$ of air (273.15\,K, 1013.25\,hPa) with its own factor.
 We recompute $c_\mathrm{a} = c_\mathrm{w} V_\mathrm{w}/V_\mathrm{a}$ for all techniques with the water and air volumes of the sampling log.
 Seven of the nine groups had used exactly these volumes (after correction of the issues above), M-AL and KIT-CS factors 2--8\,\% smaller, and VODCA factors 17\,\% and 56\,\% smaller (Fig.~\ref{fig:conv}).
-FRIDGE reported only air concentrations, and its water concentrations were back-calculated assuming the logged volumes.
+FRIDGE-CS reported only air concentrations, and its water concentrations were back-calculated assuming the logged volumes.
 
 \subsection{Normalisation to surface area}
 
@@ -174,7 +174,7 @@ To compare samples with different particle concentrations we use the ice-nucleat
 where $f_\mathrm{ice}$ is the fraction of particles (or droplets) frozen, $A$ the surface area per particle, $c_\mathrm{INP}$ the INP concentration and $S_\mathrm{tot}$ the total surface area per unit volume of air or water \citep{connolly2009,niemand2012}.
 The approximation holds for $f_\mathrm{ice}\ll1$, which applies to all airborne data here ($f_\mathrm{ice}<0.04$ in AIDA).
 
-For the bulk suspensions only the mass of dust is known, so a surface can only be obtained from a specific surface area (SSA).
+For the bulk suspensions only the mass of dust is known, so a surface can only be obtained from a specific surface area (SSA), measured by gas adsorption with the Brunauer--Emmett--Teller (BET) method.
 To treat impinger and bulk samples identically we therefore define a BET-equivalent active site density,
 \begin{equation}
 \nsbet = \frac{c_\mathrm{INP}}{M\,\mathrm{SSA}_\mathrm{BET}},
@@ -204,7 +204,7 @@ CFDCs measure INP at a fixed temperature as a function of water saturation ratio
 After the experiments the referees asked each group how its data should be compared with the other methods; most CFDC groups favoured a common condition just above water saturation (relative humidity 105--106\,\%) over the last point before droplet breakthrough.
 We therefore define, for each instrument, sample and nominal temperature (245, 248, 253\,K), the median $\ns$ for $4\le SS_w\le7.5$\,\% and exclude any data flagged as droplet breakthrough.
 Where an instrument had no data in this window (11 of 66 cases), we use its data within 1\,\% of its highest $SS_w$ below breakthrough, and these cases are marked.
-Saturation over water was calculated with the formulation of \citet{murphy2005} by CSU-CFDC, ETH-PINC, KIT-INKA, SPIN-TROPOS, SPIN-MIT, PNNL-CIC and AIDA, with the Goff--Gratch formulation by FRIDGE and with that of Buck by DFPC-ISAC \todo{TAMU: which formulation did you use?}; at 243--258\,K these differ by less than 0.4\,\% in saturation vapour pressure over water, which is small compared with the width of the comparison window.
+Saturation over water was calculated with the formulation of \citet{murphy2005} by CSU-CFDC, ETH-PINC, KIT-INKA, SPIN-TROPOS, SPIN-MIT, PNNL-CIC and AIDA, with the Goff--Gratch formulation by FRIDGE-DC and with that of Buck by DFPC-ISAC \todo{TAMU: which formulation did you use?}; at 243--258\,K these differ by less than 0.4\,\% in saturation vapour pressure over water, which is small compared with the width of the comparison window.
 Two CFDCs reported two optical ice thresholds.
 For CSU-CFDC we follow the per-sample choices recorded by the operators at the time (\texttt{Cutsize\_Justification.xlsx} in the data archive): the larger threshold (OPC channel 165) for the NAUA samples, where large aerosol particles reached the counter (``aerosol influence at smaller sizes''), and the standard 3-$\mu$m threshold for the AIDA samples, with 3-$\mu$m points flagged for aerosol influence removed.
 For the ATD sample at 253\,K the CSU group advised that, in hindsight, values should be taken at about 104\,\% relative humidity, because at higher humidity small ice crystals formed in the evaporation section of the chamber are counted (Sect.~\ref{sec:cfdcdisc}); for this case the window is $3\le SS_w\le5$\,\%.
@@ -230,7 +230,7 @@ As a null model we fit a cubic polynomial in $T$ to the bulk data with the impin
 
 \subsection{Sampling-line losses}
 
-Penetration through each instrument's sampling line was estimated for diffusion \citep{gormley1949}, gravitational settling in horizontal laminar flow \citep{heyder1977} and inertial deposition in bends \citep{pui1987}, following \citet{baron2001}, for the line configurations reported by the groups after the experiments (diameters and flows assumed where they were not reported).
+Penetration through each instrument's sampling line was estimated for diffusional losses \citep{gormley1949}, gravitational settling in horizontal laminar flow \citep{heyder1977} and inertial deposition in bends \citep{pui1987}, following \citet{baron2001}, for the line configurations reported by the groups after the experiments (diameters and flows assumed where they were not reported).
 The penetration curves were applied to every measured NAUA surface-area distribution.
 
 \section{Results}
@@ -280,6 +280,7 @@ Here a few degrees of temperature offset translate into large concentration diff
 Systematic offsets of individual instruments were mostly smaller than a factor of 3 (Table~\ref{tab:bias}).
 The largest were NCSU-CS ($-0.88$ in $\log_{10}$, or $-2.9$\,K, for the ATD bulk sample), WISDOM ($-1.2$, ATD bulk, 247--253\,K), VODCA ($+1.2$, ATD bulk, only four bins at 247--250\,K) and Leeds-$\mu$L-NIPI ($+0.55$, ATD impinger, 250--266\,K).
 Between 252 and 262\,K the ATD impinger spectra share the same plateau shape but differ in level by up to a factor of 30, FRIDGE-CS lying lowest and Leeds-$\mu$L-NIPI highest.
+At the high-temperature end of each spectrum the INP concentration is set by the first few frozen droplets, so its counting uncertainty is large, which contributes to the steep deviations of individual instruments there.
 Systematic offsets common to all four samples were smaller than a factor of 3 for most instruments (Sect.~\ref{sec:discussion_spread}), and the agreement for the ASD samples (median spread a factor of 1.8--1.9) is as good as that obtained in open intercomparisons with well-characterised mineral samples \citep{hiranuma2015,demott2018}.
 
 \begin{figure*}[t]
@@ -440,12 +441,12 @@ The high-temperature AIDA expansions are much steeper ($-1.54$ and $-1.22$\,K$^{
 \subsection{Deposition nucleation and condensation freezing below water saturation}
 
 Two filter methods processed AIDA samples below and near water saturation (Fig.~\ref{fig:dep}).
-At 248\,K FRIDGE (deposition and condensation) agrees with the CFDCs to within a factor of about 3 for ATD and is up to a factor of 10 lower for ASD at $-5$\,\% $SS_w$; it shows a similar increase with $SS_w$.
+At 248\,K FRIDGE-DC agrees with the CFDCs to within a factor of about 3 for ATD and is up to a factor of 10 lower for ASD at $-5$\,\% $SS_w$; it shows a similar increase with $SS_w$.
 At 253\,K it rises more steeply than the CFDCs between $-5$ and $+1$\,\% $SS_w$.
-DFPC-ISAC measured only at 253\,K; its values are up to about 30 times below the CFDCs and, at $+1$\,\% $SS_w$, 20--60 times below FRIDGE samples taken during the same expansion.
+DFPC-ISAC measured only at 253\,K; its values are up to about 30 times below the CFDCs and, at $+1$\,\% $SS_w$, 20--60 times below FRIDGE-DC samples taken during the same expansion.
 For ATD the DFPC values increase between $-5$ and $+1$\,\% $SS_w$ by a factor of about 2, comparable to CSU-CFDC and SPIN-TROPOS over the same range; for ASD they change little, as do the SPIN instruments.
 The two ATD expansions gave DFPC values that differ by a factor of 3--4 (Fig.~\ref{fig:dep}a), whereas the two ASD expansions agree within 30\,\%.
-Each DFPC filter sampled for only 10\,min, compared with 1--2\,h for the FRIDGE samples and several hours of CFDC sampling, so the DFPC values represent a much shorter part of each AIDA run, which may contribute to their difference from the other methods.
+Each DFPC filter sampled for only 10\,min, compared with 1--2\,h for the FRIDGE-DC samples and several hours of CFDC sampling, so the DFPC values represent a much shorter part of each AIDA run, which may contribute to their difference from the other methods.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{fig09_below_water_saturation}
@@ -457,7 +458,7 @@ Each DFPC filter sampled for only 10\,min, compared with 1--2\,h for the FRIDGE 
 \label{sec:sensitivity}
 
 \paragraph{Sampling-line losses.}
-For every configuration, less than 6\,\% of the aerosol surface was lost (Fig.~\ref{fig:lines}): 1\,\% for CSU-CFDC, 2\,\% for PNNL-CIC and FRIDGE, 3\,\% for SPIN-TROPOS and 5\,\% for TAMU-CFDC, compared with 3--4\,\% for a deliberately pessimistic configuration (5\,m of 1-cm tube with one bend at 5\,L\,min$^{-1}$).
+For every configuration, less than 6\,\% of the aerosol surface was lost (Fig.~\ref{fig:lines}): 1\,\% for CSU-CFDC, 2\,\% for PNNL-CIC and FRIDGE-DC, 3\,\% for SPIN-TROPOS and 5\,\% for TAMU-CFDC, compared with 3--4\,\% for a deliberately pessimistic configuration (5\,m of 1-cm tube with one bend at 5\,L\,min$^{-1}$).
 Line losses are therefore negligible compared with the discrepancies discussed above.
 
 \paragraph{Optical cut size.}
@@ -468,7 +469,7 @@ The choice of cut size thus accounts for a large part of the CFDC spread above w
 \paragraph{Water-to-air conversion and blanks.}
 Using the groups' own conversion factors instead of the common factor would change the VODCA impinger results by factors of 1.2 and 2.3 and all other results by less than 8\,\% (Fig.~\ref{fig:conv}a).
 The NAUA26 blank impinger sample, analysed by WISDOM, contained 0.1--1\,\% of the INP concentration of the ATD impinger sample at 238--244\,K.
-The FRIDGE background water was below the M2 sample by more than an order of magnitude wherever both were measured (Fig.~\ref{fig:conv}b).
+The FRIDGE-CS background water was below the M2 sample by more than an order of magnitude wherever both were measured (Fig.~\ref{fig:conv}b).
 
 \paragraph{Blind versus open samples.}
 Three groups (WISDOM, M-AL, VODCA) also measured impinger samples of the same Argentinian soil dust collected during open experiments a week earlier (NAUA9 and NAUA20).
@@ -491,7 +492,7 @@ The quality of agreement therefore depends more on the shape of the freezing spe
 For the online instruments the answer depends on temperature.
 At 245 and 248\,K the CFDCs and AIDA reproduce the immersion-freezing results for the same aerosol within a factor of 4--5 (one standard deviation), with no significant overall bias.
 At 251--254\,K both the CFDCs and AIDA report considerably more INPs than drop freezing, and the spread between CFDCs increases to more than an order of magnitude; AIDA lies close to the CFDC median for the same AIDA aerosol.
-Below water saturation the CFDCs agree with each other to within a factor of about 3--5 in the onset of ice nucleation, and FRIDGE is consistent with them at 248\,K.
+Below water saturation the CFDCs agree with each other to within a factor of about 3--5 in the onset of ice nucleation, and FRIDGE-DC is consistent with them at 248\,K.
 
 \begin{table*}[t]
 \caption{Summary of agreement. ``Spread'' is $10^\sigma$, where $\sigma$ is the median (drop freezing) or overall (online) standard deviation of $\log_{10}$ INP or $\ns$ across instruments; the equivalent temperature offset is the median absolute leave-one-out deviation divided by the local slope of the spectrum.}
@@ -568,7 +569,7 @@ For applications, this means that $\ns$ derived from bulk suspensions of a natur
 \subsection{CFDCs, filters and AIDA}
 \label{sec:cfdcdisc}
 
-At 245 and 248\,K the CFDCs reproduce the immersion-freezing results within their mutual spread.
+At 245 and 248\,K the CFDCs reproduce the immersion-freezing results within their mutual spread (Figs.~\ref{fig:scans} and \ref{fig:summary}).
 This supports the use of CFDCs operated a few per cent above water saturation as a measure of immersion and condensation freezing for mineral dust at these temperatures \citep{demott2015}, provided that droplet breakthrough is excluded.
 The choice of comparison condition matters.
 Below water saturation the CFDC values are lower by one to three orders of magnitude, and above about 8\,\% supersaturation several instruments continue to increase (Fig.~\ref{fig:scans}).
@@ -594,10 +595,10 @@ The plateau is not caused by activation of nearly all particles: relative to the
 Instead, the ETH group's records show high instrument backgrounds in these experiments, which were run late in the day when the chamber conditions had deteriorated; after background subtraction this produces both the plateau and the flat response at 253\,K.
 The low, nearly constant values that most CFDCs report below water saturation ($\ns\approx10^6$--$10^7$\,m$^{-2}$, 0.1--5 INP per litre) indicate a detection floor rather than deposition nucleation.
 CFDC measurements at temperatures higher than about $-20\,^\circ$C, where atmospheric INP concentrations are low, should therefore be interpreted with particular care.
-The two filter methods disagree with each other by more than an order of magnitude at 253\,K, while FRIDGE agrees with the CFDCs at 248\,K.
-With only four samples per filter method we cannot identify the cause; the very different sampling times (10\,min for DFPC, 1--2\,h for FRIDGE) mean that the two methods integrate over different parts of each AIDA run, and the short DFPC samples may not capture the variability of the aerosol over the run.
+The two filter methods disagree with each other by more than an order of magnitude at 253\,K, while FRIDGE-DC agrees with the CFDCs at 248\,K (Fig.~\ref{fig:dep}).
+With only four samples per filter method we cannot identify the cause; the very different sampling times (10\,min for DFPC, 1--2\,h for FRIDGE-DC) mean that the two methods integrate over different parts of each AIDA run, and the short DFPC samples may not capture the variability of the aerosol over the run.
 
-The largest unexplained discrepancy is that between AIDA and the other methods at 251--254\,K.
+The largest unexplained discrepancy is that between AIDA and the other methods at 251--254\,K (Fig.~\ref{fig:summary}).
 It is seen for both dusts and in two independent expansions.
 Relative to the CFDCs that sampled the same AIDA aerosol, however, AIDA is not exceptional: at 253\,K it is 1.4 (ATD, AIDA17) and 2.4 (ASD, AIDA18) times the CFDC median, within the range of the individual CFDCs (from 40 times above to 150 times below AIDA).
 The discrepancy at 251--254\,K is therefore mainly between the online measurements (AIDA and, on median, the CFDCs) on the one hand and drop freezing of the impinger samples on the other; the large CFDC spread at this temperature prevents a sharper conclusion.
@@ -737,7 +738,7 @@ AIDA aerosol & First AIDA19 size distribution (before mixing) has half the surfa
 
 \begin{figure*}[h]
 \includegraphics[width=\textwidth]{figS2_conversion_blanks}
-\caption{(a) Water-to-air conversion factor implied by each group's submission relative to the sampling-log value. (b) Blank impinger sample (NAUA26) and FRIDGE background water compared with sample spectra.}
+\caption{(a) Water-to-air conversion factor implied by each group's submission relative to the sampling-log value. (b) Blank impinger sample (NAUA26) and FRIDGE-CS background water compared with sample spectra.}
 \label{fig:conv}
 \end{figure*}
 
@@ -758,7 +759,7 @@ AIDA aerosol & First AIDA19 size distribution (before mixing) has half the surfa
 \competinginterests{\todo{The authors declare that they have no conflict of interest.}}
 
 \begin{acknowledgements}
-We thank the AIDA and NAUA technical staff for their support during FIN-02, and Hans Taylor, Danielle Dillane, Margaret Scott, Mary Hester and Mark Wu (North Carolina State University) for their help with the NCSU-CS analyses. FIN-02 was supported by \todo{funding sources: e.g. US NSF, DOE, NASA, NOAA, and KIT}. Paul J. Connolly was supported in part by the European Union's Horizon Europe research and innovation programme under grant agreement no. 101137680 (CERTAINTY). The NCSU group was supported by the US National Science Foundation (award 1450690). Carsten Budke and Thomas Koop acknowledge funding from the Deutsche Forschungsgemeinschaft (DFG) under the research unit FOR 1525 (INUIT), contracts KO2944/2-1 and KO2944/2-2. Monika Burkert-Kohn and Zamin A. Kanji acknowledge funding from ETH Zurich Research Grants (no. ETH-17-12-1). Gourihar Kulkarni was supported by the Atmospheric System Research (ASR) program as part of the US Department of Energy (DOE) Office of Science's Biological and Environmental Research (BER) program under Pacific Northwest National Laboratory (PNNL) project 57131; PNNL is operated for the DOE by Battelle Memorial Institute under contract DE-AC06-76RL01830. Naruki Hiranuma was partially supported by startup funds provided by the University of Texas at El Paso (UTEP). \todo{Other groups' funding.}
+We thank the AIDA and NAUA technical staff for their support during FIN-02, and Hans Taylor, Danielle Dillane, Margaret Scott, Mary Hester and Mark Wu (North Carolina State University) for their help with the NCSU-CS analyses. FIN-02 was supported by \todo{funding sources: e.g. US NSF, DOE, NASA, NOAA, and KIT}. Paul J. Connolly was supported in part by the European Union's Horizon Europe research and innovation programme under grant agreement no. 101137680 (CERTAINTY). The NCSU group was supported by the US National Science Foundation (award 1450690). Carsten Budke and Thomas Koop acknowledge funding from the Deutsche Forschungsgemeinschaft (DFG) under the research unit FOR 1525 (INUIT), contracts KO2944/2-1 and KO2944/2-2. Monika Burkert-Kohn and Zamin A. Kanji acknowledge funding from ETH Zurich Research Grants (no. ETH-17-12-1). Gourihar Kulkarni was supported by the Atmospheric System Research (ASR) program as part of the US Department of Energy (DOE) Office of Science's Biological and Environmental Research (BER) program under Pacific Northwest National Laboratory (PNNL) project 57131; PNNL is operated for the DOE by Battelle Memorial Institute under contract DE-AC06-76RL01830. FRIDGE was supported by the Deutsche Forschungsgemeinschaft (grant nos. BI 462/3-2, MO 668/4-1 and MO 668/4-2) and the European Union Seventh Framework Programme (BACCHUS, grant no. 603445). Naruki Hiranuma was partially supported by startup funds provided by the University of Texas at El Paso (UTEP). \todo{Other groups' funding.}
 \end{acknowledgements}
 
 \bibliographystyle{copernicus}
