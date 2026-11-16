@@ -211,7 +211,8 @@ instruments:
     label: SPIN-TROPOS
     kind: cfdc
     institution: Leibniz Institute for Tropospheric Research (TROPOS)
-    people: [Paul Herenz, Thomas B. Kristensen, Frank Stratmann, André Welti]
+    people: [Frank Stratmann, André Welti]
+    acknowledge: [Paul Herenz, Thomas B. Kristensen]   # left science; acknowledged instead (16 Nov 2026)
     method: SPectrometer for Ice Nuclei (parallel-plate CFDC)
     reference: garimella2016
     reader: spin
