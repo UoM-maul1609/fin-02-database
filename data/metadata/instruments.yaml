@@ -56,7 +56,7 @@ instruments:
     label: Leeds-µL-NIPI
     kind: drop
     institution: University of Leeds
-    people: [Hannah C. Price, Theodore W. Wilson, Thomas F. Whale, Daniel O'Sullivan, Benjamin J. Murray]
+    people: [Hannah C. Price, Thomas F. Whale, Daniel O'Sullivan, Benjamin J. Murray]   # Theodore W. Wilson declined authorship (16 Nov 2026)
     method: Microlitre Nucleation by Immersed Particle Instrument (-1 K/min)
     reference: whale2015
     reader: leeds
