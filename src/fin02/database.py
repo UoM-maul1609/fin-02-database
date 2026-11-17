@@ -28,6 +28,16 @@ def build(verbose=True) -> dict[str, pd.DataFrame]:
     kinds = {i: s["kind"] for i, s in instruments().items()}
     online = ns.online_ns(online, tab)
     online["kind"] = online.instrument.map(kinds)
+    # operator-supplied water-breakthrough limits for files without breakthrough flags
+    from .config import samples as _samples
+    from .analysis import nominal_temperature as _tnom
+    lim = _samples().get("breakthrough_limits") or {}
+    if lim:
+        tn = _tnom(online.T_K)
+        for inst, by_t in lim.items():
+            for Tn, smax in by_t.items():
+                m = (online.instrument == inst) & (tn == float(Tn)) & (online.SSw > float(smax))
+                online.loc[m, "breakthrough"] = True
     aida = ns.aida_ns(load_all("aida"), tab)
     out = {"drop_freezing": drop, "online": online, "aida": aida, "aerosol": tab}
     for k, df in out.items():

@@ -176,4 +176,9 @@ cfdc_ssw_window: [4.0, 7.5]
 # RHw = 104 % because of small ice formed in the cooling evaporation section)
 cfdc_window_overrides:
   - {instrument: CSU-CFDC, dust: ATD, Tnom: 253.0, window: [3.0, 5.0]}
+# instrument water-breakthrough limits (SSw, %) supplied by the operators, for groups
+# whose submitted files carry no breakthrough flag; data above the limit are
+# treated as breakthrough (A. Welti, 17 Nov 2026: SPIN chamber geometry)
+breakthrough_limits:
+  SPIN-TROPOS: {245.0: 4.6, 248.0: 3.8, 253.0: 2.6}
 cfdc_temperatures_K: [245.0, 248.0, 253.0]
