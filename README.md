@@ -80,8 +80,8 @@ inp_a_rep (as reported), ns_bet, ns_geo (m-2), *_lo/*_hi bounds, dust, prep, fil
   of water with the sampling-log volumes (37.0 mL / 3.13 m³ and 36.6 mL / 3.01 m³).
 * `ns_bet = INP / (M × SSA_BET)` treats impinger and bulk samples identically;
   `ns_geo = INP / S` uses the SMPS+APS sphere-equivalent surface.
-  **The BET SSA values (27.7 and 30.6 m² g⁻¹) are those of the 2016–2020 analysis
-  and their source still needs to be confirmed** (`data/metadata/samples.yaml`).
+  **The BET SSA values (27.7 and 30.6 m² g⁻¹) were
+  measured at KIT on the blind samples (±5 %; list circulated Feb 2016)** (`data/metadata/samples.yaml`).
 * Spread statistics weight instruments equally (one value per instrument per 1-K bin).
 * CFDCs are compared at SSw = 4–7.5 % (RHw ≈ 105 %), excluding droplet breakthrough;
   TAMU-CFDC uses the 5 µm cut; CSU-CFDC follows the operators' per-sample cut choice (channel 165 for NAUA, 3 µm for AIDA) and a 3–5 % SSw window for ATD at 253 K (`cfdc_window_overrides` in samples.yaml).

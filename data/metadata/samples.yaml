@@ -11,7 +11,8 @@ dusts:
   ATD:
     name: Arizona Test Dust
     density_kg_m3: 2600.0
-    # BET specific surface area used in the 2016-2020 referee analysis
+    # BET SSA measured at KIT (N2 adsorption, +-5 %) on FIN02_Blind_A (ATD) and
+    # FIN02_Blind_B (ASD); list circulated Feb 2016. Used in the 2016-2020 analysis
     # (PJC_code/idea_about_two_populations.m).  ns scales as 1/SSA.
     ssa_bet_m2_g: 27.705
   ASD:
