@@ -50,9 +50,20 @@ Heterogeneous ice nucleation, the formation of ice catalysed by an ice-nucleatin
 Model parameterisations rely on laboratory and field measurements made with a wide variety of instruments \citep{demott2010,niemand2012,ullrich2017,cziczo2017}, so it is essential to know how comparable those measurements are \citep{burrows2022}.
 New instruments and operating methods continue to be developed \citep[e.g.][]{kulkarni2020,mohler2021}, and each needs to be placed on the same scale as the established ones.
 
+INPs can initiate freezing by several pathways \citep{vali2015}: in deposition nucleation ice forms directly from the vapour on a particle; in condensation freezing, freezing starts as water first condenses on the particle; in immersion freezing an INP immersed in a supercooled droplet triggers its freezing; and in contact freezing an INP collides with a supercooled droplet.
+Immersion freezing is thought to be the most important pathway in mixed-phase clouds \citep{hoose2012,kanji2017} and is the focus of this comparison.
+The measurement techniques fall into two broad groups \citep{cziczo2017}.
+\emph{Offline} techniques place the particles in water, either by suspending a powder or by collecting aerosol into water or onto filters, and then cool arrays of droplets of this suspension, recording the temperatures at which they freeze; the fraction of frozen droplets gives the number of INPs per volume of water as a function of temperature \citep{vali1971}.
+\emph{Online} techniques measure dry-dispersed aerosol directly from the air.
+In continuous-flow diffusion chambers (CFDCs) the aerosol passes for a few seconds between two ice-coated walls held at different temperatures, which set the sample temperature and the supersaturation \citep{rogers1988}; particles that nucleate ice grow larger than the unactivated aerosol and are counted by an optical particle counter above a size threshold.
+To count immersion-mode INPs, CFDCs are operated a few per cent above water saturation, where the aerosol activates as droplets that can then freeze; if the supersaturation is too high, the droplets grow large enough to be counted as ice (droplet breakthrough).
+The result therefore depends on choices made in operation and data reduction: the optical size threshold separating ice from aerosol and droplets, the criterion for droplet breakthrough, and the correction for background counts from frost shed by the walls.
+Expansion cloud chambers such as AIDA instead cool a large volume of aerosol by pumping, so that droplets form and freeze much as in a rising air parcel \citep{mohler2003}.
+Because offline techniques measure particles in suspension and online techniques measure airborne particles, how the particles get into the water, and which part of the aerosol is sampled, can matter as much as the instrument itself.
+
 International comparisons of ice-nucleation instruments have a long history.
 Three workshops between 1967 and 1970 identified the importance of controlling water supersaturation and led to the development of continuous-flow diffusion chambers (CFDCs); the International Workshop on Comparing Ice Nucleation Measuring Systems \citep[ICIS-2007;][]{demott2011} compared nine instruments but lacked measurements above $-15\,^\circ$C.
-More recently, the INUIT project compared 17 techniques on illite NX \citep{hiranuma2015} and on Snomax \citep{wex2015}, using the ice-nucleation active surface site density, $\ns$ \citep{connolly2009,niemand2012}, to bring different methods onto a common scale.
+More recently, the INUIT (Ice Nuclei research UnIT) project compared 17 techniques on illite NX \citep{hiranuma2015} and on Snomax \citep{wex2015}, using the ice-nucleation active surface site density, $\ns$ \citep{connolly2009,niemand2012}, to bring different methods onto a common scale.
 \citet{hiranuma2015} found differences of up to a factor of 15 between methods and, more significantly, systematically different slopes of $\ns(T)$ for methods based on wet suspensions and on dry-dispersed aerosol; \citet{emersic2015} reported a similar wet--dry discrepancy for three mineral dusts and suggested that particle aggregation or sedimentation in suspensions reduces the surface area available for nucleation.
 A later INUIT comparison of 20 techniques on three types of cellulose found good agreement for nanocrystalline cellulose but differences of about 10\,K for the microcrystalline and fibrous types \citep{hiranuma2019}.
 
@@ -76,7 +87,7 @@ We address five questions:
 \subsection{Blind samples}
 
 The two dusts were Arizona Test Dust (ATD) and an Argentinian agricultural soil dust (SDAr01, hereafter ASD; \citealp{steinke2016}).
-On 24 March 2015 ATD was dispersed into the NAUA aerosol chamber (about 4\,m$^3$) (NAUA experiments 22 and 23; AIDA experiment 17), and on 25 March ASD (NAUA 24 and 25; AIDA 19).
+On 24 March 2015 ATD was dispersed into the NAUA aerosol chamber (about 4\,m$^3$; called the aerosol preparation and characterisation chamber, APC, by \citealp{demott2018}) (NAUA experiments 22 and 23; AIDA experiment 17), and on 25 March ASD (NAUA 24 and 25; AIDA 19).
 To test whether participants could distinguish the two samples, the afternoon AIDA experiments used the dust of the other day: AIDA~18 (24 March) contained ASD and AIDA~20 (25 March) contained ATD.
 The participants knew only the sample codes (``Blind A'', ``Blind B'' and so on).
 Table~\ref{tab:samples} summarises the sample key.
@@ -668,10 +679,21 @@ For future intercomparisons we recommend:
 (5) size-resolved sampling of natural dusts, to quantify size-dependent ice activity; and
 (6) publishing the complete data set and analysis code.
 
+\subsection{Developments since 2015}
+
+Several advances since FIN-02 bear on these results.
+The uncertainties of CFDC counting have been quantified, in particular the spreading of the aerosol lamina near the inlet, which leads CFDCs to undercount INPs by instrument-specific factors of about 2--10 \citep{demott2015,garimella2017,wolf2019}; such corrections are now applied by several groups \citep[e.g.][]{kulkarni2020}, but were not applied to the blind data (Sect.~\ref{sec:methods}).
+Corrections of this size would move the CFDC values at 245--248\,K, which are on median 0.5--1.0 times drop freezing, to or above drop freezing, and would increase the high bias at 253\,K.
+Detectors that measure single-particle depolarization now help to distinguish ice crystals from droplets at high supersaturation \citep{zenker2017}, which addresses one of the artefacts identified at 253\,K.
+New online instruments, such as the Portable Ice Nucleation Experiment (PINE), an expansion chamber for automated laboratory and field measurements \citep{mohler2021}, extend the AIDA principle to long-term observations.
+Later intercomparisons have both confirmed and qualified our findings: a comparison of 20 techniques on cellulose found agreement for a well-defined material but differences of about 10\,K for more complex ones \citep{hiranuma2019}, and in the field FIN-03 found immersion-freezing INP concentrations agreeing on average within a factor of about 1--5 \citep{demott2025}, consistent with the factor of 2--3 found here for identical samples.
+Reviews of observational needs have emphasised that well-characterised measurement uncertainties are needed for model evaluation \citep{burrows2022}.
+None of these developments resolves the two largest effects found here, the dependence on sample preparation and the high values of AIDA and some CFDCs near $-20\,^\circ$C, which remain open questions.
+
 \subsection{Limitations}
 
 The comparison is limited to two dusts, one impinger sample per dust and three CFDC temperatures.
-The absolute scale of $\nsbet$ depends on BET specific surface areas that were not measured on the blind samples themselves.
+The absolute scale of $\nsbet$ depends on BET specific surface areas measured on the bulk powders, which need not represent the airborne fraction; for ASD a measurement of the stock powder gave a 2.3 times lower value (Sect.~\ref{sec:methods}).
 The geometric surfaces assume spherical particles and a single density.
 The bootstrap intervals, based on nine or fewer instruments, describe the variability between instruments rather than the uncertainty of any single measurement.
 None of these affects the comparisons between instruments, which were made on the same samples and with the same normalisation.
