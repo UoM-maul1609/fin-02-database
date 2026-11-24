@@ -1139,14 +1139,14 @@ def table_authors():
             affs.append(a)
     for first, last, inst in people:
         for a in now_at.get(f"{first} {last}", []):
-            if a not in affs and a not in nows:
+            if a not in nows:   # always a lettered "now at" line, even if also a 2015 affiliation
                 nows.append(a)
     letters = "abcdefghijklmnopqrstuvwxyz"
     lines = []
     for first, last, inst in people:
         keys = [str(affs.index(AFFIL_LONG.get(inst, inst)) + 1)]
         for a in now_at.get(f"{first} {last}", []):
-            keys.append(str(affs.index(a) + 1) if a in affs else letters[nows.index(a)])
+            keys.append(letters[nows.index(a)])
         k = ",".join(keys)
         if f"{first} {last}" in pending:   # shown struck through until removal is confirmed
             lines.append(rf"\Author[{k}]{{\pendingremoval{{{first}}}}}{{\pendingremoval{{{last}}}}}")
