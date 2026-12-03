@@ -2,12 +2,10 @@
 # Names under pending_removal are shown struck through in the draft until
 # their removal is confirmed; then delete them here AND from instruments.yaml.
 pending_removal: []
-# Removed 13 Nov 2026: Chien Wang (S. Garimella: advisor, did not take part).
-# Kept: Daniel A. Rothenberg (S. Garimella: helped with data collection during the campaign).
 
 # Current affiliations of authors who have moved since 2015 ("now at" lines).
 # Only entries confirmed by the author (or their group leader) are listed.
-# Carsten Budke and Andreas Peckhaus are now in industry and are listed with their 2015 affiliation only.
+# Authors without an entry are listed with their 2015 affiliation only.
 now_at:
   Xiaohong Liu: ['Department of Atmospheric Sciences, Texas A\&M University, College Station, TX, USA']
   Ezra J. T. Levin: ['Energy Institute, Colorado State University, Fort Collins, CO, USA']

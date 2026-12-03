@@ -56,7 +56,7 @@ instruments:
     label: Leeds-µL-NIPI
     kind: drop
     institution: University of Leeds
-    people: [Hannah C. Price, Thomas F. Whale, Daniel O'Sullivan, Benjamin J. Murray]   # Theodore W. Wilson declined authorship (16 Nov 2026)
+    people: [Hannah C. Price, Thomas F. Whale, Daniel O'Sullivan, Benjamin J. Murray]
     method: Microlitre Nucleation by Immersed Particle Instrument (-1 K/min)
     reference: whale2015
     reader: leeds
@@ -258,7 +258,7 @@ instruments:
     label: TAMU-CFDC
     kind: cfdc
     institution: Texas A&M University
-    people: [Sarah D. Brooks, Jake Zenker, Kristen N. Collier]   # Matthew Wilson not included (S. Brooks, 13 Nov 2026)
+    people: [Sarah D. Brooks, Jake Zenker, Kristen N. Collier]
     method: Cylindrical CFDC with CASPOL detection (2 and 5 um cut sizes)
     reference: glen2014,zenker2017
     reader: tamu
