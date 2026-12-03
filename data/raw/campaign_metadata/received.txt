@@ -4,7 +4,7 @@ Seonggi Moon     -	KIT AIDA		2015/07/03
 Carsten Budke    - 	Bielefeld		2015/07/02
 Gourihar Kulkarni-	PNNL CFDC		2015/07/02, 2015/07/13
 Markus Petters   -	NC state		2015/06/22
-Theodore Wilson  - 	Leeds NIPI		2015/06/18
+Leeds group      - 	Leeds NIPI		2015/06/18
 Andre Welti      -	Leipzig SPIN		2015/06/18 (preliminary)
 Franco Belosi    -	CNR-ISAC filters	2015/06/09, 2016/02/11 (with confidence intervals)
 Monika Kohn      - 	ETH PINC		2015/06/16
