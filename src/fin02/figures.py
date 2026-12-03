@@ -1094,7 +1094,7 @@ AFFIL_LONG = {
     "Massachusetts Institute of Technology": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA",
     "North Carolina State University": "Department of Marine, Earth and Atmospheric Sciences, North Carolina State University, Raleigh, NC, USA",
     "Bielefeld University": "Faculty of Chemistry, Bielefeld University, Bielefeld, Germany",
-    "University of Leeds": "School of Earth and Environment, University of Leeds, Leeds, UK",
+    "University of Leeds": "School of Earth, Environment and Sustainability, University of Leeds, Leeds, UK",
     "Johannes Gutenberg University Mainz": "Institute for Atmospheric Physics, Johannes Gutenberg University Mainz, Mainz, Germany",
     "Weizmann Institute of Science": "Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot, Israel",
     "TU Wien": "Institute of Materials Chemistry, TU Wien, Vienna, Austria",
