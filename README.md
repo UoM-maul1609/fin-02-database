@@ -1,7 +1,7 @@
 # FIN-02 blind intercomparison: data and analysis
 
 [![tests](https://github.com/UoM-maul1609/fin-02-database/actions/workflows/tests.yml/badge.svg)](https://github.com/UoM-maul1609/fin-02-database/actions/workflows/tests.yml)
-<!-- After the first Zenodo release, add: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789672.svg)](https://doi.org/10.5281/zenodo.24789672)
 
 Reproducible analysis of the **formal (blind) intercomparison** of ice-nucleation
 measurement techniques carried out during the second phase of the Fifth

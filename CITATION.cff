@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the accompanying paper."
 title: "FIN-02 blind intercomparison: data and analysis"
 version: 1.1.0
+doi: 10.5281/zenodo.24789672
 date-released: 2026-12-03
 authors:
   - family-names: Connolly
