@@ -101,7 +101,10 @@ Each version of the manuscript is tied to a git tag. Archive releases on
 Zenodo (GitHub integration, metadata in `.zenodo.json`) and cite the concept
 DOI in the paper.
 
-* **matlab-2020**: the earlier MATLAB analysis (2015–2020), kept for reference.
+* **v1.1.0 (2026-12-03)**: version submitted to Atmospheric Chemistry and Physics.
+  - Co-author corrections: SPIN breakthrough limits applied to SPIN-TROPOS,
+    lamina-spreading status of each CFDC, BET values measured at KIT on the
+    blind samples, CFDC scan rates and activated fractions, author metadata.
 * **v1.0.0 (2026-10-13)**: draft circulated to co-authors.
   - Python package `fin02`: readers for all 20 submitted data sets, common
     water-to-air conversion, BET and geometric n_s, time-matched aerosol surface.
