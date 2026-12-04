@@ -90,10 +90,12 @@ See `docs/data_issues.md` for every correction made to the submitted files.
 
 ## Data use
 
-The data were contributed by the FIN-02 participants under the FIN-02 data
-agreement. **Please keep this repository private until all data providers
-have agreed to public release** and the licence for `data/` has been settled
-(the code is MIT-licensed, see `LICENSE`).
+The data in `data/` were contributed by the FIN-02 blind-test participants, who
+all agreed to their public release. They are licensed under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+(see `data/LICENSE`). If you use them, please cite the paper and the Zenodo
+archive (https://doi.org/10.5281/zenodo.24789672).
+The code in `src/`, `scripts/` and `tests/` is MIT-licensed (see `LICENSE`).
 
 ## Versions
 

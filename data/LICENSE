@@ -1,0 +1,11 @@
+The data in this directory (data/raw, data/metadata and data/processed) were
+contributed by the participants of the FIN-02 blind intercomparison (AIDA,
+Karlsruhe, March 2015) and are licensed under the Creative Commons Attribution
+4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: please cite
+  Connolly, P. J., et al.: The FIN-02 blind intercomparison of ice-nucleation
+  measurement techniques, submitted to Atmospheric Chemistry and Physics
+  (EGUsphere preprint egusphere-2026-7660), and
+  the archived data and code, https://doi.org/10.5281/zenodo.24789672
