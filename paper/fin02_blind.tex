@@ -10,10 +10,19 @@
 \newcommand{\nsbet}{n_{\mathrm{s,BET}}}
 \newcommand{\nsgeo}{n_{\mathrm{s,geo}}}
 \graphicspath{{../figures/}}
+% keep floats close to their first mention (and within their section)
+\usepackage[section]{placeins}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
 
 \begin{document}
 
-\title{The FIN-02 blind intercomparison of ice-nucleation measurement techniques: immersion freezing of impinger and bulk suspensions, continuous-flow diffusion chambers and the AIDA cloud chamber}
+\title{The FIN-02 blind intercomparison of ice-nucleation measurement techniques: immersion freezing of impinger and bulk suspensions, continuous-flow diffusion chambers, filters and the AIDA cloud chamber}
 
 \input{../tables/authors.tex}
 
@@ -83,7 +92,7 @@ To test whether participants could distinguish the two samples, the afternoon AI
 The participants knew only the sample codes (``Blind A'', ``Blind B'' and so on).
 Table~\ref{tab:samples} summarises the sample key.
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \caption{Blind-test samples. NAUA22 and NAUA23 (and NAUA24 and 25) are the morning and afternoon parts of the same NAUA fill.}
 \label{tab:samples}
 \begin{tabular}{llll}
@@ -109,7 +118,7 @@ Size distributions in both chambers were measured with a scanning mobility parti
 These were provided at intervals of 20--40\,min (NAUA) and 15--40\,min (AIDA, before the expansions).
 Figure~\ref{fig:timeline} shows the evolution of the aerosol surface in both chambers together with the sampling periods of every instrument.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig01_timeline}
 \caption{Timeline of the blind experiments on (a) 24 March (ATD) and (b) 25 March 2015 (ASD). Upper panels: total aerosol surface concentration $S$ in NAUA (circles) and AIDA (squares) from the SMPS+APS size distributions. Red shading: impinger sampling periods. Vertical dotted lines: start of each AIDA expansion. Between the morning and afternoon expansions AIDA was emptied and refilled with the dust of the \emph{other} day (ASD for AIDA18 on the ATD day, ATD for AIDA20 on the ASD day), to test whether participants could tell the two samples apart; the step in the AIDA surface marks the refill. Lower panels: times at which each online and filter instrument sampled; colours identify the instruments.}
 \label{fig:timeline}
@@ -135,7 +144,7 @@ Table~\ref{tab:instruments} lists the 20 data sets that were submitted: nine imm
 Detailed descriptions of the instruments during FIN-02 are given by \citet{demott2018} and in the references in Table~\ref{tab:instruments}.
 Two further groups (Stony Brook University and the Frankfurt FINCH) took part in the sampling but did not submit blind data.
 
-\begin{table*}[t]
+\begin{table*}[!htbp]
 \caption{Instruments that submitted blind-test data.}
 \label{tab:instruments}
 \small
@@ -253,13 +262,13 @@ The most likely cause is the loss of the larger particles during the transfer fr
 Particles larger than 2\,$\mu$m contributed less than 2\,\% of the surface in all cases.
 The NAUA surface concentration decreased by a factor of about 7 for both dusts between the start of impinger sampling and the end of the morning, and by a further factor of about 6 during the afternoon CFDC period.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig02_size_distributions}
 \caption{Surface-area size distributions of (a) ATD and (b) ASD in NAUA during the impinger and CFDC sampling periods, and in AIDA before each expansion, each normalised to unit total surface so that their shapes can be compared (the AIDA concentrations were about 15--18 times lower). SMPS data are used below and APS data above 0.65\,$\mu$m.}
 \label{fig:sd}
 \end{figure*}
 
-\begin{table*}[t]
+\begin{table*}[!htbp]
 \caption{Mean aerosol properties during each sampling period ($D_s$: surface-mode diameter; SSA$_\mathrm{geo}=S/M$).}
 \label{tab:aerosol}
 \input{../tables/tab_aerosol.tex}
@@ -271,7 +280,7 @@ Figure~\ref{fig:drop} shows all immersion-freezing spectra in their native units
 Together the nine techniques span 235--273\,K and eight orders of magnitude in concentration.
 For each sample the techniques form a coherent band, and the shape of each spectrum --- in particular the plateau between about 255 and 265\,K and the steep rise below 255\,K --- is reproduced by every instrument that covers that range.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig03_drop_freezing_spectra}
 \caption{Immersion-freezing spectra of the four blind drop-freezing samples: impinger samples of (a) ATD and (b) ASD, in INP per m$^3$ of air, recomputed with the common water-to-air conversion; bulk suspensions of the weighed powders of (c) ATD and (d) ASD, in INP per litre of suspension. Sample codes: NAUA22 and NAUA24 are the impinger samples taken from the NAUA chamber, M2 and M1 the bulk (``mystery'') suspensions (Table~\ref{tab:samples}). Symbols are the individual measurements as submitted (not binned); vertical bars on the sparser data sets (fewer than 100 points) are the confidence intervals reported by the groups, omitted for the dense data sets for clarity. The black line and grey band are the median and inter-quartile range across instruments in 1-K bins. Colour and marker shape identify the instrument and are the same in all figures.}
 \label{fig:drop}
@@ -290,13 +299,13 @@ Between 252 and 262\,K the ATD impinger spectra share the same plateau shape but
 At the high-temperature end of each spectrum the INP concentration is set by the first few frozen droplets, so its counting uncertainty is large, which contributes to the steep deviations of individual instruments there.
 Systematic offsets common to all four samples were smaller than a factor of 3 for most instruments (Sect.~\ref{sec:discussion_spread}), and the agreement for the ASD samples (median spread a factor of 1.8--1.9) is as good as that obtained in open intercomparisons with well-characterised mineral samples \citep{hiranuma2015,demott2018}.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig04_agreement}
 \caption{Agreement between immersion-freezing techniques. (a) Typical spread between instruments in each 1-K bin, expressed as the factor $10^\sigma$, where $\sigma$ is the standard deviation of $\log_{10}$ INP across instruments; red: impinger samples, blue: bulk suspensions (as in Figs.~\ref{fig:impbulk} and \ref{fig:summary}); solid lines and filled circles: ATD, dashed lines and open squares: ASD. (b--e) Each instrument's INP concentration divided by the median of the \emph{other} instruments at the same temperature; values of 1 mean perfect agreement. Dark and light shading: agreement within a factor of 2 and of 10.}
 \label{fig:agree}
 \end{figure*}
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \caption{Median leave-one-out deviation of each immersion-freezing technique, $\log_{10}$(instrument / median of others), and equivalent temperature offset.}
 \label{tab:bias}
 \scriptsize
@@ -321,13 +330,13 @@ In the ASD impinger sample the steep population is enhanced ($f_2=9.0$, 5.4--16)
 For both dusts the two-population model is strongly preferred to a single scaling factor ($\Delta\mathrm{AIC}=50$ for ATD and 26 for ASD), although the residual scatter about either fit is dominated by inter-instrument differences (0.52 and 0.33 in $\log_{10}$).
 The fit weights every instrument equally, and the ordering of $f_1$ and $f_2$ is robust to resampling of the instruments.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig05_impinger_vs_bulk}
 \caption{BET-normalised active site density of the impinger samples (red) and bulk suspensions (blue) of (a) ATD and (b) ASD. Symbols: 1-K binned values of each instrument (marker shapes as in Fig.~\ref{fig:drop}). Lines: joint two-population fit (Eqs.~\ref{eq:twopop1}--\ref{eq:twopop2}) for $T\ge245$\,K with 5--95\,\% bootstrap bands; dotted and dash-dotted lines show the two populations of the bulk sample. (c) Ratio of impinger to bulk $\nsbet$: 1-K ensemble medians (symbols) and the two-population model (thick lines); thin lines show the best single constant factor. For ATD (solid, filled) the ratio rises from about 1 to 20 with temperature; for ASD (dashed, open) it is a nearly constant offset of 4--10.}
 \label{fig:impbulk}
 \end{figure*}
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \caption{Parameters of the two-population model (Eqs.~\ref{eq:twopop1}--\ref{eq:twopop2}; $\ns$ in m$^{-2}$, $T$ in K). Square brackets: 5--95\,\% bootstrap intervals over instruments. RMSE in $\log_{10}$.}
 \label{tab:twopop}
 \scriptsize
@@ -345,7 +354,7 @@ ETH-PINC levels off at the lowest values and CSU-CFDC and TAMU-CFDC continue to 
 For each instrument the results for NAUA and AIDA sampling of the same dust were consistent: the median absolute difference was a factor of 1.7, and 19 of 21 pairs agreed within a factor of 10 (Fig.~\ref{fig:ratios}c).
 The exceptions were single points at 253\,K and the PNNL-CIC 248-K ATD comparison, which rests on one measurement in each chamber.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig06_cfdc_scans}
 \caption{CFDC humidity scans: median $\nsbet$ in 2-\% $SS_w$ bins (bars: inter-quartile range of the individual measurements in each bin; reported temperature uncertainties are 0.1--1.5\,K, Sect.~\ref{sec:cfdcdisc}) for ATD (left) and ASD (right) at nominal temperatures of 253, 248 and 245\,K. Colour and shape identify the instrument. \emph{Filled symbols: the CFDC sampled from NAUA; open symbols: the same CFDC sampled from AIDA.} Small grey symbols: data flagged by the group as possibly affected by droplet breakthrough (for SPIN-TROPOS, data above the breakthrough limits given by the operators), i.e.\ at high supersaturation some cloud droplets grow large enough to be counted as ice crystals by the optical counter; these data are excluded from all comparisons. The shaded band is the comparison window, $4\le SS_w\le7.5$\,\%.}
 \label{fig:scans}
@@ -363,33 +372,33 @@ Given the slope of the impinger spectra in this range, this corresponds to a tem
 FRIDGE's own immersion-mode analysis of its NAUA filter samples agrees with the impinger ensemble at 249--256\,K; at higher temperatures it lies below the impinger ensemble for ATD and above it for ASD, by up to a factor of 10.
 With the geometric surface (Fig.~\ref{fig:geo}) the airborne ATD data and the low-temperature AIDA points lie close to the desert-dust parameterisations of \citet{niemand2012} and \citet{ullrich2017}, whereas the ASD impinger spectrum lies 1--2 orders of magnitude below them at 250--258\,K.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig07_summary_bet}
 \caption{All blind measurements of (a) ATD and (b) ASD on the $\nsbet$ scale: median and inter-quartile range of the impinger (red) and bulk (blue) drop-freezing ensembles, FRIDGE immersion analysis of its NAUA filters (grey hexagons), CFDC values at $4\le SS_w\le7.5$\,\% (colour and shape: instrument; \emph{filled: sampled from NAUA; open: sampled from AIDA}; faded: no data in the window, highest $SS_w$ below breakthrough used instead) and AIDA expansions (stars).}
 \label{fig:summary}
 \end{figure*}
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig08_online_vs_drop}
 \caption{(a, b) Ratio of each CFDC value (at $4\le SS_w\le7.5$\,\%) and each AIDA data point to the impinger drop-freezing ensemble median at the same temperature for (a) ATD and (b) ASD. CFDC values are spread horizontally around their nominal temperature so that they do not overlap; \emph{filled symbols: sampled from NAUA; open: sampled from AIDA}; faded: highest $SS_w$ below breakthrough. The shaded band marks agreement within a factor of 10. (c) Consistency of each CFDC between the two chambers: value when sampling AIDA divided by value when sampling NAUA, for the same dust and temperature (circles ATD, squares ASD; colour: nominal temperature). Shading: within a factor of 3.}
 \label{fig:ratios}
 \end{figure*}
 
-\begin{table*}[t]
+\begin{table*}[!htbp]
 \caption{CFDC values in the comparison window and their ratio to the impinger drop-freezing ensemble. $^\ast$: no data at $4\le SS_w\le 7.5$\,\%; highest $SS_w$ below breakthrough used. $N$: number of data points.}
 \label{tab:cfdc}
 \tiny
 \input{../tables/tab_cfdc.tex}
 \end{table*}
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \caption{AIDA expansion results. $f_\mathrm{ice}$: ice-activated fraction; ratio: $\log_{10}$ of $\nsbet$ relative to the impinger drop-freezing ensemble.}
 \label{tab:aida}
 \scriptsize
 \input{../tables/tab_aida.tex}
 \end{table}
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig10_summary_geometric}
 \caption{As Fig.~\ref{fig:summary} (same symbols; filled: sampled from NAUA, open: from AIDA) but with the geometric surface, $\nsgeo$, and without the bulk suspensions (whose geometric surface is unknown). Green lines: desert-dust parameterisations of \citet{niemand2012} and \citet{ullrich2017} over their stated validity range.}
 \label{fig:geo}
@@ -426,20 +435,20 @@ Fitted across their three nominal temperatures, the CFDC values give ensemble sl
 Fitted to the 245- and 248-K values only (Table~\ref{tab:fitsinst}, last column), every CFDC slope lies between $-0.21$ and $-0.96$\,K$^{-1}$; these slopes rest on two temperatures 3\,K apart and are correspondingly uncertain.
 The high-temperature AIDA expansions are much steeper ($-1.54$ and $-1.22$\,K$^{-1}$ over 251--254\,K), so the AIDA--drop-freezing discrepancy decreases rapidly towards lower temperatures, as the low-temperature AIDA expansions confirm.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig11_ns_fits}
 \caption{Fits of Eq.~(\ref{eq:nsfit}) to the blind data on the BET scale. (a, b) Two-segment (solid, with 5--95\,\% bootstrap band) and single-exponential (dashed) fits to the impinger (red) and bulk (blue) drop-freezing ensembles, and exponential fits to the CFDC values (green) and the high-temperature AIDA expansions (black). (c) Fitted slope $b$ and (d) $\log_{10}\nsbet$ at 250\,K for every instrument and sample; colour gives the data type and shape the dust (circles ATD, squares ASD). Vertical lines: ensemble fits (solid ATD, dashed ASD). The dotted green line in (c) is the slope of \citet{niemand2012} and \citet{ullrich2017}.}
 \label{fig:fits}
 \end{figure*}
 
-\begin{table*}[t]
+\begin{table*}[!htbp]
 \caption{Ensemble fits of Eq.~(\ref{eq:nsfit}) ($\ns$ in m$^{-2}$, $T$ in K). Square brackets: 90\,\% bootstrap intervals over instruments. RMSE in $\log_{10}$. Literature values are for the geometric surface.}
 \label{tab:fitsens}
 \tiny
 \input{../tables/tab_ns_fits_ensemble.tex}
 \end{table*}
 
-\begin{table}[t]
+\begin{table}[!htbp]
 \caption{Two-segment fits, $\ln\ns = \ln\ns(T_b) + b_\mathrm{low}\min(T-T_b,0) + b_\mathrm{high}\max(T-T_b,0)$, to the drop-freezing ensembles. Square brackets: 90\,\% bootstrap intervals.}
 \label{tab:fitshinge}
 \tiny
@@ -456,7 +465,7 @@ For ATD the DFPC values increase between $-5$ and $+1$\,\% $SS_w$ by a factor of
 The two ATD expansions gave DFPC values that differ by a factor of 3--4 (Fig.~\ref{fig:dep}a), whereas the two ASD expansions agree within 30\,\%.
 Each DFPC filter sampled for only 10\,min, compared with 1--2\,h for the FRIDGE-DC samples and several hours of CFDC sampling, so the DFPC values represent a much shorter part of each AIDA run, which may contribute to their difference from the other methods.
 
-\begin{figure*}[t]
+\begin{figure*}[!htbp]
 \includegraphics[width=\textwidth]{fig09_below_water_saturation}
 \caption{Ice nucleation below and near water saturation at 253 and 248\,K. All data in this figure are from sampling of AIDA (so the filled/open convention of Figs.~\ref{fig:scans}--\ref{fig:ratios} is not used): filter methods (symbols joined by lines, one line per AIDA expansion: solid for the morning expansion, dashed for the afternoon expansion with the other day's dust) and CFDCs (symbols, medians in 2-\% $SS_w$ bins, breakthrough data excluded).}
 \label{fig:dep}
@@ -502,7 +511,7 @@ At 245 and 248\,K the CFDCs and AIDA reproduce the immersion-freezing results fo
 At 251--254\,K AIDA reports 40--200 times more INPs than drop freezing and the CFDCs on median about 3 times more, with a spread between CFDCs of nearly an order of magnitude; the CFDCs that sampled the same AIDA aerosol lie on median well below AIDA.
 Below water saturation the CFDCs agree with each other to within a factor of about 3--5 in the onset of ice nucleation, and FRIDGE-DC is consistent with them at 248\,K.
 
-\begin{table*}[t]
+\begin{table*}[!htbp]
 \caption{Summary of agreement. ``Spread'' is $10^\sigma$, where $\sigma$ is the median (drop freezing) or overall (online) standard deviation of $\log_{10}$ INP or $\ns$ across instruments; the equivalent temperature offset is the median absolute leave-one-out deviation divided by the local slope of the spectrum.}
 \label{tab:summary}
 \small
@@ -716,6 +725,8 @@ All participating groups agreed to the release of their submitted data under a C
 
 \section{Data issues identified and corrections applied}
 \label{app:issues}
+\setcounter{table}{0}\setcounter{figure}{0}
+\renewcommand{\thetable}{A\arabic{table}}\renewcommand{\thefigure}{A\arabic{figure}}
 
 Table~\ref{tab:issues} lists the problems found in the submitted files and how each was treated; \texttt{docs/data\_issues.md} in the data archive gives the full details.
 
@@ -744,6 +755,8 @@ AIDA aerosol & First AIDA19 size distribution (before mixing) has half the surfa
 
 \clearpage
 \section{Fits for individual instruments}
+\setcounter{table}{0}\setcounter{figure}{0}
+\renewcommand{\thetable}{B\arabic{table}}\renewcommand{\thefigure}{B\arabic{figure}}
 
 Table~\ref{tab:fitsinst} gives the fits of Eq.~(\ref{eq:nsfit}) for each instrument and sample, complementing the ensemble fits in Tables~\ref{tab:fitsens} and \ref{tab:fitshinge}.
 
@@ -755,7 +768,9 @@ Table~\ref{tab:fitsinst} gives the fits of Eq.~(\ref{eq:nsfit}) for each instrum
 \end{table*}
 
 \clearpage
-\section{Supplementary figures}
+\section{Additional figures}
+\setcounter{table}{0}\setcounter{figure}{0}
+\renewcommand{\thetable}{C\arabic{table}}\renewcommand{\thefigure}{C\arabic{figure}}
 
 Figures~\ref{fig:lines}--\ref{fig:cut} support the sensitivity tests and comparisons referred to in the main text.
 
